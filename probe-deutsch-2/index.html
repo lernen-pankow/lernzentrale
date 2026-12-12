@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0e1220">
+<title>Probearbeit Deutsch 2</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icons/icon-180.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+</head>
+<body>
+<style>
+/* Layout: eine Spalte wie ein Arbeitsblatt. Jede Aufgabe ist eine Karte mit eigenem Prüfen-Knopf, am Ende die Gesamtpunkte. */
+:root {
+  --bg: #f5f2f3; --card: #ffffff; --ink: #1b2240; --muted: #5a6280; --line: #dcd6dd;
+  --accent: #b8323c; --accent-soft: #fbecee;
+  --ok: #1d7a4c; --ok-soft: #e3f3e9; --bad: #c0392b; --bad-soft: #fdeaea;
+  --sel: #2f4fd8; --sel-soft: #e7ecff;
+  --f-d: "Baloo 2", "Segoe UI", sans-serif;
+  --f-b: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14161f; --card: #1d2030; --ink: #eceef7; --muted: #a2a8c3; --line: #33384f;
+    --accent: #ff7b84; --accent-soft: #3a2228; --ok: #5fd49a; --ok-soft: #1b3326; --bad: #ff8a7a; --bad-soft: #3a2220;
+    --sel: #8fa6ff; --sel-soft: #262f55; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #14161f; --card: #1d2030; --ink: #eceef7; --muted: #a2a8c3; --line: #33384f;
+  --accent: #ff7b84; --accent-soft: #3a2228; --ok: #5fd49a; --ok-soft: #1b3326; --bad: #ff8a7a; --bad-soft: #3a2220;
+  --sel: #8fa6ff; --sel-soft: #262f55; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-b); font-size: 18px; line-height: 1.5; }
+.wrap { max-width: 780px; margin: 0 auto; padding-block: 18px 60px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 18px; }
+a { color: var(--accent); }
+header h1 { font-family: var(--f-d); font-weight: 800; font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.1; margin: 6px 0 4px; color: var(--accent); }
+header p { margin: 0; color: var(--muted); }
+.back { font-weight: 700; text-decoration: none; font-size: .95rem; }
+details.box { background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+details.box summary { cursor: pointer; padding: 12px 16px; font-weight: 700; }
+details.box > div { padding: 0 16px 14px; }
+table.zf { border-collapse: collapse; width: 100%; font-size: .95rem; }
+table.zf th, table.zf td { border-bottom: 1px solid var(--line); padding: 6px 4px; text-align: left; vertical-align: top; }
+.tip { margin: 8px 0 0; font-size: .95rem; }
+.task { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; display: grid; gap: 12px; }
+.task h2 { margin: 0; font-family: var(--f-d); font-weight: 800; font-size: 1.35rem; display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.task h2 .pts { font-family: var(--f-b); font-weight: 400; font-size: .9rem; color: var(--muted); white-space: nowrap; }
+.task h2 .n { display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; border-radius: 50%; background: var(--accent); color: var(--card); font-size: .8em; margin-right: 8px; vertical-align: .1em; }
+.intro { margin: 0; }
+.kasten { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 12px; border: 2px dashed var(--accent); border-radius: 10px; font-weight: 700; }
+.item { display: grid; gap: 6px; padding: 10px 12px; border-radius: 10px; border: 1px solid transparent; }
+.item.ok { background: var(--ok-soft); border-color: color-mix(in srgb, var(--ok) 40%, transparent); }
+.item.bad { background: var(--bad-soft); border-color: color-mix(in srgb, var(--bad) 40%, transparent); }
+.q { margin: 0; }
+.fb { font-size: .92rem; font-weight: 700; }
+.ok .fb { color: var(--ok); }
+.bad .fb { color: var(--bad); }
+.inp { font: inherit; font-size: 1.05rem; padding: 6px 10px; border: 2px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); min-width: 8ch; width: 11ch; max-width: 100%; }
+.inp.wide { width: 100%; }
+.inp:focus { outline: none; border-color: var(--sel); }
+.inp[readonly] { border-style: dashed; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.opt, .w, .btn, .say {
+  font: inherit; cursor: pointer; border-radius: 10px; border: 2px solid var(--line); background: var(--card); color: var(--ink);
+}
+.opt { padding: 7px 14px; }
+.opt[aria-pressed="true"] { border-color: var(--sel); background: var(--sel-soft); font-weight: 700; }
+.opt.right { border-color: var(--ok); }
+.text { line-height: 2.3; }
+.w { padding: 1px 5px; border-width: 1.5px; border-color: transparent; background: transparent; line-height: 1.6; }
+.w[aria-pressed="true"] { border-color: var(--sel); background: var(--sel-soft); }
+.w.hit { border-color: var(--ok); background: var(--ok-soft); }
+.w.miss { border-color: var(--ok); border-style: dashed; }
+.w.wrong { border-color: var(--bad); background: var(--bad-soft); }
+.tiles { display: flex; flex-wrap: wrap; gap: 6px; }
+.tiles span { padding: 3px 10px; border-radius: 8px; background: var(--accent-soft); font-weight: 700; }
+.foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; border-top: 1px dashed var(--line); padding-top: 10px; }
+.btn { padding: 10px 18px; font-weight: 700; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--card); }
+.score { font-weight: 700; }
+.say { padding: 6px 12px; font-weight: 700; white-space: nowrap; }
+.listen { display: grid; gap: 8px; padding: 12px; border-radius: 10px; background: var(--accent-soft); }
+.readtext { padding: 12px 14px; border-left: 4px solid var(--accent); background: var(--accent-soft); border-radius: 8px; }
+.readtext p { margin: 0 0 6px; }
+.small { font-size: .88rem; color: var(--muted); margin: 0; }
+.total { text-align: center; padding: 22px 18px; }
+.total .big { font-family: var(--f-d); font-weight: 800; font-size: 2.6rem; line-height: 1; color: var(--accent); font-variant-numeric: tabular-nums; }
+.btn:focus-visible, .opt:focus-visible, .w:focus-visible, .say:focus-visible, summary:focus-visible { outline: 3px solid var(--sel); outline-offset: 2px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="back" href="../">← Lernzentrale</a>
+    <h1>Probearbeit Deutsch 2</h1>
+    <p>Präsens, Präteritum, Perfekt, Plusquamperfekt, Rechtschreibung, Hören und Lesen. Jede Aufgabe hat einen <b>Prüfen</b>-Knopf. Lies jede Aufgabe genau, bevor du anfängst!</p>
+  </header>
+
+  <details class="box">
+    <summary>Lernzettel: Die vier Zeitformen (erst ohne versuchen!)</summary>
+    <div>
+      <table class="zf">
+        <tr><th>Zeitform</th><th>regelmäßig</th><th>unregelmäßig</th></tr>
+        <tr><td><b>Präsens</b> (jetzt)</td><td>er spielt</td><td>er läuft</td></tr>
+        <tr><td><b>Präteritum</b> (vorbei, ein Wort)</td><td>er spielte</td><td>er lief</td></tr>
+        <tr><td><b>Perfekt</b> (vorbei, zwei Teile)</td><td>er <b>hat</b> gespielt</td><td>er <b>ist</b> gelaufen</td></tr>
+        <tr><td><b>Plusquamperfekt</b> (noch früher)</td><td>er <b>hatte</b> gespielt</td><td>er <b>war</b> gelaufen</td></tr>
+      </table>
+      <p class="tip"><b>Partizip II</b> steht am Satzende: Wir haben Fußball <b>gespielt</b>. Unregelmäßige Verben enden auf <b>-en</b>: gesprung<b>en</b>, geschr<b>ie</b>ben, gest<b>ie</b>gen.</p>
+      <p class="tip"><b>haben oder sein?</b> Bei Bewegung (laufen, gehen, fahren, steigen, springen) nimmt man <b>sein</b>: Ich bin gelaufen.</p>
+      <p class="tip"><b>nachdem</b> → davor passiert etwas im Plusquamperfekt: Nachdem wir gegessen <b>hatten</b>, spielten wir.</p>
+      <p class="tip"><b>Signalwörter</b> wie heute, jetzt, früher, gestern zeigen die Zeit. Sie sind <b>keine Verben</b>.</p>
+    </div>
+  </details>
+
+  <main id="tasks" style="display:grid;gap:18px"></main>
+
+  <section class="task total" id="total" aria-live="polite"></section>
+
+  <details class="box">
+    <summary>Für Mama und Papa</summary>
+    <div>
+      <p class="small" style="margin-bottom:8px"><b>Wichtig:</b> Bitte in den Tastatur-Einstellungen des Tablets die <b>Autokorrektur ausschalten</b>. Sonst verbessert die Tastatur die Rechtschreibfehler, bevor die Aufgabe sie prüfen kann. Bei Samsung: Einstellungen → Allgemeine Verwaltung → Samsung-Tastatur → Intelligentes Tippen.</p>
+      <p class="small" style="margin-bottom:8px">Aufgabe 10 und 11 liest das Tablet vor. Damit das auch ohne Internet klappt, muss die deutsche Stimme installiert sein. Wenn kein Ton kommt, lesen Sie bitte vor. Die Texte stehen hier:</p>
+      <details class="box" style="background:transparent"><summary>Vorlesetexte anzeigen (nur für Eltern)</summary><div id="parentTexts"></div></details>
+      <p class="small" style="margin-top:8px">Am Ende bitte ein Foto oder Bildschirmfoto der Gesamtpunkte und der roten Aufgaben an Claude schicken.</p>
+    </div>
+  </details>
+</div>
+
+<script>
+(() => {
+  const KEY = "probe-deutsch-2-v1";
+  const HOER = "Der Ausflug ins Museum. Am Mittwoch fuhr die Klasse 5b mit der Straßenbahn ins Naturkundemuseum. Herr Kaya, der Mathelehrer, kam auch mit. Im großen Saal stand das Skelett eines Dinosauriers. Es war so hoch wie ein Haus. Paul wollte ein Foto machen, aber der Akku von seinem Handy war leer. Seine Freundin Sara lieh ihm ihr Handy. Zum Schluss kaufte jeder Schüler im Museumsladen eine Postkarte. Um zwei Uhr waren alle wieder in der Schule.";
+
+  // Aufgaben. choice: opts[ok] ist richtig (ok fehlt = 0), fixed = Reihenfolge nicht mischen.
+  // text: ans = erlaubte Antworten, cs = Groß/klein zählt, half = Teilpunkt, wenn dieses Wort stimmt, keys = Stichwort reicht.
+  const TASKS = [
+    { title: "Verben finden", intro: "Tippe alle <b>Verben</b> im Text an. Vorsicht: Wörter wie <i>früher</i> oder <i>heute</i> sind keine Verben.", items: [
+      { type: "tap", pts: 4, text: "Früher spielten Kinder oft auf der Straße. Heute treffen sie sich meistens im Park. Gestern lief Tom mit seinem Hund zum Spielplatz. Dort warteten schon seine Freunde.", correct: ["spielten", "treffen", "lief", "warteten"] },
+      { type: "choice", q: "Wörter wie <b>früher, heute, gestern</b> sind …", opts: ["Signalwörter für die Zeit", "Verben", "Nomen"] },
+    ]},
+    { title: "Bestimme die Zeitform", intro: "Welche Zeitform hat das <b>fett gedruckte</b> Verb? Tippe die richtige Zeitform an.", items:
+      [["Die Fans <b>jubeln</b> laut.", 0], ["Tom <b>warf</b> den Ball ins Tor.", 1], ["Wir <b>haben</b> ein Eis <b>gegessen</b>.", 2],
+       ["Nachdem es <b>geregnet hatte</b>, schien die Sonne.", 3], ["Lena <b>ist</b> nach Hause <b>gelaufen</b>.", 2], ["Der Hund <b>bellte</b> die ganze Nacht.", 1]]
+      .map(([q, ok]) => ({ type: "choice", q, ok, fixed: true, opts: ["Präsens", "Präteritum", "Perfekt", "Plusquamperfekt"] })) },
+    { title: "Präsens: Verben einsetzen", intro: "Setze die Verben <b>aus dem Kasten</b> ein, in der passenden Form. Jedes Verb kommt einmal vor.", kasten: ["treffen", "rennen", "werfen", "fangen", "pfeifen", "jubeln"], items: [
+      { type: "text", q: "Heute ___ die Teams aus Kiel und Bonn aufeinander.", ans: ["treffen"] },
+      { type: "text", q: "Mia ___ mit dem Ball nach vorne.", ans: ["rennt"] },
+      { type: "text", q: "Sie ___ den Ball aufs Tor.", ans: ["wirft"] },
+      { type: "text", q: "Doch der Torwart ___ den Ball.", ans: ["fängt"] },
+      { type: "text", q: "Kurz vor Schluss ___ der Schiedsrichter.", ans: ["pfeift"] },
+      { type: "text", q: "Die Fans aus Kiel ___ laut.", ans: ["jubeln"] },
+    ]},
+    { title: "Präteritum bilden", intro: "Schreib die Präteritum-Form mit <b>er</b>. Präteritum ist immer <b>ein</b> Wort!", items:
+      [["helfen", "half"], ["schreiben", "schrieb"], ["rennen", "rannte"], ["werfen", "warf"], ["treffen", "traf"], ["jubeln", "jubelte"], ["fangen", "fing"], ["geben", "gab"]]
+      .map(([inf, pr]) => ({ type: "text", q: inf + " → er ___", ans: [pr] })) },
+    { title: "Sätze ins Präteritum", intro: "Schreib den ganzen Satz im Präteritum. Achte auf Groß- und Kleinschreibung.", items:
+      [["Wir gehen ins Kino.", "Wir gingen ins Kino.", "gingen"], ["Der Film beginnt um vier Uhr.", "Der Film begann um vier Uhr.", "begann"],
+       ["Lena kauft Popcorn.", "Lena kaufte Popcorn.", "kaufte"], ["Alle lachen laut.", "Alle lachten laut.", "lachten"]]
+      .map(([q, a, v]) => ({ type: "text", q, ans: [a], cs: true, wide: true, half: v, pts: 2 })) },
+    { title: "Perfekt", intro: "a) Schreib das <b>Partizip II</b>. &nbsp; b) Wähle <b>haben</b> oder <b>sein</b>.", items: [
+      ...[["springen", "gesprungen"], ["schreiben", "geschrieben"], ["steigen", "gestiegen"], ["trinken", "getrunken"], ["spielen", "gespielt"], ["laufen", "gelaufen"]]
+        .map(([inf, p]) => ({ type: "text", q: inf + " → ___", ans: [p] })),
+      { type: "choice", q: "Ich ___ nach Hause gelaufen.", opts: ["bin", "habe"] },
+      { type: "choice", q: "Wir ___ Fußball gespielt.", opts: ["haben", "sind"] },
+      { type: "choice", q: "Er ___ auf den Baum gestiegen.", opts: ["ist", "hat"] },
+      { type: "choice", q: "Sie ___ einen Brief geschrieben.", opts: ["hat", "ist"] },
+    ]},
+    { title: "Sätze im Perfekt bauen", intro: "Bau aus den Wörtern einen Satz im Perfekt. Das <b>Partizip II</b> steht am Ende. Großschreibung am Satzanfang!", items: [
+      { type: "text", tiles: ["Karten", "gestern", "haben", "gespielt", "wir"], ans: ["Gestern haben wir Karten gespielt.", "Wir haben gestern Karten gespielt."], cs: true, wide: true, pts: 2 },
+      { type: "text", tiles: ["gegangen", "ins Kino", "ist", "Tom"], ans: ["Tom ist ins Kino gegangen."], cs: true, wide: true, pts: 2 },
+    ]},
+    { title: "Plusquamperfekt", intro: "Was passt in die Lücke?", items: [
+      { type: "choice", q: "Nachdem wir die Hausaufgaben gemacht ___, gingen wir raus.", opts: ["hatten", "haben", "waren"] },
+      { type: "choice", q: "Nachdem Tom nach Hause gelaufen ___, fing es an zu regnen.", opts: ["war", "hatte", "ist"] },
+      { type: "choice", q: "Nachdem es geklingelt hatte, ___ die Kinder in die Klasse.", opts: ["liefen", "laufen", "gelaufen"] },
+      { type: "choice", q: "Woran erkennst du das Plusquamperfekt?", opts: ["hatte oder war + Partizip II, oft mit „nachdem“", "an Wörtern wie heute oder jetzt", "an der Endung -te"] },
+    ]},
+    { title: "Fehlerdetektiv", intro: "In diesem Text sind <b>5 Wörter</b> falsch geschrieben. Tippe sie an. Tipp: Schwingen, Verlängern, Ableiten.", items: [
+      { type: "tap", pts: 5, fix: "gehrne → gerne · hate → hatte · Pane → Panne · geschriben → geschrieben · ferstanden → verstanden",
+        text: "Ich habe gehrne mit Opa Karten gespielt. Er hate immer gute Karten. Einmal ist sein Auto mit einer Pane stehen geblieben. Wir sind zu Fuß nach Hause gegangen und haben Oma eine Nachricht geschriben. Sie hat alles sofort ferstanden.",
+        correct: ["gehrne", "hate", "Pane", "geschriben", "ferstanden"] },
+    ]},
+    { title: "Hören und schreiben", intro: "Tippe auf 🔊. Du hörst ein Wort, einen Satz und noch einmal das Wort. Schreib nur das <b>Wort</b>. Nomen schreibst du groß!", items:
+      [["gerne", "Ich spiele gerne Karten."], ["hatte", "Er hatte gute Karten."], ["Panne", "Das Auto hatte eine Panne."], ["geschrieben", "Ich habe einen Brief geschrieben."],
+       ["gestiegen", "Die Katze ist auf den Baum gestiegen."], ["verstanden", "Ich habe alles verstanden."], ["Fahrrad", "Ich fahre mit dem Fahrrad."], ["spannend", "Das Buch ist spannend."]]
+      .map(([w, s], i) => ({ type: "text", q: "Wort " + (i + 1), say: w + ". " + s + " " + w + ".", ans: [w], cs: true })) },
+    { title: "Hörverständnis", intro: "Lies zuerst die Fragen. Dann tippe auf <b>Vorlesen</b>. Du darfst den Text <b>zweimal</b> hören.", listen: true, items: [
+      { type: "text", q: "Womit fuhr die Klasse ins Museum?", keys: ["straßenbahn", "strassenbahn", "tram"], show: "mit der Straßenbahn", wide: true },
+      { type: "choice", q: "Wer kam auch mit?", opts: ["Herr Kaya, der Mathelehrer", "Frau Weber, die Deutschlehrerin", "der Hausmeister"] },
+      { type: "choice", q: "Wie hoch war das Skelett?", opts: ["so hoch wie ein Haus", "so hoch wie ein Baum", "so groß wie ein Auto"] },
+      { type: "choice", q: "Warum konnte Paul zuerst kein Foto machen?", opts: ["Der Akku von seinem Handy war leer.", "Er hatte kein Handy dabei.", "Fotos waren verboten."] },
+      { type: "text", q: "Wer lieh Paul ein Handy?", keys: ["sara"], show: "Sara" },
+      { type: "choice", q: "Was kaufte jeder Schüler?", opts: ["eine Postkarte", "ein Buch", "ein Eis"] },
+    ]},
+    { title: "Leseverständnis", intro: "Lies den Text genau und beantworte die Fragen.", read: [
+        "Frau Roth wohnt im dritten Stock. Sie hat keinen Garten, aber einen Balkon.",
+        "Im Frühling pflanzte sie dort Tomaten, Erdbeeren und Basilikum. Jeden Morgen goss sie die Pflanzen mit einer alten Gießkanne.",
+        "Im Sommer konnte sie die ersten Erdbeeren ernten. Die Nachbarskinder durften probieren, weil Frau Roth so viele hatte."], items: [
+      { type: "choice", q: "Wo wohnt Frau Roth?", opts: ["im dritten Stock", "im Erdgeschoss", "in einem Haus mit Garten"] },
+      { type: "choice", q: "Was pflanzte sie?", opts: ["Tomaten, Erdbeeren und Basilikum", "Kartoffeln und Salat", "nur Blumen"] },
+      { type: "why", q: "Warum durften die Nachbarskinder probieren? Antworte mit <b>weil</b>.", key: "viele", show: "Die Kinder durften probieren, weil Frau Roth so viele Erdbeeren hatte.", pts: 2, wide: true },
+      { type: "pick", q: "Schreib <b>zwei</b> Verben im Präteritum aus dem Text heraus. Trenne sie mit einem Komma.", set: ["pflanzte", "goss", "konnte", "durften"], need: 2, pts: 2, wide: true },
+    ]},
+  ];
+
+  // ---------- Zustand ----------
+  let st = { a: {}, c: {} };
+  try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s && s.a && s.c) st = s; } catch (e) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+
+  // ---------- Hilfen ----------
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const norm = (s, cs) => {
+    s = String(s || "").normalize("NFC").replace(/[’‘`´]/g, "'").replace(/\s+/g, " ").trim().replace(/\s+([,.!?])/g, "$1").replace(/[.!]+$/, "");
+    return cs ? s : s.toLowerCase();
+  };
+  const words = s => norm(s).split(/[^a-zäöüß]+/).filter(Boolean);
+  const tokens = text => text.split(/(\s+)/);
+  const bare = t => t.replace(/[.,!?;:„“"]/g, "");
+  const maxOf = it => it.pts || 1;
+  function order(key, n) {
+    let h = 7;
+    for (const ch of key) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    const idx = [...Array(n).keys()];
+    for (let i = n - 1; i > 0; i--) { h = (h * 1103515245 + 12345) >>> 0; const j = h % (i + 1); [idx[i], idx[j]] = [idx[j], idx[i]]; }
+    return idx;
+  }
+
+  // ---------- Bewertung ----------
+  function evalItem(it, key) {
+    const max = maxOf(it), v = st.a[key];
+    if (it.type === "choice") return { got: v === (it.ok || 0) ? max : 0, max, show: it.opts[it.ok || 0] };
+    if (it.type === "tap") {
+      const toks = tokens(it.text);
+      let hit = 0, wrong = 0;
+      (v || []).forEach(i => (it.correct.includes(bare(toks[i])) ? hit++ : wrong++));
+      return { got: Math.max(0, Math.min(hit, it.correct.length) - wrong), max, show: it.fix || it.correct.join(", ") };
+    }
+    if (it.type === "why") {
+      const w = words(v);
+      const got = (w.includes(it.key) ? 1 : 0) + (w.includes(it.key) && w.includes("weil") ? 1 : 0);
+      return { got, max, show: it.show };
+    }
+    if (it.type === "pick") {
+      const found = new Set(words(v).filter(x => it.set.includes(x)));
+      return { got: Math.min(found.size, it.need) * (max / it.need), max, show: it.set.join(", ") };
+    }
+    // Texteingabe
+    const t = norm(v, it.cs);
+    if (!t) return { got: 0, max, show: it.show || it.ans[0] };
+    if (it.keys) return { got: it.keys.some(k => t.toLowerCase().includes(k)) ? max : 0, max, show: it.show };
+    if (it.ans.some(a => norm(a, it.cs) === t)) return { got: max, max, show: it.ans[0] };
+    if (it.half && words(v).includes(it.half)) return { got: max / 2, max, show: it.ans[0] };
+    return { got: 0, max, show: it.ans[0] };
+  }
+  const taskMax = t => t.items.reduce((s, it) => s + maxOf(it), 0);
+  const taskGot = (t, ti) => t.items.reduce((s, it, ii) => s + evalItem(it, ti + "-" + ii).got, 0);
+  const fmtPts = n => String(Math.round(n * 2) / 2).replace(".", ",");
+
+  // ---------- Vorlesen ----------
+  let voice = null;
+  const hasTTS = "speechSynthesis" in window;
+  function pickVoice() {
+    const vs = speechSynthesis.getVoices();
+    voice = vs.find(v => /^de[-_]DE/i.test(v.lang)) || vs.find(v => /^de/i.test(v.lang)) || null;
+  }
+  if (hasTTS) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+  function say(text, done) {
+    if (!hasTTS) { alertNoVoice(); return; }
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "de-DE";
+    if (voice) u.voice = voice;
+    u.rate = 0.88;
+    if (done) u.onend = done;
+    u.onerror = () => alertNoVoice();
+    speechSynthesis.speak(u);
+  }
+  function alertNoVoice() {
+    const el = document.getElementById("noVoice");
+    if (el) el.hidden = false;
+  }
+
+  // ---------- Darstellung ----------
+  function renderItem(it, ti, ii, checked) {
+    const key = ti + "-" + ii, v = st.a[key];
+    const r = checked ? evalItem(it, key) : null;
+    const cls = r ? (r.got >= r.max ? " ok" : " bad") : "";
+    const ro = checked ? " readonly" : "";
+    const input = '<input class="inp' + (it.wide ? " wide" : "") + '" data-k="' + key + '" value="' + esc(v || "") + '"' + ro +
+      ' autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Antwort">';
+    let body = "";
+    if (it.type === "choice") {
+      const ok = it.ok || 0;
+      const idx = it.fixed ? it.opts.map((_, i) => i) : order(key, it.opts.length);
+      body = '<p class="q">' + it.q + '</p><div class="opts">' + idx.map(i =>
+        '<button type="button" class="opt' + (checked && i === ok ? " right" : "") + '" data-k="' + key + '" data-i="' + i + '" aria-pressed="' + (v === i) + '"' + (checked ? " disabled" : "") + ">" + esc(it.opts[i]) + "</button>").join("") + "</div>";
+    } else if (it.type === "tap") {
+      const sel = new Set(v || []);
+      body = '<div class="text">' + tokens(it.text).map((tk, i) => {
+        if (/^\s+$/.test(tk)) return " ";
+        let c = "w";
+        if (checked) {
+          const good = it.correct.includes(bare(tk));
+          if (sel.has(i) && good) c += " hit"; else if (sel.has(i)) c += " wrong"; else if (good) c += " miss";
+        }
+        return '<button type="button" class="' + c + '" data-k="' + key + '" data-t="' + i + '" aria-pressed="' + sel.has(i) + '"' + (checked ? " disabled" : "") + ">" + esc(tk) + "</button>";
+      }).join("") + "</div>";
+    } else {
+      const q = it.tiles ? '<div class="tiles">' + it.tiles.map(t => "<span>" + esc(t) + "</span>").join("") + "</div>" : it.q || "";
+      const sayBtn = it.say ? '<button type="button" class="say" data-say="' + key + '">🔊 Anhören</button>' : "";
+      if (q.includes("___")) body = '<p class="q">' + q.replace("___", input) + "</p>";
+      else body = (q ? '<p class="q">' + q + "</p>" : "") + '<div class="row">' + sayBtn + input + "</div>";
+    }
+    const fb = r ? '<div class="fb">' + (r.got >= r.max ? "✔ richtig" : (r.got > 0 ? "◐ teilweise · " : "✘ ") + "Richtig: " + esc(r.show)) + "</div>" : "";
+    return '<div class="item' + cls + '">' + body + fb + "</div>";
+  }
+
+  function renderTask(t, ti) {
+    const checked = !!st.c[ti];
+    let h = '<section class="task" id="task-' + ti + '"><h2><span><span class="n">' + (ti + 1) + "</span>" + t.title + '</span><span class="pts">' + fmtPts(taskMax(t)) + " Punkte</span></h2>";
+    if (t.intro) h += '<p class="intro">' + t.intro + "</p>";
+    if (t.kasten) h += '<div class="kasten">' + t.kasten.map(esc).join(" · ") + "</div>";
+    if (t.listen) {
+      const plays = st.a[ti + "-plays"] || 0;
+      h += '<div class="listen"><div class="row"><button type="button" class="btn primary" data-listen="' + ti + '"' + (plays >= 2 ? " disabled" : "") + '>🔊 Vorlesen</button><span class="small">' +
+        (plays >= 2 ? "Du hast den Text zweimal gehört." : "Noch " + (2 - plays) + "× anhören") + '</span></div><p class="small" id="noVoice" hidden>Kein Ton? Dann bitte Mama oder Papa vorlesen lassen (unten bei „Für Mama und Papa“).</p></div>';
+    }
+    if (t.read) h += '<div class="readtext">' + t.read.map(p => "<p>" + esc(p) + "</p>").join("") + "</div>";
+    h += t.items.map((it, ii) => renderItem(it, ti, ii, checked)).join("");
+    h += '<div class="foot">' + (checked
+      ? '<span class="score">' + fmtPts(taskGot(t, ti)) + " von " + fmtPts(taskMax(t)) + ' Punkten</span><button type="button" class="btn" data-redo="' + ti + '">Nochmal</button>'
+      : '<span class="small">Fertig? Dann prüfen.</span><button type="button" class="btn primary" data-check="' + ti + '">Prüfen</button>') + "</div></section>";
+    return h;
+  }
+
+  function renderTotal() {
+    const done = TASKS.filter((_, ti) => st.c[ti]).length;
+    const max = TASKS.reduce((s, t) => s + taskMax(t), 0);
+    const got = TASKS.reduce((s, t, ti) => s + (st.c[ti] ? taskGot(t, ti) : 0), 0);
+    const el = document.getElementById("total");
+    if (done < TASKS.length) {
+      el.innerHTML = '<p style="margin:0">Geprüft: <b>' + done + " von " + TASKS.length + "</b> Aufgaben · bisher " + fmtPts(got) + " Punkte</p>";
+      return;
+    }
+    const pct = Math.round(got / max * 100);
+    el.innerHTML = '<div class="big">' + fmtPts(got) + " / " + fmtPts(max) + '</div><p style="margin:8px 0 4px"><b>' + pct + " %</b> · " +
+      (pct >= 90 ? "Super, du bist bereit für Montag!" : pct >= 75 ? "Gut! Schau dir die roten Aufgaben noch einmal an." : "Übe die roten Aufgaben noch einmal und prüf dann neu.") +
+      '</p><p class="small">Mach ein Bildschirmfoto für Mama und Papa.</p><p style="margin:12px 0 0"><button type="button" class="btn" data-reset="1">Alles zurücksetzen</button></p>';
+  }
+
+  function render() {
+    document.getElementById("tasks").innerHTML = TASKS.map(renderTask).join("");
+    renderTotal();
+  }
+  function rerenderTask(ti) {
+    document.getElementById("task-" + ti).outerHTML = renderTask(TASKS[ti], ti);
+    renderTotal();
+  }
+
+  // ---------- Eingaben ----------
+  document.addEventListener("input", e => {
+    const k = e.target.dataset && e.target.dataset.k;
+    if (!k || e.target.tagName !== "INPUT") return;
+    st.a[k] = e.target.value;
+    save();
+  });
+  document.addEventListener("click", e => {
+    const b = e.target.closest("button");
+    if (!b || b.disabled) return;
+    const d = b.dataset;
+    if (d.i !== undefined) { st.a[d.k] = +d.i; save(); rerenderTask(+d.k.split("-")[0]); return; }
+    if (d.t !== undefined) {
+      const s = new Set(st.a[d.k] || []), i = +d.t;
+      s.has(i) ? s.delete(i) : s.add(i);
+      st.a[d.k] = [...s]; save();
+      b.setAttribute("aria-pressed", String(s.has(i)));
+      return;
+    }
+    if (d.say) { const [ti, ii] = d.say.split("-").map(Number); say(TASKS[ti].items[ii].say); return; }
+    if (d.listen !== undefined) {
+      const ti = +d.listen;
+      st.a[ti + "-plays"] = (st.a[ti + "-plays"] || 0) + 1; save();
+      say(HOER);
+      rerenderTask(ti);
+      return;
+    }
+    if (d.check !== undefined) {
+      const ti = +d.check;
+      st.c[ti] = true; save(); rerenderTask(ti);
+      return;
+    }
+    if (d.redo !== undefined) {
+      const ti = +d.redo;
+      delete st.c[ti];
+      Object.keys(st.a).forEach(k => { if (k.split("-")[0] === String(ti)) delete st.a[k]; });
+      save(); rerenderTask(ti);
+      document.getElementById("task-" + ti).scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    if (d.reset) {
+      if (b.dataset.sure !== "1") { b.dataset.sure = "1"; b.textContent = "Wirklich alles löschen? Nochmal tippen"; return; }
+      st = { a: {}, c: {} }; save(); render(); window.scrollTo(0, 0);
+    }
+  });
+
+  // Vorlesetexte für die Eltern
+  const pt = document.getElementById("parentTexts");
+  pt.innerHTML = '<p class="small"><b>Aufgabe 11 (zweimal vorlesen):</b> ' + esc(HOER) + '</p><p class="small"><b>Aufgabe 10 (Wort, Satz, Wort):</b> ' +
+    TASKS[9].items.map((it, i) => (i + 1) + ". " + esc(it.say)).join(" ") + "</p>";
+
+  render();
+  window.__probe = { TASKS };   // für den automatischen Test (tools/test-probe.js)
+})();
+</script>
+<script src="../app.js"></script>
+</body>
+</html>
