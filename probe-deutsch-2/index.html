@@ -22,19 +22,54 @@
   --sel: #2f4fd8; --sel-soft: #e7ecff;
   --f-d: "Baloo 2", "Segoe UI", sans-serif;
   --f-b: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  /* eine feste Farbe je Zeitform */
+  --z-p: #1d8a52; --z-pr: #2f5fd0; --z-pf: #8a3fc2; --z-pq: #c96a10;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #14161f; --card: #1d2030; --ink: #eceef7; --muted: #a2a8c3; --line: #33384f;
     --accent: #ff7b84; --accent-soft: #3a2228; --ok: #5fd49a; --ok-soft: #1b3326; --bad: #ff8a7a; --bad-soft: #3a2220;
     --sel: #8fa6ff; --sel-soft: #262f55; color-scheme: dark;
+    --z-p: #5fd49a; --z-pr: #84a6ff; --z-pf: #c99cf0; --z-pq: #ffb066;
   }
 }
 :root[data-theme="dark"] {
   --bg: #14161f; --card: #1d2030; --ink: #eceef7; --muted: #a2a8c3; --line: #33384f;
   --accent: #ff7b84; --accent-soft: #3a2228; --ok: #5fd49a; --ok-soft: #1b3326; --bad: #ff8a7a; --bad-soft: #3a2220;
   --sel: #8fa6ff; --sel-soft: #262f55; color-scheme: dark;
+  --z-p: #5fd49a; --z-pr: #84a6ff; --z-pf: #c99cf0; --z-pq: #ffb066;
 }
+/* Erklärung der Zeitformen */
+.learn { background: var(--card); border: 2px solid var(--accent); border-radius: 16px; padding: 16px 18px; display: grid; gap: 14px; }
+.learn > h2 { margin: 0; font-family: var(--f-d); font-weight: 800; font-size: 1.5rem; color: var(--accent); }
+.learn p { margin: 0; }
+.learn h3 { margin: 0 0 6px; font-family: var(--f-d); font-weight: 800; font-size: 1.2rem; }
+.zeitstrahl { width: 100%; height: auto; max-width: 100%; }
+.zeitstrahl .axis { stroke: var(--ink); stroke-width: 3; }
+.zeitstrahl .axisfill { fill: var(--ink); }
+.zeitstrahl .lbl { fill: var(--muted); font: 15px var(--f-b); }
+.zeitstrahl .now { fill: var(--z-p); font: 800 17px var(--f-b); letter-spacing: .08em; }
+.zeitstrahl .name { font: 800 19px var(--f-d); }
+.zeitstrahl .ex { fill: var(--ink); font: 15px var(--f-b); }
+.c-p { fill: var(--z-p); } .c-pr { fill: var(--z-pr); } .c-pq { fill: var(--z-pq); }
+.t-p { fill: var(--z-p); } .t-pr { fill: var(--z-pr); } .t-pq { fill: var(--z-pq); }
+.zf-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 620px) { .zf-cards { grid-template-columns: 1fr; } }
+.zfc { --z: var(--z-p); border: 2px solid var(--z); border-radius: 12px; padding: 12px 14px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.zfc.pr { --z: var(--z-pr); } .zfc.pf { --z: var(--z-pf); } .zfc.pq { --z: var(--z-pq); }
+.zfc h3 { color: var(--z); }
+.zfc h3 span { display: block; font-family: var(--f-b); font-weight: 700; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.zfc .bsp { padding: 8px 10px; border-radius: 8px; background: color-mix(in srgb, var(--z) 12%, transparent); }
+.zfc .bsp b { color: var(--z); }
+.zfc .sig { font-size: .9rem; color: var(--muted); }
+.story { border-radius: 12px; padding: 12px 14px; background: var(--bg); }
+.story p { line-height: 1.9; }
+.mk { padding: 1px 4px; border-radius: 4px; border-bottom: 3px solid var(--z); }
+.mk.p { --z: var(--z-p); } .mk.pr { --z: var(--z-pr); } .mk.pf { --z: var(--z-pf); } .mk.pq { --z: var(--z-pq); }
+.trick ol { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+.tag { display: inline-block; padding: 0 8px; border-radius: 999px; color: var(--card); font-weight: 700; font-size: .9rem; background: var(--z); }
+.tag.p { --z: var(--z-p); } .tag.pr { --z: var(--z-pr); } .tag.pf { --z: var(--z-pf); } .tag.pq { --z: var(--z-pq); }
+.go { text-align: center; font-weight: 700; }
 * { box-sizing: border-box; }
 body { background: var(--bg); color: var(--ink); font-family: var(--f-b); font-size: 18px; line-height: 1.5; }
 .wrap { max-width: 780px; margin: 0 auto; padding-block: 18px 60px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 18px; }
@@ -102,22 +137,83 @@ table.zf th, table.zf td { border-bottom: 1px solid var(--line); padding: 6px 4p
     <p>Präsens, Präteritum, Perfekt, Plusquamperfekt, Rechtschreibung, Hören und Lesen. Jede Aufgabe hat einen <b>Prüfen</b>-Knopf. Lies jede Aufgabe genau, bevor du anfängst!</p>
   </header>
 
-  <details class="box">
-    <summary>Lernzettel: Die vier Zeitformen (erst ohne versuchen!)</summary>
-    <div>
-      <table class="zf">
-        <tr><th>Zeitform</th><th>regelmäßig</th><th>unregelmäßig</th></tr>
-        <tr><td><b>Präsens</b> (jetzt)</td><td>er spielt</td><td>er läuft</td></tr>
-        <tr><td><b>Präteritum</b> (vorbei, ein Wort)</td><td>er spielte</td><td>er lief</td></tr>
-        <tr><td><b>Perfekt</b> (vorbei, zwei Teile)</td><td>er <b>hat</b> gespielt</td><td>er <b>ist</b> gelaufen</td></tr>
-        <tr><td><b>Plusquamperfekt</b> (noch früher)</td><td>er <b>hatte</b> gespielt</td><td>er <b>war</b> gelaufen</td></tr>
-      </table>
-      <p class="tip"><b>Partizip II</b> steht am Satzende: Wir haben Fußball <b>gespielt</b>. Unregelmäßige Verben enden auf <b>-en</b>: gesprung<b>en</b>, geschr<b>ie</b>ben, gest<b>ie</b>gen.</p>
-      <p class="tip"><b>haben oder sein?</b> Bei Bewegung (laufen, gehen, fahren, steigen, springen) nimmt man <b>sein</b>: Ich bin gelaufen.</p>
-      <p class="tip"><b>nachdem</b> → davor passiert etwas im Plusquamperfekt: Nachdem wir gegessen <b>hatten</b>, spielten wir.</p>
-      <p class="tip"><b>Signalwörter</b> wie heute, jetzt, früher, gestern zeigen die Zeit. Sie sind <b>keine Verben</b>.</p>
+  <section class="learn" aria-labelledby="learnH">
+    <h2 id="learnH">Erst lesen: Die vier Zeitformen</h2>
+    <p>Verben verraten, <b>wann</b> etwas passiert. Dafür ändern sie ihre Form. Diese Formen heißen <b>Zeitformen</b>. Im Deutschen gibt es vier, die du kennen musst.</p>
+
+    <svg class="zeitstrahl" viewBox="0 0 720 150" role="img" aria-label="Zeitstrahl: Plusquamperfekt ganz früh, Präteritum und Perfekt in der Vergangenheit, Präsens jetzt">
+      <line x1="20" y1="78" x2="690" y2="78" class="axis"/>
+      <path d="M690 70 L708 78 L690 86 z" class="axisfill"/>
+      <circle cx="120" cy="78" r="12" class="c-pq"/>
+      <text x="120" y="36" class="name t-pq" text-anchor="middle">Plusquamperfekt</text>
+      <text x="120" y="58" class="ex" text-anchor="middle">er hatte gespielt</text>
+      <circle cx="350" cy="78" r="12" class="c-pr"/>
+      <text x="350" y="36" class="name t-pr" text-anchor="middle">Präteritum · Perfekt</text>
+      <text x="350" y="58" class="ex" text-anchor="middle">er spielte · er hat gespielt</text>
+      <circle cx="600" cy="78" r="14" class="c-p"/>
+      <text x="600" y="36" class="name t-p" text-anchor="middle">Präsens</text>
+      <text x="600" y="58" class="ex" text-anchor="middle">er spielt</text>
+      <text x="600" y="118" class="now" text-anchor="middle">JETZT</text>
+      <text x="120" y="118" class="lbl" text-anchor="middle">noch früher</text>
+      <text x="350" y="118" class="lbl" text-anchor="middle">vorbei</text>
+    </svg>
+
+    <div class="zf-cards">
+      <article class="zfc p">
+        <h3>Präsens <span>Gegenwart</span></h3>
+        <p><b>Wann?</b> Es passiert <b>jetzt</b> oder <b>immer wieder</b>.</p>
+        <p><b>Wie gebaut?</b> Ein Wort. Bei er, sie, es meist mit <b>-t</b>: er spiel<b>t</b>, sie läuf<b>t</b>.</p>
+        <p class="bsp">Tom <b>spielt</b> Fußball.<br>Ich <b>esse</b> ein Eis.</p>
+        <p class="sig">Signalwörter: heute, jetzt, gerade, immer</p>
+      </article>
+      <article class="zfc pr">
+        <h3>Präteritum <span>Vergangenheit zum Schreiben</span></h3>
+        <p><b>Wann?</b> Es ist <b>schon vorbei</b>. So schreibt man Geschichten und Märchen.</p>
+        <p><b>Wie gebaut?</b> <b>Ein Wort.</b> Regelmäßig mit <b>-te</b>: spiel<b>te</b>. Unregelmäßig ändert sich der Vokal: l<b>ie</b>f, <b>a</b>ß, f<b>u</b>hr.</p>
+        <p class="bsp">Tom <b>spielte</b> gestern Fußball.<br>Ich <b>aß</b> ein Eis.</p>
+        <p class="sig">Signalwörter: gestern, früher, damals, es war einmal</p>
+      </article>
+      <article class="zfc pf">
+        <h3>Perfekt <span>Vergangenheit zum Erzählen</span></h3>
+        <p><b>Wann?</b> Auch <b>schon vorbei</b>. So <b>erzählt</b> man mündlich: „Ich habe …“</p>
+        <p><b>Wie gebaut?</b> <b>Zwei Teile:</b> <b>hat</b> oder <b>ist</b> + Partizip II am Satzende. Das Partizip II: <b>ge</b>spiel<b>t</b>, <b>ge</b>lauf<b>en</b>.</p>
+        <p class="bsp">Tom <b>hat</b> Fußball <b>gespielt</b>.<br>Ich <b>bin</b> nach Hause <b>gelaufen</b>.</p>
+        <p class="sig">Bei Bewegung (laufen, gehen, fahren, springen) nimmt man <b>sein</b>: ich bin, er ist.</p>
+      </article>
+      <article class="zfc pq">
+        <h3>Plusquamperfekt <span>Vor-Vergangenheit</span></h3>
+        <p><b>Wann?</b> Es passierte <b>noch früher</b> als etwas anderes, das auch schon vorbei ist.</p>
+        <p><b>Wie gebaut?</b> <b>Zwei Teile:</b> <b>hatte</b> oder <b>war</b> + Partizip II.</p>
+        <p class="bsp"><b>Nachdem</b> Tom Fußball <b>gespielt hatte</b>, aß er ein Eis.<br><span class="small">Zuerst Fußball (Plusquamperfekt), danach Eis (Präteritum).</span></p>
+        <p class="sig">Signalwort: <b>nachdem</b></p>
+      </article>
     </div>
-  </details>
+
+    <div class="story">
+      <h3>Eine Geschichte, alle vier Zeitformen</h3>
+      <p><span class="mk pq">Nachdem Tom seine Hausaufgaben gemacht hatte,</span> <span class="mk pr">ging er auf den Bolzplatz.</span>
+      Abends erzählt er seiner Oma: <span class="mk pf">„Ich habe zwei Tore geschossen!“</span> <span class="mk p">Jetzt liegt er müde auf dem Sofa.</span></p>
+    </div>
+
+    <div class="trick">
+      <h3>Der Trick: Woran erkenne ich die Zeitform?</h3>
+      <ol>
+        <li><b>Zähl die Teile des Verbs.</b></li>
+        <li><b>Ein Wort?</b> Passiert es jetzt → <span class="tag p">Präsens</span> (er spielt). Ist es vorbei, mit -te oder anderem Vokal → <span class="tag pr">Präteritum</span> (er spielte, er lief).</li>
+        <li><b>Zwei Teile?</b> Schau aufs Hilfsverb: <b>hat / ist</b> → <span class="tag pf">Perfekt</span>. <b>hatte / war</b> → <span class="tag pq">Plusquamperfekt</span>.</li>
+      </ol>
+      <p class="small"><b>Achtung:</b> Wörter wie heute, gestern oder früher sind <b>keine Verben</b>. Sie sind Signalwörter und geben dir nur einen Hinweis.</p>
+    </div>
+
+    <table class="zf">
+      <tr><th></th><th>spielen</th><th>laufen</th></tr>
+      <tr><td><span class="tag p">Präsens</span></td><td>er spielt</td><td>er läuft</td></tr>
+      <tr><td><span class="tag pr">Präteritum</span></td><td>er spielte</td><td>er lief</td></tr>
+      <tr><td><span class="tag pf">Perfekt</span></td><td>er <b>hat</b> gespielt</td><td>er <b>ist</b> gelaufen</td></tr>
+      <tr><td><span class="tag pq">Plusquamperfekt</span></td><td>er <b>hatte</b> gespielt</td><td>er <b>war</b> gelaufen</td></tr>
+    </table>
+    <p class="go"><a href="#tasks">Verstanden? Dann los zu den Aufgaben ↓</a></p>
+  </section>
 
   <main id="tasks" style="display:grid;gap:18px"></main>
 
