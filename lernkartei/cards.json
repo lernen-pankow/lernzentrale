@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "cards": [
   {
    "id": "d01",
@@ -6902,6 +6902,248 @@
      "Mit einem einzelnen Wort",
      "Mit „Ja“ oder „Nein“",
      "Ich schreibe den Text ab"
+    ]
+   }
+  },
+  {
+   "id": "da56",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Perfekt",
+   "front": "Partizip II von **springen**:\ner ist ___",
+   "back": "er ist **gesprungen**\nNicht „gesprung“! Unregelmäßige Verben enden im Partizip II auf **-en**.",
+   "mistake": true,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "exact": [
+     "gesprungen"
+    ]
+   }
+  },
+  {
+   "id": "da57",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Perfekt",
+   "front": "Partizip II von **schreiben**:\ner hat ___",
+   "back": "er hat **geschrieben**\nmit **ie**: geschr**ie**ben, wie schr**ie**b",
+   "mistake": true,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "exact": [
+     "geschrieben"
+    ]
+   }
+  },
+  {
+   "id": "da58",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Perfekt",
+   "front": "Partizip II von **steigen**:\ner ist ___",
+   "back": "er ist **gestiegen**\nmit **ie**: gest**ie**gen, wie st**ie**g",
+   "mistake": true,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "exact": [
+     "gestiegen"
+    ]
+   }
+  },
+  {
+   "id": "da59",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Perfekt",
+   "front": "Partizip II von **trinken**:\ner hat ___",
+   "back": "er hat **getrunken**",
+   "mistake": false,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "exact": [
+     "getrunken"
+    ]
+   }
+  },
+  {
+   "id": "da60",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Perfekt",
+   "front": "Partizip II von **laufen**:\ner ist ___",
+   "back": "er ist **gelaufen**",
+   "mistake": false,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "exact": [
+     "gelaufen"
+    ]
+   }
+  },
+  {
+   "id": "da61",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Perfekt",
+   "front": "Partizip II von **kaufen**:\ner hat ___",
+   "back": "er hat **gekauft**\nregelmäßig: ge- … -t",
+   "mistake": false,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "exact": [
+     "gekauft"
+    ]
+   }
+  },
+  {
+   "id": "da62",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Perfekt",
+   "front": "haben oder sein?\nIch ___ nach Hause gelaufen.",
+   "back": "Ich **bin** gelaufen.\nBei Bewegung (laufen, gehen, fahren, springen) nimmt man **sein**.",
+   "mistake": false,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "choice": [
+     "bin",
+     "habe"
+    ]
+   }
+  },
+  {
+   "id": "da63",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Perfekt",
+   "front": "haben oder sein?\nWir ___ ein Eis gegessen.",
+   "back": "Wir **haben** gegessen.\nKeine Bewegung → **haben**.",
+   "mistake": false,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "choice": [
+     "haben",
+     "sind"
+    ]
+   }
+  },
+  {
+   "id": "da64",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Plusquamperfekt",
+   "front": "Was passt?\nNachdem wir gegessen ___, spielten wir Karten.",
+   "back": "Nachdem wir gegessen **hatten**, …\nPlusquamperfekt = hatte/war + Partizip II. Es passierte **noch früher**.",
+   "mistake": true,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "choice": [
+     "hatten",
+     "haben",
+     "waren"
+    ]
+   }
+  },
+  {
+   "id": "da65",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Plusquamperfekt",
+   "front": "Wie bildet man das **Plusquamperfekt**?",
+   "back": "**hatte** oder **war** + Partizip II\nNachdem wir losgefahren **waren**, … · Nachdem er gegessen **hatte**, …\nSignalwort: **nachdem**",
+   "mistake": true,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "choice": [
+     "hatte oder war + Partizip II",
+     "hat oder ist + Partizip II",
+     "Verb mit -te am Ende",
+     "heute + Verb"
+    ]
+   }
+  },
+  {
+   "id": "da66",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Zeitform",
+   "front": "Welche Zeitform?\nNachdem es **geregnet hatte**, schien die Sonne.",
+   "back": "**Plusquamperfekt**: hatte + geregnet",
+   "mistake": true,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "choice": [
+     "Plusquamperfekt",
+     "Perfekt",
+     "Präteritum",
+     "Präsens"
+    ]
+   }
+  },
+  {
+   "id": "da67",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Zeitform",
+   "front": "Ist **heute** ein Verb?",
+   "back": "**Nein.** heute, früher, gestern, jetzt sind **Signalwörter**. Sie zeigen die Zeit an.\nVerben sind Tätigkeiten: spielen, gab, kämpften.",
+   "mistake": true,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "choice": [
+     "Nein, ein Signalwort für die Zeit",
+     "Ja, ein Verb im Präsens",
+     "Ja, ein Verb in der Vergangenheit",
+     "Nein, ein Nomen"
+    ]
+   }
+  },
+  {
+   "id": "da68",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Aufgaben lesen",
+   "front": "In der Aufgabe steht: **„Setze die Verben aus dem Kasten ein.“** Was machst du?",
+   "back": "Ich nehme **nur** die Verben **aus dem Kasten** und passe die Form an den Satz an (z. B. treffen → trifft).\nKeine eigenen Wörter erfinden!",
+   "mistake": true,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "choice": [
+     "Nur Verben aus dem Kasten nehmen und die Form anpassen",
+     "Eigene Verben ausdenken, die passen",
+     "Irgendein Wort einsetzen",
+     "Die Verben aus dem Kasten unverändert abschreiben"
+    ]
+   }
+  },
+  {
+   "id": "da69",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Rechtschreibung",
+   "front": "Schreib richtig:\nEr ___ (haben, Präteritum) gute Karten.",
+   "back": "Er **hatte** gute Karten.\nKurzes a → **tt**: hat-te",
+   "mistake": true,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "exact": [
+     "hatte"
+    ]
+   }
+  },
+  {
+   "id": "da70",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Rechtschreibung",
+   "front": "Schreib richtig:\nDas Auto hatte eine ___ (P…e).",
+   "back": "eine **Panne**\nKurzes a → **nn**: Pan-ne. Nomen groß!",
+   "mistake": true,
+   "lesson": "Probearbeit und Arbeitsheft S. 24-27",
+   "added": "2026-12-12",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Panne"
     ]
    }
   }
