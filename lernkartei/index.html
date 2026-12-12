@@ -1,0 +1,1235 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0e1220">
+<title>Meine Lernkartei</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icons/icon-180.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+</head>
+<body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: one narrow phone-first column — a desk (bg) with a ruled index card in the middle and the card box below it. */
+:root {
+  --bg: #e6ebf2;
+  --surface: #ffffff;
+  --ink: #1b2742;
+  --muted: #5a6680;
+  --line: #d3dae6;
+  --accent: #2f4fd8;
+  --accent-ink: #ffffff;
+  --hi: #ffe14d;
+  --on-hi: #1b2742;
+  --red: #e0474c;
+  --rule: #cbd8f0;
+  --card: #fffefa;
+  --ok: #1d9a60;
+  --bad: #d4473a;
+  --s-en: #2f6fe0;
+  --s-geld: #1d9a60;
+  --s-de: #d4473a;
+  --s-other: #8a5cd6;
+  --s-ma: #d9820f;
+  --shadow: 0 1px 0 rgba(27,39,66,.06), 0 8px 24px -10px rgba(27,39,66,.25);
+  --f-display: "Baloo 2", "Nunito", system-ui, sans-serif;
+  --f-body: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-card: "Patrick Hand", "Comic Sans MS", "Segoe Print", cursive;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11161f; --surface: #1a2130; --ink: #e8edf7; --muted: #9ba7bf; --line: #2a3446;
+    --accent: #7e98ff; --accent-ink: #0f1626; --hi: #ffd93d; --on-hi: #1b2742; --red: #ff6b6f;
+    --rule: #2b3953; --card: #1e2535; --ok: #3ccf8e; --bad: #ff6f62;
+    --s-en: #6f9dff; --s-geld: #3ccf8e; --s-de: #ff6f62; --s-other: #b893ff; --s-ma: #ffb14d;
+    --shadow: 0 1px 0 rgba(0,0,0,.3), 0 10px 28px -12px rgba(0,0,0,.7);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #11161f; --surface: #1a2130; --ink: #e8edf7; --muted: #9ba7bf; --line: #2a3446;
+  --accent: #7e98ff; --accent-ink: #0f1626; --hi: #ffd93d; --on-hi: #1b2742; --red: #ff6b6f;
+  --rule: #2b3953; --card: #1e2535; --ok: #3ccf8e; --bad: #ff6f62;
+  --s-en: #6f9dff; --s-geld: #3ccf8e; --s-de: #ff6f62; --s-other: #b893ff; --s-ma: #ffb14d;
+  --shadow: 0 1px 0 rgba(0,0,0,.3), 0 10px 28px -12px rgba(0,0,0,.7);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { min-height: 100%; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--f-body); font-size: 16px; line-height: 1.45;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 18px 40px;
+}
+.wrap { max-width: 520px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+h1, h2, h3 { font-family: var(--f-display); margin: 0; line-height: 1.1; text-wrap: balance; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible, .chip:focus-visible, .card:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.muted { color: var(--muted); }
+.label { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.num { font-variant-numeric: tabular-nums; }
+
+/* ---------- header ---------- */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.top h1 { font-size: 30px; font-weight: 800; }
+.streak {
+  display: flex; align-items: center; gap: 6px; padding: 6px 12px 6px 10px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+  font-weight: 800; font-size: 18px; white-space: nowrap;
+}
+.streak.off { color: var(--muted); }
+.streak.off .flame { filter: grayscale(1); opacity: .5; }
+
+.level { display: flex; flex-direction: column; gap: 8px; }
+.level-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.level-name { font-family: var(--f-display); font-weight: 800; font-size: 20px; }
+.level-name mark { background: linear-gradient(transparent 45%, var(--hi) 45%, var(--hi) 92%, transparent 92%); color: inherit; padding: 0 3px; }
+.bar { height: 10px; background: var(--line); border-radius: 999px; overflow: hidden; }
+.bar > i { display: block; height: 100%; background: var(--accent); border-radius: inherit; transition: width .4s ease; }
+.bar.goal > i { background: var(--ok); }
+
+/* ---------- panels ---------- */
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+
+.week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; text-align: center; }
+.day { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 12px; font-weight: 700; color: var(--muted); }
+.dot { width: 30px; height: 30px; border-radius: 50%; border: 2px dashed var(--line); display: grid; place-items: center; font-size: 14px; color: var(--accent-ink); }
+.dot.done { border: 2px solid var(--accent); background: color-mix(in srgb, var(--accent) 20%, transparent); }
+.dot.goal { border: 2px solid var(--ok); background: var(--ok); }
+.day.today { color: var(--ink); }
+
+/* ---------- start stack ---------- */
+.stack { position: relative; padding-top: 10px; }
+.stack::before, .stack::after {
+  content: ""; position: absolute; left: 14px; right: 14px; height: 20px; top: 0;
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px 14px 0 0;
+}
+.stack::after { left: 7px; right: 7px; top: 5px; }
+.start {
+  position: relative; z-index: 1; width: 100%; text-align: left; border: 1px solid var(--line);
+  background: var(--card); border-radius: 14px; padding: 0; box-shadow: var(--shadow); overflow: hidden;
+}
+.start-head { border-bottom: 2px solid var(--red); padding: 10px 18px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.start-body {
+  padding: 6px 18px 16px; font-family: var(--f-card); font-size: 24px; line-height: 32px;
+  background-image: repeating-linear-gradient(to bottom, transparent 0 31px, var(--rule) 31px 32px);
+}
+.start-body b { font-size: 46px; font-family: var(--f-display); font-weight: 800; color: var(--accent); }
+.go {
+  display: inline-flex; align-items: center; gap: 8px; background: var(--accent); color: var(--accent-ink);
+  font-family: var(--f-display); font-weight: 800; font-size: 18px; padding: 6px 16px; border-radius: 999px;
+}
+.start:disabled { cursor: default; opacity: .7; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  border: 2px solid var(--line); background: var(--surface); border-radius: 999px; padding: 6px 14px;
+  font-weight: 800; font-size: 14px; display: inline-flex; align-items: center; gap: 8px;
+}
+.chip .sw { width: 10px; height: 10px; border-radius: 50%; background: var(--c, var(--muted)); }
+.chip[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--bg); }
+
+/* ---------- box (Karteikasten) ---------- */
+.box { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; align-items: end; }
+.slot { display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; }
+.slot-count { font-family: var(--f-display); font-weight: 800; font-size: 20px; }
+.slot-pile { width: 100%; height: 86px; border-radius: 6px 6px 10px 10px; background: color-mix(in srgb, var(--accent) 10%, var(--surface)); border: 2px solid var(--line); border-top: 0; position: relative; overflow: hidden; }
+.slot-pile > i { position: absolute; left: 0; right: 0; bottom: 0; background: repeating-linear-gradient(to top, var(--card) 0 5px, var(--rule) 5px 6px); border-top: 3px solid var(--fill, var(--accent)); transition: height .4s ease; }
+.slot-name { font-size: 12px; font-weight: 800; text-align: center; line-height: 1.2; }
+.slot-when { font-size: 11px; color: var(--muted); text-align: center; line-height: 1.2; }
+.newcards { font-size: 14px; color: var(--muted); }
+
+/* ---------- session ---------- */
+.sess-top { display: flex; align-items: center; gap: 12px; }
+.x { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); font-size: 20px; line-height: 1; flex: none; }
+.sess-top .bar { flex: 1; }
+.sess-count { font-weight: 800; white-space: nowrap; }
+
+.scene { perspective: 1400px; }
+.card { display: grid; transform-style: preserve-3d; transition: transform .55s cubic-bezier(.3,.7,.3,1); }
+.card.flipped { transform: rotateY(180deg); }
+.card.instant { transition: none; }
+.face {
+  grid-area: 1 / 1; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow);
+  display: flex; flex-direction: column; min-height: 330px; overflow: hidden;
+}
+.back { transform: rotateY(180deg); }
+.card-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 12px 16px 10px; border-bottom: 2px solid var(--red); }
+.tag { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--tagc); border: 2px solid var(--tagc); border-radius: 6px; padding: 1px 7px; }
+.topic { font-size: 13px; font-weight: 700; color: var(--muted); }
+.mine { margin-left: auto; font-size: 12px; font-weight: 800; background: var(--hi); color: var(--on-hi); padding: 2px 8px; border-radius: 6px; }
+.card-body {
+  flex: 1; padding: 6px 18px 12px; font-family: var(--f-card); font-size: 23px; line-height: 32px;
+  background-image: repeating-linear-gradient(to bottom, transparent 0 31px, var(--rule) 31px 32px);
+  background-position: 0 6px; overflow-wrap: anywhere;
+}
+.card-body strong {
+  font-weight: 400; color: var(--on-hi); background: var(--hi);
+  padding: 0 4px; border-radius: 4px; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.card-foot { padding: 8px 16px 12px; font-size: 13px; font-weight: 700; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; }
+
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.btn {
+  border: 0; border-radius: 14px; padding: 14px 12px; font-family: var(--f-display); font-weight: 800; font-size: 19px;
+  display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 56px;
+}
+.btn.wide { grid-column: 1 / -1; }
+.answer { display: flex; flex-direction: column; gap: 10px; }
+.field.ans { width: 100%; font-size: 20px; padding: 14px 16px; background: var(--surface); }
+.result { border-radius: 14px; padding: 12px 16px; font-family: var(--f-display); font-weight: 800; font-size: 20px; border: 2px solid; margin-bottom: 12px; }
+.result small { display: block; font-family: var(--f-body); font-weight: 600; font-size: 15px; color: var(--ink); margin-top: 2px; overflow-wrap: anywhere; }
+.result.ok { color: var(--ok); border-color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, var(--surface)); }
+.result.bad { color: var(--bad); border-color: var(--bad); background: color-mix(in srgb, var(--bad) 10%, var(--surface)); }
+.btn.no { background: color-mix(in srgb, var(--bad) 14%, var(--surface)); color: var(--bad); border: 2px solid var(--bad); }
+.btn.yes { background: var(--ok); color: #fff; }
+.btn.ghost { background: var(--surface); border: 2px solid var(--line); }
+.btn.primary { background: var(--accent); color: var(--accent-ink); }
+.hint { text-align: center; font-size: 13px; color: var(--muted); }
+.choices { display: flex; flex-direction: column; gap: 10px; }
+.choice { display: flex; align-items: center; gap: 12px; text-align: left; background: var(--surface); color: var(--ink); border: 2px solid var(--line); border-radius: 14px; padding: 12px 14px; min-height: 56px; font-size: 17px; line-height: 1.35; }
+.choice:hover { border-color: var(--accent); }
+.choice .letter { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 15px; }
+
+/* ---------- summary ---------- */
+.sum-hero { text-align: center; display: flex; flex-direction: column; gap: 6px; align-items: center; }
+.sum-hero h2 { font-size: 34px; font-weight: 800; }
+.sum-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 8px; text-align: center; }
+.stat b { display: block; font-family: var(--f-display); font-size: 30px; font-weight: 800; line-height: 1.1; }
+.stat.ok b { color: var(--ok); } .stat.bad b { color: var(--bad); } .stat.pts b { color: var(--accent); }
+.redo { display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.redo li { font-family: var(--f-card); font-size: 19px; line-height: 1.3; padding: 8px 12px; border-left: 4px solid var(--bad); background: var(--card); border-radius: 0 10px 10px 0; }
+
+.hello { margin: 2px 0 0; font-weight: 700; }
+.syncnote { margin: -8px 0 0; font-size: 13px; }
+/* ---------- mana ---------- */
+.pips { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.pip { width: 22px; height: 22px; transform: rotate(45deg) scale(.8); border-radius: 5px; border: 2px dashed var(--line); }
+.pip.on { border: 2px solid var(--s-other); background: var(--s-other); box-shadow: 0 0 10px color-mix(in srgb, var(--s-other) 55%, transparent); }
+.pipnum { margin-left: 6px; font-family: var(--f-display); font-weight: 800; font-size: 20px; }
+.unitform { display: flex; flex-direction: column; gap: 10px; }
+.unitform .actions .btn { min-height: 46px; }
+.mlist { display: flex; flex-direction: column; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.mlist li { display: flex; align-items: center; gap: 10px; font-size: 14px; padding: 6px 0; border-top: 1px solid var(--line); }
+.mday { width: 24px; font-weight: 800; color: var(--muted); flex: none; }
+.mwhat { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.mpts { color: var(--s-other); flex: none; }
+.mpts.neg { color: var(--muted); }
+.x.mdel { width: 32px; height: 32px; font-size: 16px; }
+.x:disabled { opacity: .35; cursor: default; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+.row > .field { flex: 1 1 160px; }
+.field {
+  min-width: 0; font: inherit; color: var(--ink); background: var(--bg);
+  border: 2px solid var(--line); border-radius: 10px; padding: 10px 12px;
+}
+.field:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
+textarea.code { width: 100%; resize: vertical; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 12px; word-break: break-all; }
+.btn.small { font-size: 16px; min-height: 46px; padding: 8px 16px; }
+details.panel > summary { cursor: pointer; list-style-position: inside; }
+details.panel:not([open]) { gap: 0; }
+.note { background: color-mix(in srgb, var(--hi) 35%, var(--surface)); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; font-size: 14px; }
+.empty { text-align: center; padding: 24px 12px; display: flex; flex-direction: column; gap: 8px; }
+.toast {
+  position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translate(-50%, 20px);
+  background: var(--ink); color: var(--bg); padding: 12px 18px; border-radius: 14px; font-weight: 800; box-shadow: var(--shadow);
+  opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; max-width: calc(100% - 32px); text-align: center; z-index: 20;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+footer { font-size: 13px; color: var(--muted); text-align: center; }
+
+@media (prefers-reduced-motion: reduce) {
+  .card, .bar > i, .slot-pile > i, .toast { transition: none; }
+}
+</style>
+
+<div class="wrap" id="app">
+  <div class="top"><h1>Meine Lernkartei</h1></div>
+  <div class="panel empty"><p class="muted">Karten werden geladen …</p></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  // Leitner intervals in days per Fach (box)
+  const INTERVAL = { 1: 1, 2: 2, 3: 4, 4: 7, 5: 14 };
+  const BOX_WHEN = { 1: "jeden Tag", 2: "alle 2 Tage", 3: "alle 4 Tage", 4: "jede Woche", 5: "alle 2 Wochen" };
+  const ROUND = 10;
+  const GOAL_BONUS = 25;
+  const LEVELS = ["Neuling", "Lernstarter", "Wissenssammler", "Kartenprofi", "Gedächtnis-Ass", "Wissensmeister", "Superhirn", "Legende"];
+  const SUBJECT_COLOR = { "Englisch": "var(--s-en)", "Geld & Wirtschaft": "var(--s-geld)", "Deutsch": "var(--s-de)", "Mathe": "var(--s-ma)", "Mathe-Arbeit": "var(--s-ma)" };
+  const WEEKDAYS = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
+
+  const app = document.getElementById("app");
+  const toastEl = document.getElementById("toast");
+
+  const store = {
+    cards: new Map(),
+    progress: new Map(),
+    stats: { points: 0, streak: 0, best: 0, lastDay: null, goal: 10 },
+    days: new Map(),
+    mana: new Map(),     // Monday date → { week, entries: [{ id, date, kind, pts, note, deleted? }] }
+  };
+  // Mana: 10 = one Magic booster. The learner logs study units; parents add bonuses and redeemed boosters.
+  const BOOSTER = 10;
+  const UNITS_PER_DAY = 3;
+  const MANA_KIND = { einheit: "Lerneinheit", serie: "7 Tage Serie", schrift: "Schönschrift", detektiv: "Fehlerdetektiv", note: "Bessere Note", booster: "Booster eingelöst", summe: "Wochensumme" };
+  let manaForm = null;
+  let evalOpen = false;
+  let evalWeek = null;
+  // Progress is cached in this browser. Signed in on claude.ai as owner or editor, it is also kept in the
+  // artifact's database (see "shared save"); otherwise a code carries it to another device.
+  const KEY = "lernkartei-v1";
+  let pending = false;   // local changes not yet confirmed by the database
+  let synced = false;    // this browser has been in sync with the database before
+  const loaded = { cards: false, progress: true };
+  let storageOk = true;
+  let learner = "";
+  let netNote = "";
+  let codeOpen = false;
+  let confirmImport = null;
+  let view = "home";
+  let session = null;
+  let filter = "Alle";
+  try { filter = localStorage.getItem("lk-filter") || "Alle"; } catch (e) {}
+
+  // ---------- helpers ----------
+  const pad = n => String(n).padStart(2, "0");
+  const ymd = d => d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  const today = () => ymd(new Date());
+  function addDays(s, n) { const [y, m, d] = s.split("-").map(Number); return ymd(new Date(y, m - 1, d + n)); }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+  function fmt(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>"); }
+  function plain(s) { return String(s || "").replace(/\*\*/g, "").replace(/\n/g, " "); }
+  const colorOf = subj => SUBJECT_COLOR[subj] || "var(--s-other)";
+  function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+  function levelFor(p) { let L = 1; while (p >= 50 * L * (L + 1)) L++; return L; }
+  const levelStart = L => 50 * (L - 1) * L;
+  const levelName = L => LEVELS[Math.min(L, LEVELS.length) - 1];
+
+  function effectiveStreak() {
+    const s = store.stats, t = today();
+    return (s.lastDay === t || s.lastDay === addDays(t, -1)) ? (s.streak || 0) : 0;
+  }
+  const dayDoc = d => store.days.get(d) || { date: d, reviewed: 0, right: 0, wrong: 0, goalHit: false, results: {} };
+  const boxOf = id => { const p = store.progress.get(id); return p && p.box ? p.box : 0; };
+  function isDue(id) { const p = store.progress.get(id); return !p || !p.due || p.due <= today(); }
+  const matches = c => filter === "Alle" || c.subject === filter;
+  function filteredCards() { return [...store.cards.values()].filter(matches); }
+
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toast.t);
+    toast.t = setTimeout(() => toastEl.classList.remove("show"), 2600);
+  }
+
+  // ---------- saving in this browser ----------
+  function loadLocal() {
+    try {
+      const raw = localStorage.getItem(KEY);
+      if (!raw) return;
+      const j = JSON.parse(raw);
+      learner = j.name || learner;
+      store.progress = new Map(Object.entries(j.progress || {}));
+      store.stats = Object.assign({ points: 0, streak: 0, best: 0, lastDay: null, goal: 10 }, j.stats || {});
+      store.days = new Map(Object.entries(j.days || {}));
+      store.mana = new Map(Object.entries(j.mana || {}));
+      pending = !!j.pending;
+      synced = !!j.synced;
+    } catch (e) { storageOk = false; }
+  }
+  function saveLocal() {
+    const days = {};
+    [...store.days.keys()].sort().slice(-30).forEach(k => days[k] = store.days.get(k));
+    try {
+      localStorage.setItem(KEY, JSON.stringify({ name: learner, progress: Object.fromEntries(store.progress), stats: store.stats, days, mana: Object.fromEntries(store.mana), pending, synced }));
+    } catch (e) { storageOk = false; }
+  }
+
+  async function loadCards() {
+    try {
+      const res = await fetch("cards.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error(res.status);
+      const j = await res.json();
+      store.cards = new Map((j.cards || []).map(c => [c.id, c]));
+      loaded.cards = true;
+      netNote = "";
+    } catch (e) {
+      netNote = "Die Karten lassen sich gerade nicht laden. Prüfe die Internetverbindung und lade die Seite neu.";
+    }
+    if (view === "home") render();
+  }
+
+  // ---------- progress code (for Claude or another device) ----------
+  function makeCode() {
+    const c = {};
+    store.progress.forEach((p, id) => { c[id] = [p.box || 0, p.due || "", p.right || 0, p.wrong || 0, p.lastOk ? 1 : 0, p.last || "", p.lastWrong || ""]; });
+    const d = {};
+    [...store.days.keys()].sort().slice(-14).forEach(k => { const x = store.days.get(k); d[k] = [x.reviewed || 0, x.right || 0, x.wrong || 0, x.goalHit ? 1 : 0]; });
+    // Mana: the last 8 weeks in full; older weeks shrink to their sum plus boosters, so balance and record survive a restore.
+    const m = {}, wks = [...store.mana.keys()].sort();
+    wks.forEach((k, i) => {
+      const es = store.mana.get(k).entries || [];
+      if (i >= wks.length - 8) { m[k] = es; return; }
+      const live = es.filter(e => !e.deleted);
+      if (live.some(e => e.id.startsWith("sum-"))) { m[k] = live; return; }
+      m[k] = [{ id: "sum-" + k, date: k, kind: "summe", pts: weekMana(k), note: "" }].concat(live.filter(e => e.kind === "booster"));
+    });
+    const s = store.stats;
+    const obj = { v: 1, n: learner, t: today(), s: [s.points || 0, s.streak || 0, s.best || 0, s.lastDay || ""], c, d, m };
+    return "LK1-" + btoa(unescape(encodeURIComponent(JSON.stringify(obj))));
+  }
+  function readCode(str) {
+    const m = String(str || "").replace(/\s+/g, "");
+    if (!m.startsWith("LK1-")) throw new Error("format");
+    const o = JSON.parse(decodeURIComponent(escape(atob(m.slice(4)))));
+    if (!o || o.v !== 1) throw new Error("format");
+    return o;
+  }
+  // With the shared save the code is merged into the common state; without it, it replaces this browser's state.
+  function applyCode(o) {
+    const incoming = {
+      progress: new Map(Object.entries(o.c || {}).map(([id, a]) => [id, { box: a[0], due: a[1] || undefined, right: a[2], wrong: a[3], lastOk: !!a[4], last: a[5] || undefined, lastWrong: a[6] || undefined }])),
+      stats: Object.assign({}, store.stats, { points: o.s[0], streak: o.s[1], best: o.s[2], lastDay: o.s[3] || null }),
+      days: new Map(Object.entries(o.d || {}).map(([k, a]) => [k, { date: k, reviewed: a[0], right: a[1], wrong: a[2], goalHit: !!a[3], results: {} }])),
+      mana: new Map(Object.entries(o.m || {}).map(([k, es]) => [k, { week: k, entries: es }])),
+    };
+    const m = sync.ready ? mergeState(store, incoming) : incoming;
+    if (!sync.ready) learner = o.n || learner;
+    store.progress = m.progress; store.stats = m.stats; store.days = m.days; store.mana = m.mana;
+    changed(["main", ...m.days.keys(), ...[...m.mana.keys()].map(k => "m:" + k)]);
+  }
+
+  // ---------- mana ----------
+  function weekOf(d) {
+    const [y, m, dn] = d.split("-").map(Number);
+    return addDays(d, -((new Date(y, m - 1, dn).getDay() + 6) % 7));
+  }
+  function weekLabel(wk) {
+    const [y, m, d] = wk.split("-").map(Number);
+    const thu = new Date(y, m - 1, d + 3), jan4 = new Date(thu.getFullYear(), 0, 4);
+    const kw = 1 + Math.round(((thu - jan4) / 864e5 - 3 + (jan4.getDay() + 6) % 7) / 7);
+    const f = x => x.getDate() + "." + (x.getMonth() + 1) + ".";
+    return "KW " + kw + " · " + f(new Date(y, m - 1, d)) + "–" + f(new Date(y, m - 1, d + 6));
+  }
+  const liveEntries = wk => ((store.mana.get(wk) || {}).entries || []).filter(e => !e.deleted);
+  const weekMana = wk => liveEntries(wk).reduce((s, e) => s + (e.pts > 0 ? e.pts : 0), 0);
+  function manaTotals() {
+    let bal = 0, boosters = 0, best = 0;
+    store.mana.forEach((w, k) => {
+      liveEntries(k).forEach(e => { bal += e.pts; if (e.kind === "booster") boosters++; });
+      best = Math.max(best, weekMana(k));
+    });
+    return { bal, boosters, best };
+  }
+  function weekStats(wk) {
+    const es = liveEntries(wk);
+    let days = 0, cards = 0, right = 0;
+    for (let i = 0; i < 7; i++) {
+      const x = store.days.get(addDays(wk, i));
+      if (x && x.reviewed) { days++; cards += x.reviewed; right += x.right || 0; }
+    }
+    return { mana: weekMana(wk), units: es.filter(e => e.kind === "einheit").length, days, cards, pct: cards ? Math.round(right / cards * 100) : 0 };
+  }
+  // Adds an entry without saving; returns the dirty key for changed().
+  function pushMana(kind, pts, note, id) {
+    const d = today(), wk = weekOf(d);
+    const w = store.mana.has(wk) ? clone(store.mana.get(wk)) : { week: wk, entries: [] };
+    id = id || d + "-" + Math.random().toString(36).slice(2, 8);
+    if (!w.entries.some(e => e.id === id)) w.entries.push({ id, date: d, kind, pts, note: note || "" });
+    store.mana.set(wk, w);
+    return "m:" + wk;
+  }
+  const addMana = (kind, pts, note) => changed([pushMana(kind, pts, note)]);
+  function removeMana(wk, id) {
+    const w = clone(store.mana.get(wk) || { week: wk, entries: [] });
+    const e = w.entries.find(x => x.id === id);
+    if (!e) return;
+    e.deleted = true;   // a tombstone, so merging with an older copy cannot bring it back
+    store.mana.set(wk, w);
+    changed(["m:" + wk]);
+  }
+  function mergeMana(a, b) {
+    const out = new Map(a);
+    b.forEach((w, k) => {
+      const x = out.get(k);
+      if (!x) { out.set(k, w); return; }
+      // A week shrunk to its sum (from a code) never mixes with the same week in full.
+      const isSum = v => (v.entries || []).some(e => e.id.startsWith("sum-"));
+      if (isSum(w) && !isSum(x)) return;
+      if (isSum(x) && !isSum(w)) { out.set(k, w); return; }
+      const byId = new Map((x.entries || []).map(e => [e.id, e]));
+      (w.entries || []).forEach(e => { const o = byId.get(e.id); byId.set(e.id, o && o.deleted ? o : e); });
+      out.set(k, { week: k, entries: [...byId.values()] });
+    });
+    return out;
+  }
+
+  // ---------- shared save (claude.ai database) ----------
+  // One document holds cards + stats, one document per day holds that day's answers, one per week its Mana.
+  // Writes are last-writer-wins; merging only happens when this browser has unsynced changes.
+  const DOC = "lernkartei/lewin", DAYS = DOC + "/tage", MANA = DOC + "/mana";
+  const STATS0 = { points: 0, streak: 0, best: 0, lastDay: null, goal: 10 };
+  const sync = { db: null, mode: "start", ready: false, slow: false, writing: false, failed: false, retried: false, dirty: new Set() };
+  const clone = o => JSON.parse(JSON.stringify(o));
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+
+  function pickCard(a, b) {
+    if (!a || !b) return a || b;
+    const la = a.last || "", lb = b.last || "";
+    if (la !== lb) return la > lb ? a : b;
+    return (a.right || 0) + (a.wrong || 0) >= (b.right || 0) + (b.wrong || 0) ? a : b;
+  }
+  function mergeState(a, b) {
+    const progress = new Map(a.progress);
+    b.progress.forEach((p, id) => progress.set(id, pickCard(progress.get(id), p)));
+    const days = new Map(a.days);
+    b.days.forEach((d, k) => { const x = days.get(k); if (!x || (d.reviewed || 0) > (x.reviewed || 0)) days.set(k, d); });
+    const sa = a.stats, sb = b.stats, da = sa.lastDay || "", dbl = sb.lastDay || "";
+    const later = dbl > da || (dbl === da && (sb.streak || 0) > (sa.streak || 0)) ? sb : sa;
+    const stats = Object.assign({}, sa, { points: Math.max(sa.points || 0, sb.points || 0), best: Math.max(sa.best || 0, sb.best || 0), streak: later.streak || 0, lastDay: later.lastDay || null });
+    return { progress, stats, days, mana: mergeMana(a.mana || new Map(), b.mana || new Map()) };
+  }
+
+  function syncText() {
+    if (sync.mode === "local") return "Gespeichert auf diesem Gerät. Sonntags geht der Wochencode an Claude.";
+    if (sync.mode === "start") return "";
+    if (!sync.ready) return sync.slow ? "Der gemeinsame Speicher antwortet gerade nicht. Dein Fortschritt wird hier gespeichert und später übertragen." : "Verbinde mit dem gemeinsamen Speicher …";
+    if (sync.failed) return "Noch nicht übertragen. Wird beim nächsten Mal nachgeholt.";
+    return "☁️ Gespeichert für alle Geräte";
+  }
+  function renderSyncNote() { const el = document.getElementById("syncnote"); if (el) el.textContent = syncText(); }
+  // Re-render the home view after a remote change, unless someone is typing there.
+  function remoteRender() {
+    const a = document.activeElement;
+    if (view === "home" && !(a && /^(INPUT|TEXTAREA)$/.test(a.tagName))) renderHome();
+    else renderSyncNote();
+  }
+  function goLocal() { sync.mode = "local"; sync.ready = false; remoteRender(); }
+
+  function changed(keys) {
+    keys.forEach(k => sync.dirty.add(k));
+    pending = true;
+    saveLocal();
+    flush();
+  }
+  async function flush() {
+    if (!sync.ready || sync.writing || !sync.dirty.size) return;
+    sync.writing = true;
+    const keys = [...sync.dirty];
+    sync.dirty.clear();
+    try {
+      for (const k of keys) {
+        if (k === "main") await sync.db.doc(DOC).set({ name: learner, progress: Object.fromEntries(store.progress), stats: store.stats, updated: new Date().toISOString() });
+        else if (k.startsWith("m:")) await sync.db.collection(MANA).doc(k.slice(2)).set(store.mana.get(k.slice(2)) || { week: k.slice(2), entries: [] });
+        else await sync.db.collection(DAYS).doc(k).set(Object.assign({}, dayDoc(k)));
+      }
+      sync.failed = false; sync.retried = false;
+    } catch (e) {
+      keys.forEach(k => sync.dirty.add(k));
+      sync.failed = true;
+      const code = e && e.code;
+      if (["revoked", "not_granted", "capability_disabled", "capability_removed", "invalid_argument"].includes(code)) { sync.writing = false; goLocal(); return; }
+    }
+    sync.writing = false;
+    if (sync.dirty.size && !sync.failed) return flush();
+    if (!sync.dirty.size) { pending = false; synced = true; saveLocal(); }
+    else if (!sync.retried) { sync.retried = true; setTimeout(flush, 3000 + Math.random() * 4000); }
+    renderSyncNote();
+  }
+
+  // First contact: take the database's state, merging in this browser's changes if it has any.
+  function adopt(rm, rdays, rmana) {
+    const remote = {
+      progress: new Map(Object.entries((rm && rm.progress) || {}).map(([k, v]) => [k, clone(v)])),
+      stats: Object.assign({}, STATS0, clone((rm && rm.stats) || {})),
+      days: new Map(rdays.filter(d => d && d.date).map(d => [d.date, clone(d)])),
+      mana: new Map(rmana.filter(w => w && w.week).map(w => [w.week, clone(w)])),
+    };
+    let m = remote;
+    if (!rm || pending || !synced) {
+      m = mergeState(remote, store);
+      if (!rm || JSON.stringify(Object.fromEntries(m.progress)) !== JSON.stringify(rm.progress || {}) || JSON.stringify(m.stats) !== JSON.stringify(remote.stats)) sync.dirty.add("main");
+      m.days.forEach((d, k) => { if (JSON.stringify(d) !== JSON.stringify(remote.days.get(k))) sync.dirty.add(k); });
+      m.mana.forEach((w, k) => { if (JSON.stringify(w) !== JSON.stringify(remote.mana.get(k))) sync.dirty.add("m:" + k); });
+    }
+    if (rm && rm.name) learner = rm.name;
+    store.progress = m.progress; store.stats = m.stats; store.days = m.days; store.mana = m.mana;
+    saveLocal();
+  }
+
+  function subscribe() {
+    const fail = e => { if (e && e.code === "revoked") goLocal(); };
+    sync.db.doc(DOC).onSnapshot(snap => {
+      const md = snap.metadata;
+      if (md.fromCache || md.hasPendingWrites || !snap.exists || sync.writing || sync.dirty.has("main")) return;
+      const d = snap.data();
+      store.progress = new Map(Object.entries(d.progress || {}).map(([k, v]) => [k, clone(v)]));
+      store.stats = Object.assign({}, STATS0, clone(d.stats || {}));
+      if (d.name) learner = d.name;
+      saveLocal(); remoteRender();
+    }, fail);
+    sync.db.collection(DAYS).orderBy("date", "desc").limit(31).onSnapshot(snap => {
+      if (snap.metadata.fromCache) return;
+      let any = false;
+      snap.docChanges().forEach(ch => {
+        if (ch.type === "removed" || ch.doc.metadata.hasPendingWrites) return;
+        const d = ch.doc.data();
+        if (!d || !d.date || sync.writing || sync.dirty.has(d.date)) return;
+        store.days.set(d.date, clone(d)); any = true;
+      });
+      if (any) { saveLocal(); remoteRender(); }
+    }, fail);
+    sync.db.collection(MANA).onSnapshot(snap => {
+      if (snap.metadata.fromCache) return;
+      let any = false;
+      snap.docChanges().forEach(ch => {
+        if (ch.type === "removed" || ch.doc.metadata.hasPendingWrites) return;
+        const w = ch.doc.data();
+        if (!w || !w.week || sync.writing || sync.dirty.has("m:" + w.week)) return;
+        store.mana.set(w.week, clone(w)); any = true;
+      });
+      if (any) { saveLocal(); remoteRender(); }
+    }, fail);
+  }
+
+  async function startSync() {
+    const c = window.claude;
+    if (!c || typeof c.use !== "function") return goLocal();
+    let db = null, user = null, canWrite = false;
+    try { [db, user] = await Promise.all([c.use("db"), c.use("user")]); } catch (e) {}
+    try { canWrite = !!(user && await user.canEdit()); } catch (e) {}
+    if (!db || !canWrite) return goLocal();
+    sync.db = db; sync.mode = "cloud"; renderSyncNote();
+    const timer = setTimeout(() => { sync.slow = true; renderSyncNote(); }, 10000);
+    let main, days, mana;
+    for (let i = 0; ; i++) {
+      try { [main, days, mana] = await Promise.all([db.doc(DOC).get(), db.collection(DAYS).get(), db.collection(MANA).get()]); break; }
+      catch (e) {
+        if (i || !e || e.code !== "unavailable") { clearTimeout(timer); return goLocal(); }
+        await wait(1000 + Math.random() * 2000);
+      }
+    }
+    clearTimeout(timer);
+    sync.slow = false;
+    adopt(main.exists ? main.data() : null, days.docs.map(d => d.data()), mana.docs.map(d => d.data()));
+    sync.ready = true;
+    subscribe();
+    remoteRender();
+    flush();
+  }
+
+  // ---------- session ----------
+  function priority(id) {
+    const p = store.progress.get(id);
+    if (p && p.box === 1) return 0;   // recent mistakes first
+    if (!p) return 1;                 // then new cards
+    return 1 + p.box;
+  }
+  function dueIds() {
+    const ids = shuffle(filteredCards().filter(c => isDue(c.id)).map(c => c.id));
+    return ids.sort((a, b) => priority(a) - priority(b));
+  }
+  function startRound(mode) {
+    let ids = mode === "free"
+      ? shuffle(filteredCards().map(c => c.id)).sort((a, b) => boxOf(a) - boxOf(b))
+      : dueIds();
+    ids = ids.slice(0, ROUND);
+    if (!ids.length) return;
+    session = { mode, queue: ids, idx: 0, requeued: new Set(), wrongIds: new Set(), firstRight: 0, firstWrong: 0, pts: 0, flipped: false, levelUp: false, goalHit: false, startStreak: effectiveStreak() };
+    view = "session";
+    render();
+  }
+
+  // ---------- answer checking ----------
+  function norm(s, strict) {
+    s = String(s || "").normalize("NFC").replace(/[’‘`´']/g, "");
+    if (!strict) s = s.toLowerCase();
+    return s.replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  }
+  function rawNorm(s, strict) {
+    s = String(s || "").normalize("NFC").replace(/[’‘`´]/g, "'").replace(/\s+/g, " ").trim()
+      .replace(/\s+([,.!?])/g, "$1").replace(/[.!]+$/, "");
+    return strict ? s : s.toLowerCase();
+  }
+  function lev(a, b) {
+    if (Math.abs(a.length - b.length) > 2) return 9;
+    let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) {
+      const cur = [i];
+      for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+    return prev[b.length];
+  }
+  function matchAlt(alt, tokens, joined) {
+    const prefix = alt.endsWith("*");
+    const a = norm(prefix ? alt.slice(0, -1) : alt, false);
+    if (a.includes(" ")) return (" " + joined + " ").includes(" " + a + " ") ? {} : null;
+    for (const t of tokens) if (t === a || (prefix && t.startsWith(a))) return {};
+    if (a.length >= 5) {
+      const max = a.length >= 9 ? 2 : 1;
+      for (const t of tokens) {
+        if (prefix ? lev(t.slice(0, a.length), a) <= 1 : lev(t, a) <= max) return prefix ? {} : { fuzzy: a };
+      }
+    }
+    return null;
+  }
+  // Returns { ok, fuzzy: [correctly spelled words the learner nearly typed] }
+  function checkAnswer(card, input) {
+    const a = card.answer || {};
+    if (!String(input).trim()) return { ok: false, fuzzy: [] };
+    // Antippen: die erste Option ist die richtige, angezeigt wird gemischt
+    if (a.choice) return { ok: norm(input) === norm(a.choice[0]), fuzzy: [] };
+    if (a.numbers) {
+      // Tausenderpunkt oder Leerzeichen zwischen Ziffern weg: „8 241“ und „8.241“ zählen als 8241
+      const nums = (String(input).replace(/(\d)[.\s](?=\d{3}(?!\d))/g, "$1").match(/\d+(?:,\d+)?/g) || []).map(x => parseFloat(x.replace(",", ".")));
+      return { ok: a.numbers.every(n => nums.some(x => Math.abs(x - n) < 1e-9)), fuzzy: [] };
+    }
+    if (a.keys) {
+      const joined = norm(input, false), tokens = joined.split(" ");
+      const fuzzy = [];
+      const ok = a.keys.every(group => group.some(alt => { const m = matchAlt(alt, tokens, joined); if (m && m.fuzzy) fuzzy.push(m.fuzzy); return !!m; }));
+      return { ok, fuzzy: ok ? fuzzy : [] };
+    }
+    const cmp = s => a.raw ? rawNorm(s, a.strict) : norm(s, a.strict);
+    const typed = cmp(input);
+    const gapLine = String(card.front || "").split("\n").find(l => /_{3,}/.test(l));
+    const ok = (a.exact || []).some(x => cmp(x) === typed || (gapLine && cmp(gapLine.replace(/_{3,}\s*(\([^)]*\))?/, x)) === typed));
+    return { ok, fuzzy: [] };
+  }
+  function answerHint(card) {
+    const a = card.answer || {};
+    if (a.choice) return "Tippe die richtige Antwort an.";
+    if (a.numbers) return a.numbers.length > 1 ? "Schreib die Zahlen auf." : "Schreib die Zahl auf.";
+    if (a.keys) return "Ein paar Stichworte reichen.";
+    if (a.strict) return "Achte auf Groß- und Kleinschreibung.";
+    return "";
+  }
+
+  function check(skip, picked) {
+    const s = session, card = store.cards.get(s.queue[s.idx]);
+    const inp = document.getElementById("ans");
+    const typed = skip ? "" : picked !== undefined ? picked : (inp ? inp.value : "");
+    if (!skip && !typed.trim()) { if (inp) inp.focus(); toast("Schreib zuerst eine Antwort, oder tippe auf „Weiß ich nicht“."); return; }
+    const res = card ? checkAnswer(card, typed) : { ok: false, fuzzy: [] };
+    s.result = { ok: res.ok, fuzzy: res.fuzzy, typed, skipped: !!skip, canOverride: !res.ok && !skip && !!(card && card.answer && card.answer.keys) };
+    flip();
+  }
+
+  function rate(ok) {
+    const s = session, id = s.queue[s.idx], t = today();
+    const typed = s.result ? s.result.typed : "";
+    const card = store.cards.get(id);
+    if (!card) { next(); return; }
+    const prev = store.progress.get(id);
+    const p = Object.assign({ box: 0, right: 0, wrong: 0 }, prev || {});
+    const wasDue = isDue(id);
+    const second = s.wrongIds.has(id);
+    let gained;
+
+    if (ok) {
+      p.right = (p.right || 0) + 1;
+      if (second) { p.box = 1; p.due = addDays(t, 1); }
+      else if (s.mode === "free" && !wasDue) { /* extra practice: keep Fach */ }
+      else { p.box = Math.min(5, (p.box || 0) + 1); p.due = addDays(t, INTERVAL[p.box]); }
+      gained = second ? 5 : 10;
+      if (!second) s.firstRight++;
+    } else {
+      p.wrong = (p.wrong || 0) + 1;
+      p.box = 1; p.due = t;
+      p.lastWrong = typed ? typed.trim().slice(0, 60) : "(weiß nicht)";
+      gained = 2;
+      if (!second) s.firstWrong++;
+      s.wrongIds.add(id);
+      if (!s.requeued.has(id)) { s.queue.push(id); s.requeued.add(id); }
+    }
+    p.last = t; p.lastOk = ok;
+
+    const st = Object.assign({}, store.stats);
+    const lvBefore = levelFor(st.points || 0);
+    let serie = false;
+    if (st.lastDay !== t) {
+      st.streak = st.lastDay === addDays(t, -1) ? (st.streak || 0) + 1 : 1;
+      st.lastDay = t;
+      st.best = Math.max(st.best || 0, st.streak);
+      serie = st.streak % 7 === 0;
+    }
+    const day = Object.assign({}, dayDoc(t));
+    day.results = Object.assign({}, day.results);
+    const r = Object.assign({ r: 0, w: 0 }, day.results[id]);
+    ok ? r.r++ : r.w++;
+    day.results[id] = r;
+    day.reviewed = (day.reviewed || 0) + 1;
+    ok ? day.right = (day.right || 0) + 1 : day.wrong = (day.wrong || 0) + 1;
+    if (!day.goalHit && day.reviewed >= (st.goal || 10)) {
+      day.goalHit = true; gained += GOAL_BONUS; s.goalHit = true;
+      toast("Tagesziel geschafft! +" + GOAL_BONUS + " Bonuspunkte");
+    }
+    st.points = (st.points || 0) + gained;
+    s.pts += gained;
+    const lvAfter = levelFor(st.points);
+    if (lvAfter > lvBefore) { s.levelUp = true; toast("Level " + lvAfter + "! Du bist jetzt " + levelName(lvAfter) + "."); }
+
+    store.progress.set(id, p);
+    store.stats = st;
+    store.days.set(t, day);
+    const keys = ["main", t];
+    if (serie) { keys.push(pushMana("serie", 1, st.streak + " Tage", "serie-" + t)); toast(st.streak + " Tage Serie! +1 Mana"); }
+    changed(keys);
+    next();
+  }
+
+  function next() {
+    session.idx++;
+    session.flipped = false;
+    session.result = null;
+    if (session.idx >= session.queue.length) { view = "summary"; render(); return; }
+    renderSession(true);
+  }
+
+  function flip() {
+    if (!session || session.flipped) return;
+    session.flipped = true;
+    const c = document.getElementById("card");
+    if (c) c.classList.add("flipped");
+    renderActions();
+  }
+
+  // ---------- rendering ----------
+  function render() {
+    if (view === "session" && session) return renderSession(false);
+    if (view === "summary" && session) return renderSummary();
+    return renderHome();
+  }
+
+  function header() {
+    const st = effectiveStreak();
+    return '<div class="top"><div><h1>Meine Lernkartei</h1>' + (learner ? '<p class="hello muted">Hallo, ' + esc(learner) + '!</p>' : "") + '</div>' +
+      '<div class="streak num' + (st ? "" : " off") + '" title="Tage hintereinander geübt"><span class="flame" aria-hidden="true">🔥</span>' + st +
+      '<span class="sr-only" style="position:absolute;left:-9999px">Tage in Folge</span></div></div>';
+  }
+
+  function manaList(wk, edit) {
+    const es = liveEntries(wk).slice().sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
+    if (!es.length) return edit ? '<p class="muted" style="margin:0;font-size:14px">Keine Einträge in dieser Woche.</p>' : "";
+    return '<ul class="mlist">' + es.map(e => {
+      const [y, m, d] = e.date.split("-").map(Number);
+      return '<li><span class="mday">' + WEEKDAYS[new Date(y, m - 1, d).getDay()] + '</span>' +
+        '<span class="mwhat">' + esc(MANA_KIND[e.kind] || e.kind) + (e.note ? ' <span class="muted">· ' + esc(e.note) + '</span>' : "") + '</span>' +
+        '<b class="num mpts' + (e.pts < 0 ? " neg" : "") + '">' + (e.pts > 0 ? "+" : "−") + Math.abs(e.pts) + '</b>' +
+        (edit ? '<button class="x mdel" type="button" data-wk="' + esc(wk) + '" data-del="' + esc(e.id) + '" aria-label="Eintrag löschen">×</button>' : "") + '</li>';
+    }).join("") + '</ul>';
+  }
+
+  function manaPanel(t) {
+    const tot = manaTotals(), bal = Math.max(0, tot.bal);
+    const toward = bal % BOOSTER, ready = Math.floor(bal / BOOSTER);
+    let pips = "";
+    for (let i = 0; i < BOOSTER; i++) pips += '<i class="pip' + (i < toward ? " on" : "") + '"></i>';
+    let h = '<section class="panel" aria-label="Mana">' +
+      '<div class="level-row"><span class="label">Mana</span><span class="muted num" style="font-size:14px">Diese Woche <b>' + weekMana(weekOf(t)) + '</b> · Rekord <b>' + tot.best + '</b></span></div>' +
+      '<div class="pips" role="img" aria-label="' + toward + ' von ' + BOOSTER + ' Mana bis zum nächsten Booster">' + pips + '<span class="num pipnum">' + toward + '/' + BOOSTER + '</span></div>' +
+      (ready
+        ? '<div class="note">🎁 <b>' + ready + ' Booster bereit!</b> Am Sonntag einlösen.</div>'
+        : '<p class="muted" style="margin:0;font-size:14px">Noch <b>' + (BOOSTER - toward) + ' Mana</b> bis zum nächsten Booster.</p>');
+    if (manaForm) {
+      const chip = (attr, v, on) => '<button class="chip" type="button" ' + attr + '="' + esc(v) + '" aria-pressed="' + on + '">' + esc(v) + '</button>';
+      h += '<div class="unitform"><span class="label">Welches Fach?</span><div class="chips">' +
+        ["Deutsch", "Mathe", "Englisch", "Anderes"].map(s => chip("data-usubj", s, manaForm.subj === s)).join("") + '</div>' +
+        '<span class="label">Wo?</span><div class="chips">' + ["Schule", "Zuhause"].map(s => chip("data-uwhere", s, manaForm.where === s)).join("") + '</div>' +
+        '<input class="field" id="unit-note" maxlength="60" placeholder="Was hast du gemacht? (freiwillig)" value="' + esc(manaForm.note || "") + '">' +
+        '<div class="actions"><button class="btn small ghost" id="unit-cancel" type="button">Abbrechen</button><button class="btn small primary" id="unit-save" type="button">Eintragen +1</button></div></div>';
+    } else {
+      h += '<button class="btn small primary" id="unit-open" type="button">+ Lerneinheit erledigt</button>';
+    }
+    return h + manaList(weekOf(t), false) + '</section>';
+  }
+
+  function evalPanel(t) {
+    const now = weekOf(t), wk = evalWeek && evalWeek < now ? evalWeek : now;
+    const s = weekStats(wk), tot = manaTotals();
+    return '<details class="panel" id="evalpanel"' + (evalOpen ? " open" : "") + '><summary class="label">Für Eltern: Wochenauswertung</summary>' +
+      '<div class="level-row" style="align-items:center"><button class="x" id="ew-prev" type="button" aria-label="Vorige Woche">‹</button>' +
+      '<b class="num">' + esc(weekLabel(wk)) + '</b><button class="x" id="ew-next" type="button" aria-label="Nächste Woche"' + (wk >= now ? " disabled" : "") + '>›</button></div>' +
+      '<div class="sum-stats"><div class="stat pts"><b class="num">' + s.mana + '</b>Mana</div><div class="stat"><b class="num">' + s.units + '</b>Lerneinheiten</div><div class="stat"><b class="num">' + s.days + '</b>Tage Lernkartei</div></div>' +
+      '<p class="muted" style="margin:0;font-size:14px">' + s.cards + ' Karten beantwortet' + (s.cards ? ', davon ' + s.pct + ' % richtig' : "") + '. Vorwoche: ' + weekMana(addDays(wk, -7)) + ' Mana.</p>' +
+      manaList(wk, true) +
+      '<span class="label">Bonus für heute eintragen</span>' +
+      '<input class="field" id="bonus-note" maxlength="60" placeholder="Notiz, z. B. Fach (freiwillig)">' +
+      '<div class="row"><button class="btn small ghost" type="button" data-bonus="schrift">Schönschrift +1</button>' +
+      '<button class="btn small ghost" type="button" data-bonus="detektiv">Fehlerdetektiv +1</button>' +
+      '<button class="btn small ghost" type="button" data-bonus="note">Bessere Note +2</button></div>' +
+      '<div class="note">Kontostand: <b class="num">' + tot.bal + ' Mana</b> · Booster bisher: <b class="num">' + tot.boosters + '</b></div>' +
+      '<button class="btn small ' + (tot.bal >= BOOSTER ? "primary" : "ghost") + '" id="booster" type="button"' + (tot.bal >= BOOSTER ? "" : " disabled") + '>Booster ausgegeben (−' + BOOSTER + ' Mana)</button>' +
+      (sync.ready ? "" :
+        '<span class="label">Zum Schluss</span>' +
+        '<button class="btn small primary" id="evalshare" type="button">Wochencode senden</button>' +
+        '<p class="muted" style="margin:0;font-size:13px">Schicken Sie den Code an Ihr Handy und fügen Sie ihn bei Claude ein. Claude macht daraus die Wochenauswertung. Der Code ist zugleich eine Sicherung des Lernstands.</p>') +
+      '</details>';
+  }
+
+  // Weekly hand-off from a device without account: share sheet where allowed, else clipboard, else the marked code.
+  function sendCode() {
+    const code = makeCode();
+    const showCode = () => {
+      codeOpen = true; renderHome();
+      const out = document.getElementById("code-out");
+      if (out) { out.value = code; out.scrollIntoView({ block: "center" }); out.focus(); out.select(); }
+      toast("Code ist markiert. Jetzt kopieren und verschicken!");
+    };
+    const copy = () => {
+      try { navigator.clipboard.writeText(code).then(() => toast("Code kopiert! Jetzt verschicken und bei Claude einfügen."), showCode); }
+      catch (e) { showCode(); }
+    };
+    if (navigator.share) navigator.share({ title: "Lernkartei-Wochencode", text: code }).then(() => toast("Wochencode gesendet!"), e => { if (!e || e.name !== "AbortError") copy(); });
+    else copy();
+  }
+
+  function openUnitForm() {
+    const t = today(), n = liveEntries(weekOf(t)).filter(e => e.kind === "einheit" && e.date === t).length;
+    if (n >= UNITS_PER_DAY) { toast("Heute hast du schon " + n + " Lerneinheiten eingetragen. Stark!"); return false; }
+    manaForm = { subj: null, where: null, note: "" };
+    return true;
+  }
+
+  function bindMana() {
+    const uo = document.getElementById("unit-open");
+    if (uo) uo.onclick = () => { if (openUnitForm()) renderHome(); };
+    const un = document.getElementById("unit-note");
+    if (un) un.oninput = () => { manaForm.note = un.value; };
+    app.querySelectorAll("[data-usubj]").forEach(b => b.onclick = () => { manaForm.subj = b.dataset.usubj; renderHome(); });
+    app.querySelectorAll("[data-uwhere]").forEach(b => b.onclick = () => { manaForm.where = b.dataset.uwhere; renderHome(); });
+    const uc = document.getElementById("unit-cancel");
+    if (uc) uc.onclick = () => { manaForm = null; renderHome(); };
+    const us = document.getElementById("unit-save");
+    if (us) us.onclick = () => {
+      if (!manaForm.subj) { toast("Tippe zuerst das Fach an."); return; }
+      addMana("einheit", 1, [manaForm.subj, manaForm.where, (manaForm.note || "").trim()].filter(Boolean).join(" · "));
+      manaForm = null;
+      toast("+1 Mana! Gut gemacht.");
+      renderHome();
+    };
+
+    const ep = document.getElementById("evalpanel");
+    if (ep) ep.ontoggle = () => { evalOpen = ep.open; };
+    const pv = document.getElementById("ew-prev");
+    if (pv) pv.onclick = () => { evalWeek = addDays(evalWeek && evalWeek < weekOf(today()) ? evalWeek : weekOf(today()), -7); renderHome(); };
+    const nx = document.getElementById("ew-next");
+    if (nx) nx.onclick = () => { if (evalWeek) evalWeek = addDays(evalWeek, 7); renderHome(); };
+    app.querySelectorAll("[data-del]").forEach(b => b.onclick = () => { removeMana(b.dataset.wk, b.dataset.del); toast("Eintrag gelöscht"); renderHome(); });
+    app.querySelectorAll("[data-bonus]").forEach(b => b.onclick = () => {
+      const k = b.dataset.bonus, note = document.getElementById("bonus-note").value.trim();
+      addMana(k, k === "note" ? 2 : 1, note);
+      toast(MANA_KIND[k] + ": +" + (k === "note" ? 2 : 1) + " Mana");
+      renderHome();
+    });
+    const es = document.getElementById("evalshare");
+    if (es) es.onclick = sendCode;
+    const bo = document.getElementById("booster");
+    if (bo) bo.onclick = () => {
+      if (manaTotals().bal < BOOSTER) return;
+      addMana("booster", -BOOSTER, "");
+      toast("Booster eingelöst. Viel Spaß beim Öffnen!");
+      renderHome();
+    };
+  }
+
+  function renderHome() {
+    const t = today();
+    const pts = store.stats.points || 0;
+    const L = levelFor(pts), from = levelStart(L), to = levelStart(L + 1);
+    const lvPct = Math.round((pts - from) / (to - from) * 100);
+    const goal = store.stats.goal || 10;
+    const td = dayDoc(t);
+    const goalPct = Math.min(100, Math.round((td.reviewed || 0) / goal * 100));
+    const cloud = sync.ready;
+    let h = header() + '<p class="muted syncnote" id="syncnote" role="status">' + esc(syncText()) + '</p>';
+
+    if (netNote) h += '<div class="note" role="alert">' + esc(netNote) + '</div>';
+    if (!storageOk) h += '<div class="note" role="alert">Dieser Browser speichert gerade nichts (vielleicht ein privates Fenster?). Dein Fortschritt geht beim Schließen verloren.</div>';
+
+    if (!learner) {
+      h += '<form class="panel" id="nameform"><label class="label" for="name-in">Wer lernt hier?</label>' +
+        '<div class="row"><input class="field" id="name-in" maxlength="24" autocomplete="given-name" placeholder="Dein Vorname">' +
+        '<button class="btn small primary" type="submit">Los</button></div>' +
+        '<p class="muted" style="margin:0;font-size:13px">' + (cloud ? "Der Name gilt auf allen Geräten." : "Jedes Handy hat seinen eigenen Fortschritt. Der Name steht später im Fortschritt-Code.") + '</p></form>';
+    }
+
+    h += '<section class="level" aria-label="Level">' +
+      '<div class="level-row"><span class="level-name">Level ' + L + ' · <mark>' + esc(levelName(L)) + '</mark></span>' +
+      '<span class="muted num">' + pts + ' / ' + to + ' Punkte</span></div>' +
+      '<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + lvPct + '"><i style="width:' + lvPct + '%"></i></div></section>';
+
+    h += manaPanel(t);
+
+    // week strip
+    let wk = "";
+    for (let i = 6; i >= 0; i--) {
+      const d = addDays(t, -i), dd = store.days.get(d);
+      const [y, m, dn] = d.split("-").map(Number);
+      const wd = WEEKDAYS[new Date(y, m - 1, dn).getDay()];
+      const cls = dd && dd.goalHit ? "goal" : (dd && dd.reviewed ? "done" : "");
+      wk += '<div class="day' + (i === 0 ? " today" : "") + '"><span class="dot ' + cls + '">' + (dd && dd.goalHit ? "✓" : "") + '</span>' + wd + '</div>';
+    }
+    h += '<section class="panel" aria-label="Tagesziel">' +
+      '<div class="level-row"><span class="label">Tagesziel</span><span class="num" style="font-weight:800">' + (td.reviewed || 0) + ' / ' + goal + ' Karten</span></div>' +
+      '<div class="bar goal"><i style="width:' + goalPct + '%"></i></div>' +
+      '<div class="week">' + wk + '</div>' +
+      (store.stats.best ? '<div class="muted" style="font-size:13px">Längste Serie: <b class="num">' + store.stats.best + '</b> Tage</div>' : "") +
+      '</section>';
+
+    const all = filteredCards();
+    if (!loaded.cards && !store.cards.size) {
+      h += '<div class="panel empty"><p class="muted">Karten werden geladen …</p></div>';
+      app.innerHTML = h; bindMana(); return;
+    }
+    if (!store.cards.size) {
+      h += '<div class="panel empty"><h3>Noch keine Karten</h3><p class="muted">Nach der nächsten Lern-Session mit Claude liegen hier deine ersten Karteikarten.</p></div>';
+      app.innerHTML = h; bindMana(); return;
+    }
+
+    const due = all.filter(c => isDue(c.id));
+    const ready = loaded.progress;
+    if (due.length) {
+      const n = Math.min(ROUND, due.length);
+      h += '<div class="stack"><button class="start" id="start" ' + (ready ? "" : "disabled") + '>' +
+        '<div class="start-head"><span class="label">Heute dran</span><span class="go">Los geht\'s →</span></div>' +
+        '<div class="start-body"><b class="num">' + due.length + '</b> ' + (due.length === 1 ? "Karte ist" : "Karten sind") + ' fällig<br>Diese Runde: ' + n + ' Karten</div></button></div>';
+    } else {
+      h += '<div class="stack"><button class="start" id="free">' +
+        '<div class="start-head"><span class="label">Alles erledigt</span><span class="go">Extra üben →</span></div>' +
+        '<div class="start-body">Für heute ist nichts mehr fällig. Super!<br>Willst du trotzdem eine Runde üben?</div></button></div>';
+    }
+
+    // subject chips
+    const subjects = [...new Set([...store.cards.values()].map(c => c.subject))].sort();
+    h += '<div class="chips" role="group" aria-label="Fach auswählen">' +
+      ['Alle'].concat(subjects).map(s => '<button class="chip" data-subj="' + esc(s) + '" aria-pressed="' + (filter === s) + '" style="--c:' + (s === "Alle" ? "var(--muted)" : colorOf(s)) + '"><span class="sw"></span>' + esc(s) + ' <span class="muted num">' + (s === "Alle" ? store.cards.size : [...store.cards.values()].filter(c => c.subject === s).length) + '</span></button>').join("") +
+      '</div>';
+
+    // Karteikasten
+    const counts = [0, 0, 0, 0, 0, 0];
+    all.forEach(c => counts[boxOf(c.id)]++);
+    const max = Math.max(1, ...counts.slice(1));
+    let slots = "";
+    for (let b = 1; b <= 5; b++) {
+      const pct = counts[b] ? Math.max(8, Math.round(counts[b] / max * 100)) : 0;
+      const fill = b === 1 ? "var(--bad)" : b === 5 ? "var(--ok)" : "var(--accent)";
+      slots += '<div class="slot"><span class="slot-count num">' + counts[b] + '</span><div class="slot-pile"><i style="height:' + pct + '%;--fill:' + fill + '"></i></div><span class="slot-name">Fach ' + b + '</span><span class="slot-when">' + BOX_WHEN[b] + '</span></div>';
+    }
+    h += '<section class="panel" aria-label="Karteikasten"><div class="level-row"><span class="label">Dein Karteikasten</span></div>' +
+      '<div class="box">' + slots + '</div>' +
+      '<div class="newcards">' + (counts[0] ? '<b class="num">' + counts[0] + '</b> neue Karten warten noch auf dich. ' : "") +
+      'Richtig gewusst: eine Karte rückt ein Fach weiter. Nicht gewusst: zurück in Fach 1.</div></section>';
+
+    h += evalPanel(t);
+
+    // progress code panel
+    h += '<details class="panel" id="codepanel"' + (codeOpen ? " open" : "") + '><summary class="label">' + (cloud ? "Fortschritt übertragen und Name" : "Wochencode und Sicherung") + '</summary>' +
+      '<p style="margin:0">' + (cloud
+        ? "Dein Fortschritt ist für alle angemeldeten Geräte gespeichert, und Claude kann ihn direkt lesen. Den Code brauchst du nur für ein Gerät, das nicht angemeldet ist."
+        : "Dein Fortschritt ist auf diesem Gerät gespeichert. Jeden Sonntag geht der Code an Claude, für die Wochenauswertung. Er ist auch eine Sicherung: Ist der Fortschritt mal weg, fügt ihr den letzten Code unten ein.") + '</p>' +
+      '<div class="row">' + (cloud ? "" : '<button class="btn small primary" id="sharecode" type="button">Code senden</button>') +
+      '<button class="btn small ' + (cloud ? "primary" : "ghost") + '" id="copycode" type="button">Code kopieren</button></div>' +
+      '<textarea class="field code" id="code-out" readonly rows="3" aria-label="Dein Fortschritt-Code"></textarea>' +
+      '<label class="label" for="code-in">' + (cloud ? "Fortschritt von einem anderen Gerät? Code hier einfügen" : "Fortschritt wiederherstellen? Code hier einfügen") + '</label>' +
+      '<textarea class="field code" id="code-in" rows="3" placeholder="LK1-…"></textarea>' +
+      (confirmImport
+        ? '<p class="note" style="margin:0">' + (cloud ? "Der Fortschritt aus dem Code wird mit dem gemeinsamen Stand zusammengelegt" : "Der Fortschritt auf diesem Gerät wird durch den Code ersetzt") + (confirmImport.n ? ' (von ' + esc(confirmImport.n) + ')' : "") + '. Wirklich?</p>' +
+          '<div class="row"><button class="btn small ghost" id="imp-no" type="button">Abbrechen</button><button class="btn small primary" id="imp-yes" type="button">Ja, übernehmen</button></div>'
+        : '<button class="btn small ghost" id="importcode" type="button">Fortschritt übernehmen</button>') +
+      (learner ? '<label class="label" for="rename">Name</label><div class="row"><input class="field" id="rename" maxlength="24" value="' + esc(learner) + '"><button class="btn small ghost" id="saverename" type="button">Ändern</button></div>' : "") +
+      '</details>';
+
+    h += '<footer>Nach jeder Lern-Session mit Claude kommen neue Karten dazu.</footer>';
+    app.innerHTML = h;
+    bindMana();
+
+    const nf = document.getElementById("nameform");
+    if (nf) nf.onsubmit = e => {
+      e.preventDefault();
+      const v = document.getElementById("name-in").value.trim();
+      if (!v) return;
+      learner = v; changed(["main"]); renderHome();
+    };
+    const cp = document.getElementById("codepanel");
+    cp.ontoggle = () => { codeOpen = cp.open; if (cp.open) document.getElementById("code-out").value = makeCode(); };
+    if (codeOpen) document.getElementById("code-out").value = makeCode();
+    const sc = document.getElementById("sharecode");
+    if (sc) sc.onclick = sendCode;
+    document.getElementById("copycode").onclick = () => {
+      const out = document.getElementById("code-out");
+      out.value = makeCode();
+      const fallback = () => { out.focus(); out.select(); toast("Code ist markiert. Jetzt kopieren!"); };
+      try {
+        navigator.clipboard.writeText(out.value).then(() => toast("Code kopiert! Füge ihn bei Claude ein."), fallback);
+      } catch (e) { fallback(); }
+    };
+    const ib = document.getElementById("importcode");
+    if (ib) ib.onclick = () => {
+      try { confirmImport = readCode(document.getElementById("code-in").value); renderHome(); }
+      catch (e) { toast("Das ist kein gültiger Code. Er fängt mit LK1- an."); }
+    };
+    const iy = document.getElementById("imp-yes");
+    if (iy) iy.onclick = () => { applyCode(confirmImport); confirmImport = null; toast("Fortschritt übernommen!"); renderHome(); };
+    const inn = document.getElementById("imp-no");
+    if (inn) inn.onclick = () => { confirmImport = null; renderHome(); };
+    const rb = document.getElementById("saverename");
+    if (rb) rb.onclick = () => {
+      const v = document.getElementById("rename").value.trim();
+      if (v) { learner = v; changed(["main"]); toast("Name gespeichert"); renderHome(); }
+    };
+
+    const sb = document.getElementById("start"); if (sb) sb.onclick = () => startRound("due");
+    const fb = document.getElementById("free"); if (fb) fb.onclick = () => startRound("free");
+    app.querySelectorAll(".chip").forEach(b => b.onclick = () => {
+      filter = b.dataset.subj;
+      try { localStorage.setItem("lk-filter", filter); } catch (e) {}
+      renderHome();
+    });
+  }
+
+  function faceHead(card) {
+    return '<div class="card-head"><span class="tag" style="--tagc:' + colorOf(card.subject) + '">' + esc(card.subject) + '</span>' +
+      (card.topic ? '<span class="topic">' + esc(card.topic) + '</span>' : "") +
+      (card.mistake ? '<span class="mine">Dein Fehler</span>' : "") + '</div>';
+  }
+
+  function renderSession(fresh) {
+    const s = session;
+    const id = s.queue[s.idx];
+    const card = store.cards.get(id) || { subject: "", front: "Diese Karte gibt es nicht mehr.", back: "" };
+    const pct = Math.round(s.idx / s.queue.length * 100);
+    const box = boxOf(id);
+    const again = s.wrongIds.has(id);
+    app.innerHTML =
+      '<div class="sess-top"><button class="x" id="quit" aria-label="Runde beenden">×</button>' +
+      '<div class="bar"><i style="width:' + pct + '%"></i></div>' +
+      '<span class="sess-count num">' + (s.idx + 1) + ' / ' + s.queue.length + '</span></div>' +
+      '<div class="scene"><div class="card instant' + (s.flipped ? " flipped" : "") + '" id="card">' +
+        '<div class="face front">' + faceHead(card) +
+          '<div class="card-body">' + fmt(card.front) + '</div>' +
+          '<div class="card-foot"><span>' + (again ? "Nochmal versuchen" : box ? "Fach " + box : "Neue Karte") + '</span><span>' + esc(answerHint(card)) + '</span></div></div>' +
+        '<div class="face back" aria-hidden="' + (!s.flipped) + '">' + faceHead(card) +
+          '<div class="card-body">' + fmt(card.back) + '</div>' +
+          '<div class="card-foot"><span>' + esc(card.lesson || "") + '</span><span>Lösung</span></div></div>' +
+      '</div></div>' +
+      '<div id="actions"></div>';
+    const c = document.getElementById("card");
+    void c.offsetWidth;
+    c.classList.remove("instant");
+    document.getElementById("quit").onclick = () => { view = s.idx > 0 ? "summary" : "home"; if (s.idx > 0) s.queue = s.queue.slice(0, s.idx); render(); };
+    renderActions();
+  }
+
+  function renderActions() {
+    const a = document.getElementById("actions");
+    if (!a) return;
+    const r = session.result;
+    const card = store.cards.get(session.queue[session.idx]);
+    const opts = card && card.answer && card.answer.choice;
+    if ((!session.flipped || !r) && opts) {
+      // Reihenfolge pro Karte einmal mischen, damit sie beim Neuzeichnen gleich bleibt
+      if (!session.order || session.order.id !== card.id + ":" + session.idx) session.order = { id: card.id + ":" + session.idx, list: shuffle(opts.slice()) };
+      a.innerHTML = '<div class="answer"><span class="label">Was stimmt?</span><div class="choices">' +
+        session.order.list.map((o, i) => '<button type="button" class="choice" data-pick="' + i + '"><span class="letter">' + "ABCD"[i] + '</span><span>' + esc(o) + '</span></button>').join("") +
+        '</div><div class="actions"><button type="button" class="btn ghost wide" id="bskip">Weiß ich nicht</button></div></div>';
+      a.querySelectorAll("[data-pick]").forEach(b => b.onclick = () => check(false, session.order.list[+b.dataset.pick]));
+      document.getElementById("bskip").onclick = () => check(true);
+      return;
+    }
+    if (!session.flipped || !r) {
+      a.innerHTML = '<form class="answer" id="ansform" autocomplete="off">' +
+        '<label class="label" for="ans">Deine Antwort</label>' +
+        '<input class="field ans" id="ans" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="Hier eintippen …">' +
+        '<div class="actions"><button type="button" class="btn ghost" id="bskip">Weiß ich nicht</button><button type="submit" class="btn primary">Prüfen</button></div></form>';
+      document.getElementById("ansform").onsubmit = e => { e.preventDefault(); check(false); };
+      document.getElementById("bskip").onclick = () => check(true);
+      const inp = document.getElementById("ans");
+      try { inp.focus({ preventScroll: true }); } catch (e) {}
+      return;
+    }
+    const back = app.querySelector(".back"); if (back) back.setAttribute("aria-hidden", "false");
+    let h;
+    if (r.ok) {
+      h = '<div class="result ok" role="status">✓ Richtig!' +
+        (r.fuzzy.length ? '<small>Achte auf die Schreibweise: <b>' + r.fuzzy.map(esc).join(", ") + '</b></small>' : "") + '</div>' +
+        '<div class="actions"><button class="btn yes wide" id="bnext">Weiter</button></div>';
+    } else {
+      h = '<div class="result bad" role="status">' + (r.skipped ? "Kein Problem!" : "✗ Nicht ganz.") +
+        '<small>' + (r.skipped ? "Schau dir die Lösung auf der Karte an. Die Karte kommt gleich nochmal." : 'Deine Antwort: „' + esc(r.typed.trim()) + '“') + '</small></div>' +
+        '<div class="actions">' +
+        (r.canOverride ? '<button class="btn ghost" id="bover">Ich hatte recht</button><button class="btn primary" id="bnext">Weiter</button>'
+                       : '<button class="btn primary wide" id="bnext">Weiter</button>') + '</div>' +
+        (r.canOverride ? '<p class="hint">Hier gibt es viele richtige Antworten. Wenn deine dasselbe meint wie die Lösung, tippe auf „Ich hatte recht“.</p>' : "");
+    }
+    a.innerHTML = h;
+    const nb = document.getElementById("bnext");
+    nb.onclick = () => rate(r.ok);
+    const ob = document.getElementById("bover"); if (ob) ob.onclick = () => rate(true);
+    try { nb.focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function renderSummary() {
+    const s = session;
+    const total = s.firstRight + s.firstWrong;
+    const ratio = total ? s.firstRight / total : 0;
+    const title = ratio === 1 ? "Perfekt!" : ratio >= .7 ? "Stark gemacht!" : ratio >= .4 ? "Gut geübt!" : "Dranbleiben!";
+    const msg = ratio === 1 ? "Alles beim ersten Versuch gewusst." :
+      ratio >= .7 ? "Fast alles gewusst. Die Fehler-Karten kommen morgen nochmal." :
+      "Die Karten, die noch nicht sitzen, kommen bald wieder. So lernt dein Gehirn am besten.";
+    const wrong = [...s.wrongIds].map(id => store.cards.get(id)).filter(Boolean);
+    const due = loaded.progress ? filteredCards().filter(c => isDue(c.id)).length : 0;
+    const st = effectiveStreak();
+    let h = header() +
+      '<div class="sum-hero"><h2>' + title + '</h2><p class="muted">' + msg + '</p></div>' +
+      '<div class="sum-stats"><div class="stat ok"><b class="num">' + s.firstRight + '</b>gewusst</div>' +
+      '<div class="stat bad"><b class="num">' + s.firstWrong + '</b>nicht gewusst</div>' +
+      '<div class="stat pts"><b class="num">+' + s.pts + '</b>Punkte</div></div>';
+    if (st > s.startStreak) h += '<div class="note">🔥 Deine Serie: <b>' + st + (st === 1 ? " Tag" : " Tage") + '</b> hintereinander geübt!</div>';
+    if (s.goalHit) h += '<div class="note">Tagesziel geschafft! +' + GOAL_BONUS + ' Bonuspunkte.</div>';
+    if (s.levelUp) { const L = levelFor(store.stats.points || 0); h += '<div class="note">Level ' + L + ' erreicht: <b>' + esc(levelName(L)) + '</b>!</div>'; }
+    if (wrong.length) h += '<section class="panel"><span class="label">Diese Karten üben wir nochmal</span><ul class="redo">' +
+      wrong.map(c => '<li>' + esc(plain(c.front)) + '</li>').join("") + '</ul></section>';
+    h += '<div class="actions">' +
+      '<button class="btn ghost" id="home">Fertig</button>' +
+      (due ? '<button class="btn primary" id="again">Noch eine Runde</button>' : '<button class="btn primary" id="extra">Extra üben</button>') +
+      '<button class="btn ghost wide" id="unit">Lerneinheit fertig? Für Mana eintragen</button>' +
+      '</div>';
+    if (netNote) h += '<div class="note" role="alert">' + esc(netNote) + '</div>';
+    app.innerHTML = h;
+    document.getElementById("home").onclick = () => { session = null; view = "home"; render(); };
+    const ag = document.getElementById("again"); if (ag) ag.onclick = () => startRound("due");
+    const ex = document.getElementById("extra"); if (ex) ex.onclick = () => startRound("free");
+    document.getElementById("unit").onclick = () => {
+      if (!openUnitForm()) return;
+      session = null; view = "home"; render();
+      const f = document.querySelector(".unitform");
+      if (f) f.scrollIntoView({ block: "center" });
+    };
+  }
+
+  loadLocal();
+  render();
+  loadCards();
+  startSync();
+})();
+</script>
+<script src="../app.js"></script>
+</body>
+</html>

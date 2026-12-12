@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0e1220">
+<title>Mana-Turm</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icons/icon-180.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+</head>
+<body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Ein Nachtfeld vor dem Zauberturm: Spielfläche oben, Ansage darüber, alles andere als Overlays */
+:root {
+  --night: #10142e;
+  --night-2: #1a2050;
+  --panel: #1d2456;
+  --line: #333d80;
+  --ink: #eef0ff;
+  --dim: #a3aad8;
+  --crystal: #63e3d2;
+  --gold: #f4c652;
+  --danger: #ff7272;
+  --ok: #78e08f;
+  --display: "Grenze Gotisch", "Georgia", serif;
+  --body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: dark;
+}
+html, body { height: 100%; }
+body {
+  background: var(--night);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 16px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 10px;
+  box-sizing: border-box;
+}
+* { box-sizing: border-box; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+.app { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px; }
+
+.hud { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.hud .name { font-family: var(--display); font-size: 26px; font-weight: 800; letter-spacing: .02em; color: var(--crystal); margin-right: auto; }
+.stat { display: flex; align-items: baseline; gap: 6px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.stat .lbl { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--dim); font-weight: 400; }
+.hearts { color: var(--danger); letter-spacing: 2px; font-size: 18px; }
+.gem { color: var(--crystal); }
+.iconbtn { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 6px 12px; font-size: 14px; }
+.iconbtn[aria-pressed="false"] { color: var(--dim); }
+
+.prompt {
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+  background: var(--night-2); border: 1px solid var(--line); border-radius: 14px; padding: 10px 16px; min-height: 68px;
+}
+.prompt .ask { color: var(--dim); font-size: 15px; }
+.prompt .target { font-size: 34px; font-weight: 700; letter-spacing: .02em; display: flex; align-items: center; gap: 10px; }
+.swatch { width: 30px; height: 30px; border-radius: 8px; border: 2px solid var(--ink); display: inline-block; }
+.prompt .replay { margin-left: auto; }
+
+.stage { position: relative; width: 100%; height: clamp(300px, 58vh, 540px); border-radius: 16px; overflow: hidden; border: 1px solid var(--line); touch-action: manipulation; }
+.stage canvas { display: block; width: 100%; height: 100%; }
+
+.boss { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; background: var(--night-2); border: 2px solid var(--gold); border-radius: 14px; padding: 10px 14px; }
+.boss label { font-weight: 700; color: var(--gold); }
+.boss input { flex: 1 1 200px; min-width: 0; font: inherit; font-size: 26px; padding: 8px 12px; border-radius: 10px; border: 2px solid var(--line); background: var(--night); color: var(--ink); letter-spacing: .04em; }
+.boss .go { background: var(--gold); color: #241a00; border: 0; border-radius: 10px; padding: 10px 18px; font-weight: 700; }
+.boss .hint { flex-basis: 100%; color: var(--dim); min-height: 1.3em; }
+.boss .hint b { color: var(--ink); font-size: 1.15em; letter-spacing: .05em; }
+
+.help { color: var(--dim); font-size: 14px; margin: 0; }
+.help kbd { background: var(--panel); border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; font-family: var(--body); color: var(--ink); }
+
+.overlay { position: fixed; inset: 0; background: color-mix(in srgb, var(--night) 82%, transparent); display: grid; place-items: center; z-index: 20; overflow-y: auto;
+  padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.sheet { width: min(620px, 100%); background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 16px; }
+.sheet h1, .sheet h2 { font-family: var(--display); margin: 0; font-weight: 800; letter-spacing: .02em; text-wrap: balance; }
+.sheet h1 { font-size: 52px; color: var(--crystal); line-height: 1; }
+.sheet h2 { font-size: 34px; color: var(--gold); line-height: 1.05; }
+.sheet p { margin: 0; line-height: 1.5; }
+.muted { color: var(--dim); }
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
+.choice { flex: 1 1 150px; background: var(--night); border: 2px solid var(--line); border-radius: 12px; padding: 12px; text-align: left; }
+.choice b { display: block; font-size: 17px; }
+.choice span { color: var(--dim); font-size: 13px; }
+.choice[aria-pressed="true"] { border-color: var(--crystal); background: color-mix(in srgb, var(--crystal) 12%, var(--night)); }
+.primary { background: var(--crystal); color: #062a26; border: 0; border-radius: 12px; padding: 14px 20px; font-weight: 700; font-size: 18px; }
+.secondary { background: transparent; border: 1px solid var(--line); border-radius: 12px; padding: 12px 18px; }
+.toggle { display: flex; align-items: center; gap: 10px; }
+.toggle input { width: 20px; height: 20px; accent-color: var(--crystal); }
+
+.words { display: flex; flex-wrap: wrap; gap: 8px; }
+.word { border-radius: 999px; padding: 5px 12px; font-weight: 700; border: 1px solid var(--line); }
+.word.ok { color: var(--ok); border-color: color-mix(in srgb, var(--ok) 50%, var(--line)); }
+.word.bad { color: var(--danger); border-color: color-mix(in srgb, var(--danger) 50%, var(--line)); }
+.word small { color: var(--dim); font-weight: 400; }
+
+.shop { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+.up { background: var(--night); border: 1px solid var(--line); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px; }
+.up b { font-size: 16px; }
+.up .lv { color: var(--crystal); font-size: 13px; }
+.up p { font-size: 14px; color: var(--dim); }
+.up button { align-self: flex-start; background: var(--night-2); border: 1px solid var(--crystal); color: var(--crystal); border-radius: 10px; padding: 6px 12px; font-weight: 700; }
+.up button:disabled { border-color: var(--line); color: var(--dim); cursor: default; }
+
+.tablewrap { overflow-x: auto; max-height: 50vh; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+th { color: var(--dim); font-weight: 400; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; }
+td.n { text-align: right; }
+
+@media (max-width: 520px) {
+  .hud .name { font-size: 22px; }
+  .prompt .target { font-size: 28px; }
+  .sheet { padding: 18px; }
+  .sheet h1 { font-size: 42px; }
+}
+</style>
+
+<div class="app">
+  <header class="hud">
+    <span class="name">Mana-Turm</span>
+    <span class="stat"><span class="lbl">Turm</span><span class="hearts" id="hearts">♥♥♥♥♥</span></span>
+    <span class="stat"><span class="lbl">Welle</span><span id="wave">1</span></span>
+    <span class="stat"><span class="lbl">Kristalle</span><span class="gem" id="gems">◆ 0</span></span>
+    <button class="iconbtn" id="soundBtn" aria-pressed="true" title="Englische Aussprache an oder aus">Ton an</button>
+    <button class="iconbtn" id="pauseBtn">Pause</button>
+  </header>
+
+  <div class="prompt" id="prompt" aria-live="polite">
+    <span class="ask" id="ask">Triff das richtig geschriebene Wort für</span>
+    <span class="target" id="target">14</span>
+    <button class="iconbtn replay" id="replayBtn" hidden>Nochmal hören</button>
+  </div>
+
+  <div class="stage" id="stage"><canvas id="cv" aria-label="Spielfeld: Monster laufen mit Wörtern auf den Turm zu"></canvas></div>
+
+  <form class="boss" id="bossForm" hidden autocomplete="off">
+    <label for="bossIn">Golem! Schreib das englische Wort:</label>
+    <input id="bossIn" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+    <button class="go" type="submit">Zaubern</button>
+    <div class="hint" id="bossHint"></div>
+  </form>
+
+  <p class="help" id="help">Tippe das Monster an, dessen Wort richtig geschrieben ist. Oder drück die Taste der Reihe: <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd>. <kbd>Esc</kbd> pausiert.</p>
+</div>
+
+<!-- Start -->
+<section class="overlay" id="ovStart">
+  <div class="sheet">
+    <h1>Mana-Turm</h1>
+    <p>Monster ziehen auf deinen Zauberturm zu. Jedes trägt ein englisches Wort, aber <b>nur eins ist richtig geschrieben</b>. Triff das richtige, bevor es den Turm erreicht. Die anderen sind Trugbilder.</p>
+    <p class="muted">Jede dritte Welle kommt ein Golem. Den besiegst du nur, wenn du das Wort selbst richtig eintippst.</p>
+    <div class="row" role="group" aria-label="Was üben?">
+      <button class="choice" data-mode="mix" aria-pressed="true"><b>Alles</b><span>Zahlen und Farben</span></button>
+      <button class="choice" data-mode="num" aria-pressed="false"><b>Zahlen 0–20</b><span>mit Rechenaufgaben</span></button>
+      <button class="choice" data-mode="col" aria-pressed="false"><b>Farben</b><span>black, blue, green …</span></button>
+    </div>
+    <label class="toggle"><input type="checkbox" id="listenIn"> Hör-Modus: Das Wort wird nur vorgelesen (schwerer)</label>
+    <div class="row">
+      <button class="primary" id="startBtn">Turm verteidigen</button>
+      <button class="secondary" id="parentsBtn">Für Eltern</button>
+    </div>
+    <p class="muted" id="bestLine"></p>
+  </div>
+</section>
+
+<!-- Zwischen den Wellen -->
+<section class="overlay" id="ovBetween" hidden>
+  <div class="sheet">
+    <h2 id="betweenTitle">Welle geschafft!</h2>
+    <div>
+      <p class="muted" style="margin-bottom:8px">Deine Wörter in dieser Welle:</p>
+      <div class="words" id="betweenWords"></div>
+    </div>
+    <div>
+      <p class="muted" style="margin-bottom:8px">Turm verstärken. Du hast <b class="gem" id="betweenGems">◆ 0</b></p>
+      <div class="shop" id="shop"></div>
+    </div>
+    <div class="row"><button class="primary" id="nextBtn">Nächste Welle</button></div>
+  </div>
+</section>
+
+<!-- Pause -->
+<section class="overlay" id="ovPause" hidden>
+  <div class="sheet">
+    <h2>Pause</h2>
+    <div class="row">
+      <button class="primary" id="resumeBtn">Weiter</button>
+      <button class="secondary" id="quitBtn">Zum Menü</button>
+    </div>
+  </div>
+</section>
+
+<!-- Spielende -->
+<section class="overlay" id="ovOver" hidden>
+  <div class="sheet">
+    <h2>Der Turm ist gefallen</h2>
+    <p id="overLine"></p>
+    <div>
+      <p class="muted" style="margin-bottom:8px">Diese Wörter übst du noch einmal:</p>
+      <div class="words" id="overWords"></div>
+    </div>
+    <div class="row">
+      <button class="primary" id="againBtn">Nochmal</button>
+      <button class="secondary" id="menuBtn">Zum Menü</button>
+    </div>
+  </div>
+</section>
+
+<!-- Eltern -->
+<section class="overlay" id="ovParents" hidden>
+  <div class="sheet">
+    <h2>Für Eltern</h2>
+    <p class="muted">So oft wurde jedes Wort auf Anhieb richtig getroffen oder verfehlt. Wörter mit vielen Fehlern kommen im Spiel häufiger dran. Gespeichert wird nur auf diesem Gerät.</p>
+    <div class="tablewrap"><table><thead><tr><th>Aufgabe</th><th>Wort</th><th class="n">richtig</th><th class="n">falsch</th></tr></thead><tbody id="statBody"></tbody></table></div>
+    <div class="row">
+      <button class="primary" id="parentsClose">Schließen</button>
+      <button class="secondary" id="resetBtn">Statistik löschen</button>
+    </div>
+  </div>
+</section>
+
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+
+  // ---------- Wörter ----------
+  // Trugbilder: typische Fehlschreibungen, viele davon kommen beim Üben wirklich vor
+  const NUMBERS = [
+    [0, "zero", ["zerro", "sero", "ziro"]],
+    [1, "one", ["won", "wan", "onne"]],
+    [2, "two", ["tow", "to", "tuu"]],
+    [3, "three", ["theer", "tree", "thre"]],
+    [4, "four", ["vour", "for", "fore"]],
+    [5, "five", ["firf", "fife", "vive"]],
+    [6, "six", ["sicks", "sixe", "sics"]],
+    [7, "seven", ["sefen", "sevn", "seeven"]],
+    [8, "eight", ["eigth", "eigt", "aight"]],
+    [9, "nine", ["nein", "nien", "nain"]],
+    [10, "ten", ["tenn", "tan", "tenne"]],
+    [11, "eleven", ["elefen", "elevn", "twelv"]],
+    [12, "twelve", ["twelev", "twelv", "twelfe"]],
+    [13, "thirteen", ["threeteen", "thiteen", "thirtien"]],
+    [14, "fourteen", ["vourteen", "fortien", "voriteen"]],
+    [15, "fifteen", ["fiveteen", "fiefteen", "fiftien"]],
+    [16, "sixteen", ["sixtien", "sixten", "sickteen"]],
+    [17, "seventeen", ["seventteen", "seventien", "sefenteen"]],
+    [18, "eighteen", ["eightteen", "eigthteen", "eghtiteen"]],
+    [19, "nineteen", ["ninteen", "ninetien", "neinteen"]],
+    [20, "twenty", ["twente", "twenti", "twendy"]],
+  ];
+  const COLOURS = [
+    ["schwarz", "#17171c", "black", ["blak", "bleck", "blac"]],
+    ["blau", "#2f6fe0", "blue", ["blou", "blu", "bleu"]],
+    ["gelb", "#f5d232", "yellow", ["yelow", "yello", "jellow"]],
+    ["rot", "#e0393e", "red", ["ret", "redd", "rad"]],
+    ["grün", "#3aa655", "green", ["grien", "gren", "grean"]],
+    ["weiß", "#ffffff", "white", ["wihte", "wite", "whit"]],
+    ["braun", "#8a5a33", "brown", ["braun", "brawn", "broun"]],
+    ["orange", "#f28c28", "orange", ["orenge", "oranje", "orantsch"]],
+    ["rosa", "#f49ac1", "pink", ["pinc", "pinck", "ping"]],
+    ["lila", "#8e4fc9", "purple", ["purpel", "pörpel", "purbel"]],
+    ["grau", "#8d8f99", "grey", ["grau", "grai", "grei"]],
+  ];
+  const ITEMS = [];
+  NUMBERS.forEach(([n, en, decoys]) => ITEMS.push({ id: "n" + n, kind: "num", n, en, alt: [en], decoys }));
+  COLOURS.forEach(([de, sw, en, decoys]) => ITEMS.push({ id: "c-" + en, kind: "col", de, sw, en, alt: en === "grey" ? ["grey", "gray"] : [en], decoys }));
+  const BY_N = Object.fromEntries(NUMBERS.map(([n, en]) => [n, en]));
+  // Wackelwörter aus der Lernkartei (03.12.2026) kommen von Anfang an öfter
+  const SHAKY = new Set(["n3", "n5", "n8", "n11", "n12", "n13", "n14", "n15", "n17", "n18", "n20",
+    "c-white", "c-green", "c-blue", "c-red", "c-brown", "c-purple"]);
+
+  // ---------- Speicher (nur dieses Gerät) ----------
+  const KEY = "manaturm-v1";
+  const save = { stats: {}, gems: 0, up: { speed: 0, frost: 0, shield: 0, owl: 0 }, best: 0, mode: "mix", listen: false, sound: true };
+  try {
+    const s = JSON.parse(localStorage.getItem(KEY) || "null");
+    if (s) { Object.assign(save, s); save.up = Object.assign({ speed: 0, frost: 0, shield: 0, owl: 0 }, s.up || {}); save.stats = s.stats || {}; }
+  } catch (e) {}
+  function persist() { try { localStorage.setItem(KEY, JSON.stringify(save)); } catch (e) {} }
+  function stat(item, ok) {
+    const s = save.stats[item.id] || (save.stats[item.id] = { r: 0, f: 0 });
+    if (ok) s.r++; else s.f++;
+    persist();
+  }
+
+  const UPS = [
+    { id: "speed", name: "Schnellzauber", desc: "Nach einem Fehlschuss lädt der Turm schneller nach.", cost: [15, 30] },
+    { id: "frost", name: "Frostrune", desc: "Alle Monster laufen etwas langsamer.", cost: [20, 40] },
+    { id: "shield", name: "Kristallschild", desc: "Ein Herz mehr für deinen Turm.", cost: [25, 50] },
+    { id: "owl", name: "Weise Eule", desc: "Schon nach dem ersten Fehlschuss leuchtet das richtige Wort.", cost: [30] },
+  ];
+  const RELOAD = [1.2, 0.8, 0.45];
+
+  // ---------- Aussprache ----------
+  let voice = null;
+  function pickVoice() {
+    if (!("speechSynthesis" in window)) return;
+    const vs = speechSynthesis.getVoices().filter(v => /^en/i.test(v.lang));
+    voice = vs.find(v => /en-GB/i.test(v.lang) && /natural|google/i.test(v.name)) || vs.find(v => /en-GB/i.test(v.lang))
+      || vs.find(v => /natural|google/i.test(v.name)) || vs[0] || null;
+  }
+  if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.addEventListener("voiceschanged", pickVoice); }
+  function say(text) {
+    if (!save.sound || !("speechSynthesis" in window)) return;
+    try {
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = voice ? voice.lang : "en-GB";
+      if (voice) u.voice = voice;
+      u.rate = 0.9;
+      setTimeout(() => speechSynthesis.speak(u), 80);
+    } catch (e) {}
+  }
+
+  // ---------- Hilfen ----------
+  const rand = n => Math.floor(Math.random() * n);
+  const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = rand(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const norm = s => String(s || "").trim().toLowerCase().replace(/\s+/g, " ");
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const reduced = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function pool() { return ITEMS.filter(it => save.mode === "mix" || (save.mode === "num" ? it.kind === "num" : it.kind === "col")); }
+  function weight(it) {
+    const s = save.stats[it.id] || { r: 0, f: 0 };
+    return Math.max(0.4, 1 + (SHAKY.has(it.id) ? 1.5 : 0) + s.f * 1.5 - Math.min(s.r, 6) * 0.25);
+  }
+  function pickWeighted(list) {
+    const total = list.reduce((a, it) => a + weight(it), 0);
+    let r = Math.random() * total;
+    for (const it of list) { r -= weight(it); if (r <= 0) return it; }
+    return list[list.length - 1];
+  }
+  function makePrompt(item, wave) {
+    const p = { item, misses: 0, arith: null, logged: false };
+    // Ab Welle 2 kommen auch Rechenaufgaben wie im Arbeitsblatt (seven + eight)
+    if (item.kind === "num" && wave >= 2 && Math.random() < 0.35) {
+      const n = item.n;
+      if (n >= 2 && (n > 15 || Math.random() < 0.5)) { const a = 1 + rand(n - 1); p.arith = BY_N[a] + " + " + BY_N[n - a]; }
+      else if (n < 20) { const a = n + 1 + rand(20 - n); p.arith = BY_N[a] + " − " + BY_N[a - n]; }
+    }
+    return p;
+  }
+  function makeWave(wave) {
+    const list = pool(), out = [], count = wave === 1 ? 5 : 6;
+    let guard = 0;
+    while (out.length < Math.min(count, list.length) && guard++ < 200) {
+      const it = pickWeighted(list);
+      if (!out.some(p => p.item === it)) out.push(makePrompt(it, wave));
+    }
+    return out;
+  }
+
+  // ---------- Spielfeld ----------
+  const stage = $("stage"), cv = $("cv"), ctx = cv.getContext("2d");
+  const LH = 460, TOWER_X = 128, ROW_Y = [140, 232, 324, 416];
+  let LW = 900, scale = 1, dpr = 1, stars = [];
+  function resize() {
+    const r = stage.getBoundingClientRect();
+    dpr = Math.min(2, window.devicePixelRatio || 1);
+    cv.width = Math.max(1, Math.round(r.width * dpr));
+    cv.height = Math.max(1, Math.round(r.height * dpr));
+    scale = r.height / LH;
+    LW = Math.max(400, r.width / scale);
+    stars = Array.from({ length: 50 }, () => ({ x: Math.random() * LW, y: Math.random() * 90, r: Math.random() * 1.4 + .3, p: Math.random() * 6 }));
+    if (G) G.enemies.forEach(e => measure(e));
+  }
+  const WORD_FONT = '700 22px "Atkinson Hyperlegible", system-ui, sans-serif';
+  function measure(e) { ctx.font = WORD_FONT; e.w = Math.max(70, ctx.measureText(e.word).width + 44); }
+
+  // ---------- Spielzustand ----------
+  let G = null, paused = false, last = 0;
+  const HUES = ["#7a5cff", "#3fb68b", "#e0794f", "#c0569a", "#4f8fe0", "#b4a03c"];
+
+  function maxHearts() { return 5 + save.up.shield; }
+  function newGame() {
+    G = { wave: 0, hearts: maxHearts(), queue: [], cur: null, enemies: [], bolts: [], parts: [], floats: [], timers: [],
+      reloadUntil: 0, t: 0, shake: 0, phase: "play", boss: null, log: [], gameLog: [] };
+    nextWave();
+  }
+  function after(sec, fn) { G.timers.push({ at: G.t + sec, fn }); }
+  function nextWave() {
+    G.wave++;
+    G.queue = makeWave(G.wave);
+    G.log = [];
+    G.phase = "play";
+    hud();
+    after(0.6, nextPrompt);
+    setPrompt(null);
+  }
+  function crossTime() { return Math.max(7.5, 15 - (G.wave - 1) * 1.2) / (1 - 0.12 * save.up.frost); }
+  function nextPrompt() {
+    if (G.phase !== "play") return;
+    if (!G.queue.length) { waveDone(); return; }
+    G.cur = G.queue.shift();
+    G.cur.misses = 0;
+    spawnGroup(G.cur);
+    setPrompt(G.cur);
+    if (save.listen) say(G.cur.item.en);
+  }
+  function spawnGroup(p) {
+    const nDecoys = Math.min(p.item.decoys.length, G.wave <= 1 ? 2 : 3);
+    const words = shuffle([{ word: p.item.en, correct: true }].concat(shuffle(p.item.decoys.slice()).slice(0, nDecoys).map(w => ({ word: w, correct: false }))));
+    const rows = shuffle([0, 1, 2, 3]);
+    const speed = (LW - TOWER_X) / crossTime();
+    words.forEach((w, i) => {
+      const e = { word: w.word, correct: w.correct, p, row: rows[i], x: LW + 40 + i * 55 + rand(30), speed: speed * (0.92 + Math.random() * 0.16),
+        hue: HUES[rand(HUES.length)], bob: Math.random() * 6, crossed: false, flash: 0, glow: false, dying: 0, targeted: false };
+      measure(e);
+      G.enemies.push(e);
+    });
+  }
+  function alive() { return G.enemies.filter(e => !e.dying); }
+  function dissolveGroup(p, except) {
+    G.enemies.forEach(e => { if (e.p === p && e !== except && !e.dying) { e.dying = 0.01; e.poof = true; burst(e.x, ROW_Y[e.row] - 30, "#9aa3d6", 8); } });
+  }
+
+  function shoot(e) {
+    if (G.phase !== "play" || paused || !e || e.dying || e.targeted || e.crossed) return;
+    if (G.t < G.reloadUntil) { float(TOWER_X - 40, 40, "lädt …", "#a3aad8"); return; }
+    e.targeted = true;
+    G.bolts.push({ x0: 66, y0: 58, e, t: 0, dur: 0.22, big: false });
+  }
+  function boltArrive(b) {
+    const e = b.e;
+    if (b.boss) { burst(b.tx, b.ty, "#f4c652", reduced ? 6 : 26); return; }
+    e.targeted = false;
+    if (e.dying || G.cur !== e.p) return;
+    if (e.correct) hitRight(e); else hitWrong(e);
+  }
+  function hitRight(e) {
+    const p = e.p, first = p.misses === 0;
+    if (first) stat(p.item, true);
+    logPrompt(p, first);
+    save.gems += first ? 2 : 1; persist();
+    e.dying = 0.01;
+    burst(e.x, ROW_Y[e.row] - 30, "#63e3d2", reduced ? 8 : 24);
+    float(e.x, ROW_Y[e.row] - 100, (first ? "+2 ◆  " : "+1 ◆  ") + p.item.en, "#78e08f");
+    say(p.item.en);
+    dissolveGroup(p, e);
+    G.cur = null;
+    setPrompt(p, true);
+    hud();
+    after(0.9, nextPrompt);
+  }
+  function hitWrong(e) {
+    const p = e.p;
+    p.misses++;
+    if (p.misses === 1) stat(p.item, false);
+    e.crossed = true; e.flash = 0.5;
+    G.reloadUntil = G.t + RELOAD[save.up.speed];
+    float(e.x, ROW_Y[e.row] - 100, "falsch geschrieben!", "#ff7272");
+    G.enemies.forEach(x => { if (x.p === p && !x.dying) x.speed *= 1.1; });
+    if (p.misses >= (save.up.owl ? 1 : 2)) G.enemies.forEach(x => { if (x.p === p && x.correct) x.glow = true; });
+  }
+  function reachTower(e) {
+    e.dying = 0.01;
+    if (!e.correct) { e.poof = true; burst(TOWER_X + 10, ROW_Y[e.row] - 30, "#9aa3d6", 8); return; }
+    const p = e.p;
+    if (p.misses === 0) stat(p.item, false);
+    logPrompt(p, false);
+    G.hearts--;
+    G.shake = reduced ? 0 : 0.35;
+    burst(TOWER_X, ROW_Y[e.row] - 30, "#ff7272", reduced ? 6 : 20);
+    float(TOWER_X + 30, ROW_Y[e.row] - 110, "Richtig wäre: " + p.item.en, "#f4c652", 2.6);
+    dissolveGroup(p, e);
+    G.cur = null;
+    setPrompt(p, true);
+    // Einmal später in der Welle nochmal
+    if (!p.again) { const q = makePrompt(p.item, G.wave); q.again = true; G.queue.push(q); }
+    hud();
+    if (G.hearts <= 0) { after(1.2, gameOver); return; }
+    after(1.6, nextPrompt);
+  }
+  function logPrompt(p, ok) {
+    if (p.logged) return;
+    p.logged = true;
+    G.log.push({ item: p.item, ok });
+    G.gameLog.push({ item: p.item, ok });
+  }
+
+  // ---------- Golem ----------
+  function waveDone() {
+    if (G.wave % 3 === 0) startBoss(); else showBetween();
+  }
+  function bossItem() {
+    const missed = G.log.filter(l => !l.ok).map(l => l.item).filter(it => !G.boss || !G.boss.used.includes(it));
+    if (missed.length) return missed[rand(missed.length)];
+    const list = pool().filter(it => !G.boss || !G.boss.used.includes(it));
+    return pickWeighted(list.length ? list : pool());
+  }
+  function startBoss() {
+    G.phase = "boss";
+    G.boss = { x: LW + 80, hp: 3, max: 3, speed: (LW - TOWER_X) / (32 / (1 - 0.12 * save.up.frost)), used: [], item: null, tries: 0, hurt: 0, log: [] };
+    nextBossWord();
+    $("bossForm").hidden = false;
+    $("help").hidden = true;
+    float(LW / 2, 60, "Ein Golem kommt!", "#f4c652", 2);
+    setTimeout(() => { try { $("bossIn").focus(); } catch (e) {} }, 50);
+  }
+  function nextBossWord() {
+    const b = G.boss;
+    b.item = bossItem(); b.used.push(b.item); b.tries = 0;
+    $("bossIn").value = "";
+    $("bossHint").textContent = "";
+    setPrompt({ item: b.item, arith: null }, false, true);
+    if (save.listen) say(b.item.en);
+  }
+  function submitBoss() {
+    const b = G.boss;
+    if (!b || paused) return;
+    const typed = norm($("bossIn").value);
+    if (!typed) return;
+    const ok = b.item.alt.includes(typed);
+    if (ok) {
+      const first = b.tries === 0;
+      stat(b.item, first);
+      if (first) { G.gameLog.push({ item: b.item, ok: true }); b.log.push({ item: b.item, ok: true }); }
+      save.gems += 3; persist();
+      b.hp--; b.hurt = 0.4; b.x = Math.min(LW + 40, b.x + 90);
+      const tx = b.x, ty = 250;
+      G.bolts.push({ x0: 66, y0: 58, tx, ty, t: 0, dur: 0.3, big: true, boss: true });
+      float(b.x, 110, b.item.en + "!", "#78e08f");
+      say(b.item.en);
+      hud();
+      if (b.hp <= 0) { after(0.5, bossDefeated); $("bossIn").value = ""; return; }
+      nextBossWord();
+    } else {
+      if (b.tries === 0) { stat(b.item, false); G.gameLog.push({ item: b.item, ok: false }); b.log.push({ item: b.item, ok: false }); }
+      b.tries++;
+      const en = b.item.en;
+      $("bossHint").innerHTML = b.tries === 1
+        ? "Fast! Das Wort hat <b>" + en.length + "</b> Buchstaben und fängt mit <b>" + esc(en.slice(0, 2)) + "</b> an."
+        : "So schreibt man es: <b>" + esc(en) + "</b>. Tipp es genau so ab!";
+      $("bossIn").select();
+      b.x = Math.max(TOWER_X + 60, b.x - 25);
+    }
+  }
+  function bossDefeated() {
+    burst(G.boss ? G.boss.x : LW / 2, 250, "#f4c652", reduced ? 10 : 40);
+    save.gems += 10; persist();
+    const log = G.boss ? G.boss.log : [];
+    G.boss = null;
+    $("bossForm").hidden = true;
+    $("help").hidden = false;
+    showBetween(log);
+  }
+
+  // ---------- Effekte ----------
+  function burst(x, y, color, n) {
+    for (let i = 0; i < n; i++) {
+      const a = Math.random() * Math.PI * 2, s = 60 + Math.random() * 180;
+      G.parts.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 40, life: 0.6 + Math.random() * 0.4, t: 0, color });
+    }
+  }
+  function float(x, y, text, color, life) { G.floats.push({ x, y, text, color, t: 0, life: life || 1.4 }); }
+
+  // ---------- Ablauf pro Bild ----------
+  function update(dt) {
+    G.t += dt;
+    G.timers = G.timers.filter(tm => { if (G.t >= tm.at) { tm.fn(); return false; } return true; });
+    if (G.shake > 0) G.shake -= dt;
+    G.enemies.forEach(e => {
+      e.bob += dt * 6;
+      if (e.flash > 0) e.flash -= dt;
+      if (e.dying) { e.dying += dt; return; }
+      e.x -= e.speed * dt;
+      if (e.x - e.w / 2 <= TOWER_X) reachTower(e);
+    });
+    G.enemies = G.enemies.filter(e => !e.dying || e.dying < 0.45);
+    G.bolts.forEach(b => { b.t += dt; if (b.t >= b.dur && !b.done) { b.done = true; boltArrive(b); } });
+    G.bolts = G.bolts.filter(b => !b.done);
+    G.parts.forEach(p => { p.t += dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 300 * dt; });
+    G.parts = G.parts.filter(p => p.t < p.life);
+    G.floats.forEach(f => { f.t += dt; f.y -= 18 * dt; });
+    G.floats = G.floats.filter(f => f.t < f.life);
+    const b = G.boss;
+    if (b) {
+      b.bob = (b.bob || 0) + dt * 3;
+      if (b.hurt > 0) b.hurt -= dt;
+      b.x -= b.speed * dt;
+      if (b.x - 70 <= TOWER_X) {
+        G.hearts -= 2;
+        G.shake = reduced ? 0 : 0.5;
+        burst(TOWER_X, 250, "#ff7272", reduced ? 6 : 24);
+        float(TOWER_X + 60, 120, "Der Golem rammt den Turm!", "#ff7272", 2);
+        b.x = LW - 30;
+        hud();
+        if (G.hearts <= 0) { G.boss = null; $("bossForm").hidden = true; $("help").hidden = false; after(0.8, gameOver); }
+      }
+    }
+  }
+
+  function rr(x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+  }
+  function draw() {
+    ctx.setTransform(dpr * scale, 0, 0, dpr * scale, 0, 0);
+    let sx = 0, sy = 0;
+    if (G && G.shake > 0) { sx = (Math.random() - .5) * 10; sy = (Math.random() - .5) * 6; }
+    ctx.save(); ctx.translate(sx, sy);
+    // Himmel
+    const sky = ctx.createLinearGradient(0, 0, 0, LH);
+    sky.addColorStop(0, "#0b0f26"); sky.addColorStop(0.35, "#18205a"); sky.addColorStop(1, "#0f1430");
+    ctx.fillStyle = sky; ctx.fillRect(-20, -20, LW + 40, LH + 40);
+    const tt = G ? G.t : performance.now() / 1000;
+    stars.forEach(s => { ctx.globalAlpha = 0.4 + 0.4 * Math.sin(tt * 1.5 + s.p); ctx.fillStyle = "#dfe4ff"; ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, 7); ctx.fill(); });
+    ctx.globalAlpha = 1;
+    // Mond
+    ctx.fillStyle = "#e9ecff"; ctx.beginPath(); ctx.arc(LW - 70, 50, 22, 0, 7); ctx.fill();
+    ctx.fillStyle = "#18205a"; ctx.beginPath(); ctx.arc(LW - 60, 44, 20, 0, 7); ctx.fill();
+    // Boden mit vier Reihen
+    ctx.fillStyle = "#151b45"; ctx.fillRect(0, 96, LW, LH - 96);
+    ROW_Y.forEach((y, i) => {
+      ctx.fillStyle = i % 2 ? "#18204e" : "#1b2356"; ctx.fillRect(TOWER_X, y - 46, LW, 92);
+      ctx.fillStyle = "#4a548f"; ctx.font = '700 15px "Atkinson Hyperlegible", system-ui, sans-serif'; ctx.textAlign = "right"; ctx.textBaseline = "middle";
+      ctx.fillText(String(i + 1), LW - 10, y - 8);
+    });
+    drawTower();
+    if (G) {
+      G.enemies.slice().sort((a, b) => a.row - b.row).forEach(drawEnemy);
+      if (G.boss) drawBoss(G.boss);
+      G.bolts.forEach(drawBolt);
+      G.parts.forEach(p => { ctx.globalAlpha = Math.max(0, 1 - p.t / p.life); ctx.fillStyle = p.color; ctx.beginPath(); ctx.arc(p.x, p.y, 3.2, 0, 7); ctx.fill(); });
+      ctx.globalAlpha = 1;
+      G.floats.forEach(f => {
+        ctx.globalAlpha = Math.min(1, (f.life - f.t) * 2);
+        ctx.font = '700 20px "Atkinson Hyperlegible", system-ui, sans-serif'; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+        const x = Math.min(Math.max(f.x, 110), LW - 110);
+        ctx.lineWidth = 5; ctx.strokeStyle = "#0b0f26"; ctx.strokeText(f.text, x, f.y);
+        ctx.fillStyle = f.color; ctx.fillText(f.text, x, f.y);
+      });
+      ctx.globalAlpha = 1;
+    }
+    ctx.restore();
+  }
+  function drawTower() {
+    const ready = !G || G.t >= G.reloadUntil;
+    ctx.fillStyle = "#2c3470"; ctx.fillRect(20, 96, 92, LH - 96);
+    ctx.fillStyle = "#38418a";
+    for (let i = 0; i < 4; i++) ctx.fillRect(20 + i * 24, 82, 16, 16);
+    ctx.strokeStyle = "#232a5e"; ctx.lineWidth = 2;
+    for (let y = 120; y < LH; y += 26) { ctx.beginPath(); ctx.moveTo(20, y); ctx.lineTo(112, y); ctx.stroke();
+      const off = (y / 26) % 2 ? 0 : 23; for (let x = 20 + off; x < 112; x += 46) { ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y + 26); ctx.stroke(); } }
+    ctx.fillStyle = "#121736"; rr(50, LH - 70, 32, 70, 14); ctx.fill();
+    // Kristall
+    const tt = G ? G.t : performance.now() / 1000;
+    const glow = ready ? 0.6 + 0.3 * Math.sin(tt * 3) : 0.15;
+    ctx.save();
+    ctx.shadowColor = "#63e3d2"; ctx.shadowBlur = ready ? 24 : 4;
+    ctx.fillStyle = ready ? "#63e3d2" : "#3b6f6a";
+    ctx.beginPath(); ctx.moveTo(66, 28); ctx.lineTo(82, 56); ctx.lineTo(66, 80); ctx.lineTo(50, 56); ctx.closePath(); ctx.fill();
+    ctx.restore();
+    ctx.globalAlpha = glow; ctx.fillStyle = "#ffffff";
+    ctx.beginPath(); ctx.moveTo(66, 36); ctx.lineTo(72, 52); ctx.lineTo(66, 60); ctx.closePath(); ctx.fill();
+    ctx.globalAlpha = 1;
+  }
+  function drawEnemy(e) {
+    const y = ROW_Y[e.row], x = e.x;
+    const a = e.dying ? Math.max(0, 1 - e.dying / 0.45) : 1;
+    ctx.globalAlpha = a;
+    const lift = Math.abs(Math.sin(e.bob)) * 4;
+    // Beine
+    ctx.strokeStyle = "#0c0f24"; ctx.lineWidth = 5; ctx.lineCap = "round";
+    ctx.beginPath(); ctx.moveTo(x - 9, y - 12); ctx.lineTo(x - 11 + Math.sin(e.bob) * 5, y); ctx.moveTo(x + 9, y - 12); ctx.lineTo(x + 11 - Math.sin(e.bob) * 5, y); ctx.stroke();
+    // Körper
+    ctx.fillStyle = e.flash > 0 ? "#ff7272" : e.hue;
+    ctx.beginPath(); ctx.ellipse(x, y - 30 - lift, 24, 22, 0, 0, 7); ctx.fill();
+    ctx.fillStyle = "#ffffff"; ctx.beginPath(); ctx.arc(x - 9, y - 35 - lift, 6, 0, 7); ctx.arc(x + 5, y - 35 - lift, 6, 0, 7); ctx.fill();
+    ctx.fillStyle = "#0c0f24"; ctx.beginPath(); ctx.arc(x - 11, y - 35 - lift, 3, 0, 7); ctx.arc(x + 3, y - 35 - lift, 3, 0, 7); ctx.fill();
+    // Schild mit Wort
+    const sw = e.w, sh = 36, sx = x - sw / 2, sy = y - 92 - lift;
+    if (e.glow && !e.dying) { ctx.save(); ctx.shadowColor = "#f4c652"; ctx.shadowBlur = 18; ctx.fillStyle = "#f4c652"; rr(sx - 4, sy - 4, sw + 8, sh + 8, 12); ctx.fill(); ctx.restore(); }
+    ctx.fillStyle = e.crossed ? "#3a2340" : "#f3f1ea"; rr(sx, sy, sw, sh, 9); ctx.fill();
+    ctx.strokeStyle = "#0c0f24"; ctx.lineWidth = 2; ctx.stroke();
+    ctx.fillStyle = "#4a548f"; ctx.beginPath(); ctx.arc(sx + 15, sy + sh / 2, 10, 0, 7); ctx.fill();
+    ctx.fillStyle = "#ffffff"; ctx.font = '700 13px "Atkinson Hyperlegible", system-ui, sans-serif'; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.fillText(String(e.row + 1), sx + 15, sy + sh / 2 + 1);
+    ctx.font = WORD_FONT; ctx.fillStyle = e.crossed ? "#ff9a9a" : "#141834";
+    ctx.fillText(e.word, sx + 15 + (sw - 15) / 2, sy + sh / 2 + 1);
+    if (e.crossed) { ctx.strokeStyle = "#ff7272"; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(sx + 30, sy + sh / 2); ctx.lineTo(sx + sw - 8, sy + sh / 2); ctx.stroke(); }
+    ctx.globalAlpha = 1;
+  }
+  function drawBoss(b) {
+    const x = b.x, y = 430, lift = Math.abs(Math.sin(b.bob)) * 5;
+    ctx.fillStyle = b.hurt > 0 ? "#ff9a7a" : "#6b6f8f";
+    rr(x - 26, y - 40, 20, 40, 6); ctx.fill(); rr(x + 6, y - 40, 20, 40, 6); ctx.fill();
+    rr(x - 60, y - 190 - lift, 120, 150, 26); ctx.fill();
+    rr(x - 86, y - 175 - lift, 28, 90, 12); ctx.fill(); rr(x + 58, y - 175 - lift, 28, 90, 12); ctx.fill();
+    ctx.fillStyle = "#575b78"; rr(x - 36, y - 240 - lift, 72, 56, 16); ctx.fill();
+    ctx.fillStyle = "#f4c652"; ctx.shadowColor = "#f4c652"; ctx.shadowBlur = 12;
+    ctx.fillRect(x - 22, y - 218 - lift, 14, 8); ctx.fillRect(x + 8, y - 218 - lift, 14, 8);
+    ctx.shadowBlur = 0;
+    ctx.strokeStyle = "#4b4f6c"; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(x - 30, y - 150 - lift); ctx.lineTo(x - 5, y - 120 - lift); ctx.lineTo(x - 20, y - 80 - lift); ctx.stroke();
+    for (let i = 0; i < b.max; i++) {
+      ctx.fillStyle = i < b.hp ? "#f4c652" : "#2c3470";
+      ctx.beginPath(); ctx.moveTo(x - 30 + i * 30, y - 262 - lift); ctx.lineTo(x - 22 + i * 30, y - 252 - lift); ctx.lineTo(x - 30 + i * 30, y - 242 - lift); ctx.lineTo(x - 38 + i * 30, y - 252 - lift); ctx.closePath(); ctx.fill();
+    }
+  }
+  function drawBolt(b) {
+    const k = Math.min(1, b.t / b.dur);
+    const tx = b.boss ? b.tx : b.e.x, ty = b.boss ? b.ty : ROW_Y[b.e.row] - 74;
+    const x = b.x0 + (tx - b.x0) * k, y = b.y0 + (ty - b.y0) * k - Math.sin(k * Math.PI) * 40;
+    ctx.save(); ctx.shadowColor = "#63e3d2"; ctx.shadowBlur = 16; ctx.fillStyle = b.big ? "#f4c652" : "#bff7ef";
+    ctx.beginPath(); ctx.arc(x, y, b.big ? 12 : 7, 0, 7); ctx.fill(); ctx.restore();
+  }
+
+  function loop(now) {
+    const dt = Math.min(0.05, (now - last) / 1000 || 0);
+    last = now;
+    if (G && !paused && G.phase !== "between" && G.phase !== "over") update(dt);
+    draw();
+    requestAnimationFrame(loop);
+  }
+
+  // ---------- Anzeige ----------
+  function hud() {
+    const h = G ? G.hearts : maxHearts();
+    $("hearts").textContent = "♥".repeat(Math.max(0, h)) + "♡".repeat(Math.max(0, maxHearts() - Math.max(0, h)));
+    $("wave").textContent = G ? G.wave : 1;
+    $("gems").textContent = "◆ " + save.gems;
+    $("soundBtn").textContent = save.sound ? "Ton an" : "Ton aus";
+    $("soundBtn").setAttribute("aria-pressed", String(save.sound));
+  }
+  function setPrompt(p, solved, boss) {
+    const ask = $("ask"), target = $("target");
+    $("replayBtn").hidden = !(p && save.listen);
+    if (!p) { ask.textContent = "Mach dich bereit …"; target.innerHTML = ""; return; }
+    const it = p.item;
+    const hide = save.listen && !solved;
+    ask.textContent = boss ? "Golem! Tipp unten das englische Wort für" : solved ? "Das war:" : hide ? "Hör genau hin und triff das richtige Wort" : "Triff das richtig geschriebene Wort für";
+    if (solved) { target.textContent = it.en; return; }
+    if (hide && !boss) { target.textContent = "?"; return; }
+    if (it.kind === "col") target.innerHTML = '<span class="swatch" style="background:' + it.sw + '"></span>' + esc(it.de);
+    else target.textContent = p.arith ? p.arith + " = ?" : String(it.n);
+  }
+  function wordChips(list) {
+    const seen = new Map();
+    list.forEach(l => { const s = seen.get(l.item.id); seen.set(l.item.id, { item: l.item, ok: (s ? s.ok : true) && l.ok }); });
+    return [...seen.values()].map(({ item, ok }) => '<span class="word ' + (ok ? "ok" : "bad") + '">' + (ok ? "✓ " : "✗ ") + esc(item.en) +
+      ' <small>' + esc(item.kind === "col" ? item.de : String(item.n)) + '</small></span>').join("") || '<span class="muted">Keine</span>';
+  }
+  function showBetween(bossLog) {
+    G.phase = "between";
+    G.enemies = []; G.bolts = [];
+    if (G.hearts < maxHearts()) G.hearts++;
+    $("betweenTitle").textContent = bossLog ? "Golem besiegt! (+10 ◆)" : "Welle " + G.wave + " geschafft!";
+    $("betweenWords").innerHTML = wordChips(G.log.concat(bossLog || []));
+    $("nextBtn").textContent = "Welle " + (G.wave + 1) + " starten";
+    renderShop();
+    hud();
+    $("ovBetween").hidden = false;
+  }
+  function renderShop() {
+    $("betweenGems").textContent = "◆ " + save.gems;
+    $("shop").innerHTML = UPS.map(u => {
+      const lv = save.up[u.id], max = u.cost.length, cost = u.cost[lv];
+      return '<div class="up"><b>' + u.name + '</b><span class="lv">Stufe ' + lv + ' von ' + max + '</span><p>' + u.desc + '</p>' +
+        (lv >= max ? '<button disabled>Voll ausgebaut</button>' : '<button data-up="' + u.id + '"' + (save.gems < cost ? " disabled" : "") + '>Kaufen für ◆ ' + cost + '</button>') + '</div>';
+    }).join("");
+  }
+  function gameOver() {
+    G.phase = "over";
+    save.best = Math.max(save.best || 0, G.wave); persist();
+    const right = G.gameLog.filter(l => l.ok).length;
+    $("overLine").textContent = "Du hast bis Welle " + G.wave + " durchgehalten und " + right + " Wörter auf Anhieb getroffen. Rekord: Welle " + save.best + ".";
+    $("overWords").innerHTML = wordChips(G.gameLog.filter(l => !l.ok));
+    $("ovOver").hidden = false;
+  }
+  function toMenu() {
+    G = null; paused = false;
+    ["ovPause", "ovOver", "ovBetween"].forEach(id => $(id).hidden = true);
+    $("bossForm").hidden = true; $("help").hidden = false;
+    setPrompt(null);
+    showStart();
+  }
+  function showStart() {
+    document.querySelectorAll(".choice").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === save.mode)));
+    $("listenIn").checked = !!save.listen;
+    $("bestLine").textContent = save.best ? "Dein Rekord: Welle " + save.best + " · ◆ " + save.gems + " Kristalle" : "";
+    hud();
+    $("ovStart").hidden = false;
+  }
+  function setPause(on) {
+    if (!G || G.phase === "over" || G.phase === "between") return;
+    paused = on;
+    $("ovPause").hidden = !on;
+  }
+  function renderParents() {
+    const rows = ITEMS.map(it => ({ it, s: save.stats[it.id] || { r: 0, f: 0 } }))
+      .sort((a, b) => (b.s.f - a.s.f) || (a.s.r - b.s.r));
+    $("statBody").innerHTML = rows.map(({ it, s }) => '<tr><td>' + esc(it.kind === "col" ? it.de : String(it.n)) + '</td><td><b>' + esc(it.en) + '</b></td><td class="n">' + s.r + '</td><td class="n">' + s.f + '</td></tr>').join("");
+    $("resetBtn").textContent = "Statistik löschen";
+    $("resetBtn").dataset.armed = "";
+  }
+
+  // ---------- Eingaben ----------
+  cv.addEventListener("pointerdown", ev => {
+    if (!G || G.phase !== "play" || paused) return;
+    const r = cv.getBoundingClientRect();
+    const x = (ev.clientX - r.left) / scale, y = (ev.clientY - r.top) / scale;
+    const hits = alive().filter(e => {
+      const yy = ROW_Y[e.row];
+      return x >= e.x - e.w / 2 - 8 && x <= e.x + e.w / 2 + 8 && y >= yy - 100 && y <= yy + 4;
+    }).sort((a, b) => a.x - b.x);
+    if (hits.length) shoot(hits[0]);
+  });
+  document.addEventListener("keydown", ev => {
+    if (ev.key === "Escape") { if (G && G.phase !== "over") setPause(!paused); return; }
+    if (ev.target && ev.target.tagName === "INPUT") return;
+    if (!G || G.phase !== "play" || paused) return;
+    const n = parseInt(ev.key, 10);
+    if (n >= 1 && n <= 4) {
+      const e = alive().filter(e => e.row === n - 1 && !e.crossed && e.x < LW + 10).sort((a, b) => a.x - b.x)[0];
+      if (e) shoot(e);
+    }
+  });
+  $("bossForm").addEventListener("submit", ev => { ev.preventDefault(); submitBoss(); });
+  document.querySelectorAll(".choice").forEach(b => b.addEventListener("click", () => { save.mode = b.dataset.mode; persist(); showStart(); }));
+  $("listenIn").addEventListener("change", () => { save.listen = $("listenIn").checked; persist(); });
+  $("startBtn").addEventListener("click", () => { $("ovStart").hidden = true; say(" "); newGame(); });
+  $("parentsBtn").addEventListener("click", () => { renderParents(); $("ovParents").hidden = false; });
+  $("parentsClose").addEventListener("click", () => { $("ovParents").hidden = true; });
+  $("resetBtn").addEventListener("click", () => {
+    const b = $("resetBtn");
+    if (!b.dataset.armed) { b.dataset.armed = "1"; b.textContent = "Wirklich löschen? Nochmal tippen"; return; }
+    save.stats = {}; persist(); renderParents();
+  });
+  $("soundBtn").addEventListener("click", () => { save.sound = !save.sound; persist(); hud(); });
+  $("pauseBtn").addEventListener("click", () => setPause(!paused));
+  $("resumeBtn").addEventListener("click", () => setPause(false));
+  $("quitBtn").addEventListener("click", toMenu);
+  $("menuBtn").addEventListener("click", toMenu);
+  $("againBtn").addEventListener("click", () => { $("ovOver").hidden = true; newGame(); });
+  $("nextBtn").addEventListener("click", () => { $("ovBetween").hidden = true; nextWave(); });
+  $("replayBtn").addEventListener("click", () => { const it = G && (G.boss ? G.boss.item : G.cur && G.cur.item); if (it) say(it.en); });
+  $("shop").addEventListener("click", ev => {
+    const b = ev.target.closest("button[data-up]");
+    if (!b) return;
+    const u = UPS.find(x => x.id === b.dataset.up), lv = save.up[u.id], cost = u.cost[lv];
+    if (cost === undefined || save.gems < cost) return;
+    save.gems -= cost; save.up[u.id]++;
+    if (u.id === "shield" && G) G.hearts++;
+    persist(); renderShop(); hud();
+  });
+  document.addEventListener("visibilitychange", () => { if (document.hidden) setPause(true); });
+
+  // ---------- Start ----------
+  if (window.ResizeObserver) new ResizeObserver(resize).observe(stage); else window.addEventListener("resize", resize);
+  resize();
+  setPrompt(null);
+  showStart();
+  const begin = () => requestAnimationFrame(t => { last = t; loop(t); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { resize(); begin(); }, begin); else begin();
+})();
+</script>
+<script src="../app.js"></script>
+</body>
+</html>

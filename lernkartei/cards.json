@@ -1,0 +1,6909 @@
+{
+ "updated": "2026-12-10",
+ "cards": [
+  {
+   "id": "d01",
+   "subject": "Deutsch",
+   "topic": "Rechtschreibung",
+   "front": "Wie schreibt man es richtig?\nein **akzie**",
+   "back": "eine **Aktie**\nmit **t**: A-k-t-i-e (die Aktie → eine Aktie)",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "eine Aktie",
+     "Aktie"
+    ]
+   }
+  },
+  {
+   "id": "d02",
+   "subject": "Deutsch",
+   "topic": "das oder dass",
+   "front": "das oder dass?\nIch hoffe, ___ du kommst.",
+   "back": "**dass**\nTrick: Passt \"welches\" an die Stelle? Dann **das**, sonst **dass**.",
+   "mistake": true,
+   "lesson": "Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "dass"
+    ]
+   }
+  },
+  {
+   "id": "d03",
+   "subject": "Deutsch",
+   "topic": "das oder dass",
+   "front": "das oder dass?\nDas ist das Buch, ___ ich lese.",
+   "back": "**das**\n\"welches\" passt: das Buch, welches ich lese.",
+   "mistake": false,
+   "lesson": "Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "das"
+    ]
+   }
+  },
+  {
+   "id": "d04",
+   "subject": "Deutsch",
+   "topic": "Rechtschreibung",
+   "front": "Wie schreibt man es richtig?\n**weiel**",
+   "back": "**weil**\nNur 4 Buchstaben: w-e-i-l",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "weil"
+    ]
+   }
+  },
+  {
+   "id": "d05",
+   "subject": "Deutsch",
+   "topic": "ver- mit V",
+   "front": "Wie schreibt man es richtig?\n**ferschinden**, **ferteielt**",
+   "back": "**verschiedene**, **verteilt**\nDie Vorsilbe **ver-** immer mit **V**!",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "verschiedene verteilt",
+     "verschiedenen verteilt",
+     "verschieden verteilt"
+    ]
+   }
+  },
+  {
+   "id": "d06",
+   "subject": "Deutsch",
+   "topic": "ver- mit V",
+   "front": "Wie schreibt man es richtig?\n**versichrung**",
+   "back": "**Versicherung**\nVer-si-che-rung",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Versicherung"
+    ]
+   }
+  },
+  {
+   "id": "d07",
+   "subject": "Deutsch",
+   "topic": "Rechtschreibung",
+   "front": "Wie schreibt man es richtig?\n**fals** die Eisdiele pleitegeht",
+   "back": "**falls**\nmit **ll**",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "falls",
+     "falls die Eisdiele pleitegeht",
+     "falls die Eisdiele pleite geht"
+    ]
+   }
+  },
+  {
+   "id": "d08",
+   "subject": "Deutsch",
+   "topic": "Rechtschreibung",
+   "front": "Wie schreibt man es richtig?\ndu **hinweißt** mich drauf",
+   "back": "du **hinweist**\nkommt von \"weisen\", nicht von \"weiß\"",
+   "mistake": true,
+   "lesson": "Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "hinweist",
+     "du hinweist mich drauf",
+     "du hinweist"
+    ]
+   }
+  },
+  {
+   "id": "d09",
+   "subject": "Deutsch",
+   "topic": "Befehlsform",
+   "front": "Was ist falsch?\n\"**Nehme** bitte die Karte!\"",
+   "back": "**Nimm** bitte die Karte!\nBefehlsform: nimm, gib, lies",
+   "mistake": true,
+   "lesson": "Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "nimm",
+     "nimm bitte die Karte"
+    ]
+   }
+  },
+  {
+   "id": "d10",
+   "subject": "Deutsch",
+   "topic": "ie",
+   "front": "Wie schreibt man es richtig?\nein **risiger** Marktplatz",
+   "back": "ein **riesiger** Marktplatz\nwie \"Riese\", mit **ie**",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "riesiger",
+     "ein riesiger Marktplatz"
+    ]
+   }
+  },
+  {
+   "id": "d11",
+   "subject": "Deutsch",
+   "topic": "Rechtschreibung",
+   "front": "Wie schreibt man es richtig?\n**marktplaz**",
+   "back": "**Marktplatz**\nPlatz mit **tz**, und groß (Nomen)",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Marktplatz"
+    ]
+   }
+  },
+  {
+   "id": "d12",
+   "subject": "Deutsch",
+   "topic": "Rechtschreibung",
+   "front": "Wie schreibt man es richtig?\ndie Aktie **wiert belliger**",
+   "back": "die Aktie **wird billiger**\nwird mit **d**, billiger mit **i**",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "wird billiger",
+     "die Aktie wird billiger"
+    ]
+   }
+  },
+  {
+   "id": "d13",
+   "subject": "Deutsch",
+   "topic": "Rechtschreibung",
+   "front": "Wie schreibt man es richtig?\nein Stück von einem **unternem**",
+   "back": "einem **Unternehmen**\nunter + nehmen",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Unternehmen",
+     "einem Unternehmen",
+     "ein Stück von einem Unternehmen"
+    ]
+   }
+  },
+  {
+   "id": "d14",
+   "subject": "Deutsch",
+   "topic": "Rechtschreibung",
+   "front": "Wie schreibt man es richtig?\n10 **prozend**",
+   "back": "10 **Prozent**\nhinten mit **t**",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Prozent",
+     "10 Prozent"
+    ]
+   }
+  },
+  {
+   "id": "d15",
+   "subject": "Deutsch",
+   "topic": "Doppelte Buchstaben",
+   "front": "Wie schreibt man es richtig?\ndu **gekomst**, du **hätest**",
+   "back": "du **bekommst**, du **hättest**\nbe-ko**mm**-st, hä**tt**est",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "bekommst hättest",
+     "du bekommst du hättest"
+    ]
+   }
+  },
+  {
+   "id": "d16",
+   "subject": "Deutsch",
+   "topic": "Doppelte Buchstaben",
+   "front": "Wie schreibt man es richtig?\nsie **schütet** Geld aus",
+   "back": "sie **schüttet** Geld aus\nmit **tt**",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "schüttet",
+     "sie schüttet Geld aus"
+    ]
+   }
+  },
+  {
+   "id": "d17",
+   "subject": "Deutsch",
+   "topic": "Rechtschreibung",
+   "front": "Wie schreibt man es richtig?\nes muss **janicht** gut laufen",
+   "back": "es muss **ja nicht** gut laufen\nzwei Wörter",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "ja nicht",
+     "es muss ja nicht gut laufen"
+    ]
+   }
+  },
+  {
+   "id": "d18",
+   "subject": "Deutsch",
+   "topic": "a wird ä",
+   "front": "Wie schreibt man es richtig?\nneue **stende**, **lenger** rollen",
+   "back": "neue **Stände**, **länger** rollen\nStand → Stände, lang → länger: kommt von **a**, also **ä**",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Stände länger",
+     "neue Stände länger rollen",
+     "neue Stände länger"
+    ]
+   }
+  },
+  {
+   "id": "d19",
+   "subject": "Deutsch",
+   "topic": "ie",
+   "front": "Wie schreibt man es richtig?\nman **krigt** mehr Geld",
+   "back": "man **kriegt** mehr Geld\nvon \"kriegen\": mit **ie** und **g**",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "kriegt",
+     "man kriegt mehr Geld"
+    ]
+   }
+  },
+  {
+   "id": "d20",
+   "subject": "Deutsch",
+   "topic": "Rechtschreibung",
+   "front": "Wie schreibt man es richtig?\ndie Null **wegnemen**",
+   "back": "die Null **wegnehmen**\nwie \"nehmen\", mit **h**",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "wegnehmen",
+     "die Null wegnehmen"
+    ]
+   }
+  },
+  {
+   "id": "d21",
+   "subject": "Deutsch",
+   "topic": "Rechtschreibung",
+   "front": "Wie schreibt man es richtig?\ndie **vierma**",
+   "back": "die **Firma**\nmit **F** und **i**, hinten **a**",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Firma",
+     "die Firma"
+    ]
+   }
+  },
+  {
+   "id": "d22",
+   "subject": "Deutsch",
+   "topic": "Rechtschreibung",
+   "front": "Wie schreibt man es richtig?\nein **par**",
+   "back": "ein **Paar**\nzwei, die zusammengehören",
+   "mistake": true,
+   "lesson": "Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Paar",
+     "ein Paar"
+    ]
+   }
+  },
+  {
+   "id": "d23",
+   "subject": "Deutsch",
+   "topic": "Rechtschreibung",
+   "front": "Wie schreibt man das Schulfach richtig?\n**englsich**",
+   "back": "**Englisch**\nerst **i**, dann **sch**, und groß",
+   "mistake": true,
+   "lesson": "Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Englisch"
+    ]
+   }
+  },
+  {
+   "id": "d24",
+   "subject": "Deutsch",
+   "topic": "Großschreibung",
+   "front": "Schreib es richtig:\ndie aktie, das geld, der schluss",
+   "back": "die **A**ktie, das **G**eld, der **S**chluss\n**Nomen schreibt man groß.** Trick: Passt der, die oder das davor?",
+   "mistake": true,
+   "lesson": "Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "die Aktie das Geld der Schluss",
+     "Aktie Geld Schluss"
+    ]
+   }
+  },
+  {
+   "id": "d25",
+   "subject": "Deutsch",
+   "topic": "Komma",
+   "front": "Schreib den Satz mit Komma:\nWeil die Firma mehr Geld macht steigt der Wert.",
+   "back": "Weil die Firma mehr Geld macht**,** steigt der Wert.\nNach dem weil-Teil kommt ein Komma.",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "raw": true,
+    "strict": true,
+    "exact": [
+     "Weil die Firma mehr Geld macht, steigt der Wert."
+    ]
+   }
+  },
+  {
+   "id": "d26",
+   "subject": "Deutsch",
+   "topic": "Rechtschreibung",
+   "front": "Wie schreibt man es richtig?\nein **11 jähriger**",
+   "back": "ein **11-Jähriger**\nmit Bindestrich und großem **J**",
+   "mistake": true,
+   "lesson": "Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "raw": true,
+    "strict": true,
+    "exact": [
+     "11-Jähriger",
+     "ein 11-Jähriger"
+    ]
+   }
+  },
+  {
+   "id": "d27",
+   "subject": "Deutsch",
+   "topic": "Zeichen",
+   "front": "Welches Zeichen gehört zum **Euro**?\n$ oder €?",
+   "back": "**€** = Euro (unser Geld)\n$ = Dollar (Geld in Amerika)",
+   "mistake": true,
+   "lesson": "Geld-Chat",
+   "added": "2026-11-15",
+   "answer": {
+    "raw": true,
+    "exact": [
+     "€",
+     "Euro"
+    ]
+   }
+  },
+  {
+   "id": "d28",
+   "subject": "Deutsch",
+   "topic": "stummes h",
+   "front": "Wie schreibt man es richtig?\nTim **färt** über den Schulhof.",
+   "back": "Tim **fährt** über den Schulhof.\nmit **ä** und stummem **h**, wie fahren",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-17",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "fährt",
+     "Tim fährt über den Schulhof."
+    ]
+   }
+  },
+  {
+   "id": "d29",
+   "subject": "Deutsch",
+   "topic": "stummes h",
+   "front": "Wie schreibt man es richtig?\nGestern **fur** er schnell.",
+   "back": "Gestern **fuhr** er schnell.\nfahren → fuhr: Das h fährt immer mit!",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-17",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "fuhr",
+     "Gestern fuhr er schnell."
+    ]
+   }
+  },
+  {
+   "id": "d30",
+   "subject": "Deutsch",
+   "topic": "stummes h",
+   "front": "Wie schreibt man es richtig?\nEmma **erzält** von ihren Ideen.",
+   "back": "Emma **erzählt** von ihren Ideen.\nwie zählen und Zahl: mit stummem **h**",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-17",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "erzählt",
+     "Emma erzählt von ihren Ideen."
+    ]
+   }
+  },
+  {
+   "id": "d31",
+   "subject": "Deutsch",
+   "topic": "stummes h",
+   "front": "Wie schreibt man es richtig?\nSie sind zur Schule **gefaren**.",
+   "back": "Sie sind zur Schule **gefahren**.\nfahren → gefahren: Das h bleibt drin.",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-17",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "gefahren",
+     "Sie sind zur Schule gefahren."
+    ]
+   }
+  },
+  {
+   "id": "d32",
+   "subject": "Deutsch",
+   "topic": "-er oder -a",
+   "front": "Wie schreibt man es richtig?\nDer **Oper** zuckte zusammen.",
+   "back": "Der **Opa** zuckte zusammen.\nOpa steht auf der -a-Merkliste (die Opas).",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-17",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Opa",
+     "Der Opa",
+     "Der Opa zuckte zusammen."
+    ]
+   }
+  },
+  {
+   "id": "d33",
+   "subject": "Deutsch",
+   "topic": "d oder t",
+   "front": "Wie schreibt man es richtig?\nmit seinem **Fahrrat**",
+   "back": "mit seinem **Fahrrad**\nVerlängern: die Fahrräder → also **d**",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-17",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Fahrrad",
+     "mit seinem Fahrrad"
+    ]
+   }
+  },
+  {
+   "id": "d34",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "Wie schreibt man es richtig?\nDer Opa **zukte** zusammen.",
+   "back": "Der Opa **zuckte** zusammen.\nnach kurzem u: **ck**",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-17",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "zuckte",
+     "Der Opa zuckte zusammen."
+    ]
+   }
+  },
+  {
+   "id": "d35",
+   "subject": "Deutsch",
+   "topic": "Flüchtigkeit",
+   "front": "Was fehlt hier?\nGestern fuhr er **dabe** schnell.",
+   "back": "Gestern fuhr er **dabei** schnell.\nLangsam nachlesen: da-b**ei**",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-17",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "dabei",
+     "Gestern fuhr er dabei schnell."
+    ]
+   }
+  },
+  {
+   "id": "d36",
+   "subject": "Deutsch",
+   "topic": "ie",
+   "front": "Wie schreibt man es richtig?\nWir **spilen** in der Sporthalle.",
+   "back": "Wir **spielen** in der Sporthalle.\nlanges i → fast immer **ie**",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 1",
+   "added": "2026-11-17",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "spielen",
+     "Wir spielen in der Sporthalle."
+    ]
+   }
+  },
+  {
+   "id": "d37",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "t oder tt?\nDer Opa re___ete das Kind.",
+   "back": "Der Opa **rettete** das Kind.\nkurzes e → **tt**",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 1",
+   "added": "2026-11-17",
+   "answer": {
+    "exact": [
+     "tt",
+     "rettete"
+    ]
+   }
+  },
+  {
+   "id": "d38",
+   "subject": "Deutsch",
+   "topic": "stummes h",
+   "front": "h oder kein h?\nWir wo___nen in Berlin.",
+   "back": "Wir **wohnen** in Berlin.\nmit h: wohnen, Wohnung",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 1",
+   "added": "2026-11-17",
+   "answer": {
+    "exact": [
+     "h",
+     "wohnen"
+    ]
+   }
+  },
+  {
+   "id": "d39",
+   "subject": "Deutsch",
+   "topic": "stummes h",
+   "front": "h oder kein h?\nMein Na___me ist Tom.",
+   "back": "Mein **Name** ist Tom.\n**kein** h: Die meisten langen Wörter haben keins.",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 1",
+   "added": "2026-11-17",
+   "answer": {
+    "exact": [
+     "kein h",
+     "kein",
+     "Name"
+    ]
+   }
+  },
+  {
+   "id": "d40",
+   "subject": "Deutsch",
+   "topic": "stummes h",
+   "front": "h oder kein h?\nSchau auf die U___r!",
+   "back": "Schau auf die **Uhr**!\nmit h vor dem r",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 1",
+   "added": "2026-11-17",
+   "answer": {
+    "exact": [
+     "h",
+     "Uhr"
+    ]
+   }
+  },
+  {
+   "id": "d41",
+   "subject": "Deutsch",
+   "topic": "stummes h",
+   "front": "Vor welchen Buchstaben steht das stumme h fast immer?",
+   "back": "vor **l, m, n, r**\nZahl, ihm, wohnen, Uhr",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 1",
+   "added": "2026-11-17",
+   "answer": {
+    "keys": [
+     [
+      "l"
+     ],
+     [
+      "m"
+     ],
+     [
+      "n"
+     ],
+     [
+      "r"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "d42",
+   "subject": "Deutsch",
+   "topic": "-er oder -a",
+   "front": "-er oder -a?\nDer Last___ fährt vorbei.",
+   "back": "Der **Laster** fährt vorbei.\nnicht auf der Merkliste → **-er**",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 1",
+   "added": "2026-11-17",
+   "answer": {
+    "exact": [
+     "er",
+     "Laster"
+    ]
+   }
+  },
+  {
+   "id": "d43",
+   "subject": "Deutsch",
+   "topic": "-er oder -a",
+   "front": "-er oder -a?\nWir essen Pizz___.",
+   "back": "Wir essen **Pizza**.\nauf der Merkliste (die Pizzas)",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 1",
+   "added": "2026-11-17",
+   "answer": {
+    "exact": [
+     "a",
+     "Pizza"
+    ]
+   }
+  },
+  {
+   "id": "d44",
+   "subject": "Deutsch",
+   "topic": "-er oder -a",
+   "front": "-er oder -a?\nDas Wass___ ist kalt.",
+   "back": "Das **Wasser** ist kalt.\nnicht auf der Merkliste → **-er**",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 1",
+   "added": "2026-11-17",
+   "answer": {
+    "exact": [
+     "er",
+     "Wasser"
+    ]
+   }
+  },
+  {
+   "id": "d45",
+   "subject": "Deutsch",
+   "topic": "-er oder -a",
+   "front": "-er oder -a?\nIch gehe imm___ zu Fuß.",
+   "back": "Ich gehe **immer** zu Fuß.\n→ **-er**",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 1",
+   "added": "2026-11-17",
+   "answer": {
+    "exact": [
+     "er",
+     "immer"
+    ]
+   }
+  },
+  {
+   "id": "d46",
+   "subject": "Deutsch",
+   "topic": "-er oder -a",
+   "front": "Nenne ein Wort, das wirklich auf **-a** endet (keinen Namen).",
+   "back": "**Opa, Oma, Mama, Papa**\nauch: Sofa, Pizza, Kamera, Lama, Panda",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 1",
+   "added": "2026-11-17",
+   "answer": {
+    "keys": [
+     [
+      "Opa",
+      "Oma",
+      "Mama",
+      "Papa",
+      "Sofa",
+      "Pizza",
+      "Kamera",
+      "Lama",
+      "Panda"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "d47",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "Wann schreibt man einen **doppelten** Mitlaut?",
+   "back": "Nach einem **kurzen** Selbstlaut, wenn man nur **einen** Mitlaut hört.\nKurzer Laut – zwei Mitlaute! (Mutter, Ball)",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "choice": [
+     "Nach einem kurzen Selbstlaut (Ball, Bett)",
+     "Nach einem langen Selbstlaut (Bahn, Schal)",
+     "Immer am Ende eines Wortes",
+     "Wenn das Wort ein Nomen ist"
+    ]
+   }
+  },
+  {
+   "id": "d48",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "Was schreibt man statt **kk** und statt **zz**?",
+   "back": "statt kk: **ck** (zuckte)\nstatt zz: **tz** (Katze)",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "keys": [
+     [
+      "ck"
+     ],
+     [
+      "tz"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "d49",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "m oder mm?\nWir spielen zusa___en.",
+   "back": "Wir spielen **zusammen**.\nkurzes a → **mm**",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "exact": [
+     "mm",
+     "zusammen"
+    ]
+   }
+  },
+  {
+   "id": "d50",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "k oder ck?\nDer Opa zu___te zusammen.",
+   "back": "Der Opa **zuckte** zusammen.\nkurzes u → **ck**",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "exact": [
+     "ck",
+     "zuckte"
+    ]
+   }
+  },
+  {
+   "id": "d51",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "z oder tz?\nDie Ka___e schläft.",
+   "back": "Die **Katze** schläft.\nkurzes a → **tz**",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "exact": [
+     "tz",
+     "Katze"
+    ]
+   }
+  },
+  {
+   "id": "d52",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "n oder nn?\nWir re___en über den Hof.",
+   "back": "Wir **rennen** über den Hof.\nkurzes e → **nn**",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "exact": [
+     "nn",
+     "rennen"
+    ]
+   }
+  },
+  {
+   "id": "d53",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "Hüte oder Hütte?\nDie Kinder bauen eine ___ im Wald.",
+   "back": "Die Kinder bauen eine **Hütte** im Wald.\nkurzes ü → **tt** (die Hüte trägt man auf dem Kopf)",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "exact": [
+     "Hütte"
+    ]
+   }
+  },
+  {
+   "id": "d54",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "Warum schreibt man **Hand** nur mit einem n?",
+   "back": "Nach dem kurzen a kommen schon **zwei verschiedene** Mitlaute: **n** und **d**.\nDann wird nichts verdoppelt.",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "choice": [
+     "Nach dem kurzen a stehen schon zwei Mitlaute: n und d",
+     "Weil das a in Hand lang ist",
+     "Weil Hand ein Nomen ist",
+     "Weil man das d am Ende nicht hört"
+    ]
+   }
+  },
+  {
+   "id": "d55",
+   "subject": "Deutsch",
+   "topic": "d oder t",
+   "front": "Wie findest du heraus, ob am Wortende **d** oder **t** steht?",
+   "back": "**Verlängern!**\nHund → Hunde, Brot → Brote, rund → der runde Ball",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "choice": [
+     "Verlängern: Hund → Hunde, dann hört man es",
+     "Das Wort ganz laut sagen",
+     "Am Wortende steht immer t",
+     "In Silben schwingen: Hund"
+    ]
+   }
+  },
+  {
+   "id": "d56",
+   "subject": "Deutsch",
+   "topic": "d oder t",
+   "front": "d oder t?\nMein Hun___ bellt.",
+   "back": "Mein **Hund** bellt.\nverlängern: die Hun**d**e",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "exact": [
+     "d",
+     "Hund"
+    ]
+   }
+  },
+  {
+   "id": "d57",
+   "subject": "Deutsch",
+   "topic": "d oder t",
+   "front": "d oder t?\nDas Bro___ ist frisch.",
+   "back": "Das **Brot** ist frisch.\nverlängern: die Bro**t**e",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "exact": [
+     "t",
+     "Brot"
+    ]
+   }
+  },
+  {
+   "id": "d58",
+   "subject": "Deutsch",
+   "topic": "d oder t",
+   "front": "d oder t?\nDas Bil___ hängt schief.",
+   "back": "Das **Bild** hängt schief.\nverlängern: die Bil**d**er",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "exact": [
+     "d",
+     "Bild"
+    ]
+   }
+  },
+  {
+   "id": "d59",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "Wie schreibt man es richtig?\nDer **Bal** rollt ins Tor.",
+   "back": "Der **Ball** rollt ins Tor.\nDehn-Probe: „Baaall“ klingt komisch → kurz → **ll**",
+   "mistake": true,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Ball",
+     "Der Ball",
+     "Der Ball rollt ins Tor."
+    ]
+   }
+  },
+  {
+   "id": "d60",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "Wie schreibt man es richtig?\nWir schlafen im **Zellt**.",
+   "back": "Wir schlafen im **Zelt**.\nNach dem e kommen schon **zwei** Mitlaute (l und t) → nichts verdoppeln.",
+   "mistake": true,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Zelt",
+     "im Zelt",
+     "Wir schlafen im Zelt."
+    ]
+   }
+  },
+  {
+   "id": "d61",
+   "subject": "Deutsch",
+   "topic": "Kurz oder lang?",
+   "front": "Kurz oder lang?\n**Mutter**",
+   "back": "**kurz**\n„Muuutter“ klingt komisch → kurz → darum **tt**",
+   "mistake": true,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "exact": [
+     "kurz",
+     "k"
+    ]
+   }
+  },
+  {
+   "id": "d62",
+   "subject": "Deutsch",
+   "topic": "Kurz oder lang?",
+   "front": "Kurz oder lang?\n**Hose**",
+   "back": "**lang**\n„Hoooose“ klingt noch richtig → lang → nur **ein** s",
+   "mistake": true,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "exact": [
+     "lang",
+     "l"
+    ]
+   }
+  },
+  {
+   "id": "d63",
+   "subject": "Deutsch",
+   "topic": "Kurz oder lang?",
+   "front": "Kurz oder lang?\n**Name**",
+   "back": "**lang**\n„Naaame“ klingt noch richtig → lang → nur **ein** m",
+   "mistake": true,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "exact": [
+     "lang",
+     "l"
+    ]
+   }
+  },
+  {
+   "id": "d64",
+   "subject": "Deutsch",
+   "topic": "Kurz oder lang?",
+   "front": "Kurz oder lang?\n**Wasser**",
+   "back": "**kurz**\n„Waaasser“ klingt komisch → kurz → darum **ss**",
+   "mistake": true,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "exact": [
+     "kurz",
+     "k"
+    ]
+   }
+  },
+  {
+   "id": "d65",
+   "subject": "Deutsch",
+   "topic": "Kurz oder lang?",
+   "front": "Wie testest du, ob ein Selbstlaut **kurz** oder **lang** ist?",
+   "back": "Mit der **Dehn-Probe**: den Laut lang ziehen wie Kaugummi.\nKlingt noch richtig → lang. Klingt komisch → kurz.",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "choice": [
+     "Dehn-Probe: den Selbstlaut lang ziehen wie Kaugummi",
+     "Verlängern: die Mehrzahl bilden",
+     "Das Wort rückwärts lesen",
+     "Die Buchstaben zählen"
+    ]
+   }
+  },
+  {
+   "id": "d66",
+   "subject": "Deutsch",
+   "topic": "d oder t",
+   "front": "Wie heißt die Mehrzahl?\ndas Hemd → die ___",
+   "back": "die **Hemden**\nverlängert hört man das **d**",
+   "mistake": true,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Hemden",
+     "die Hemden"
+    ]
+   }
+  },
+  {
+   "id": "d67",
+   "subject": "Deutsch",
+   "topic": "d oder t",
+   "front": "Wie heißt die Mehrzahl?\ndas Wort → die ___",
+   "back": "die **Wörter**\nverlängert hört man das **t**",
+   "mistake": true,
+   "lesson": "Deutsch Lektion 2",
+   "added": "2026-11-21",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Wörter",
+     "die Wörter"
+    ]
+   }
+  },
+  {
+   "id": "d68",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "Wie schreibt man es richtig?\n**Wen** du Geld auf das Konto legst, …",
+   "back": "**Wenn** du Geld auf das Konto legst, …\nkurzes e → **nn** (wie in Lektion 2!)",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-21",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Wenn"
+    ]
+   }
+  },
+  {
+   "id": "d69",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "Wie schreibt man es richtig?\nDas **nent** man Zinsen.",
+   "back": "Das **nennt** man Zinsen.\nnennen → er nennt: Das nn bleibt in der Familie.",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-21",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "nennt",
+     "Das nennt man Zinsen."
+    ]
+   }
+  },
+  {
+   "id": "d70",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "Wie schreibt man es richtig?\nDer ETF **kam** auch fallen.",
+   "back": "Der ETF **kann** auch fallen.\nkönnen → er kann: kurzes a → **nn**\n(kam kommt von kommen)",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-21",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "kann",
+     "Der ETF kann auch fallen."
+    ]
+   }
+  },
+  {
+   "id": "d71",
+   "subject": "Deutsch",
+   "topic": "d oder t",
+   "front": "Wie schreibt man es richtig?\nDas Geld ist weniger **werd**.",
+   "back": "Das Geld ist weniger **wert**.\nVerlängern: der Wert → die Wer**t**e",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-21",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "wert",
+     "Das Geld ist weniger wert."
+    ]
+   }
+  },
+  {
+   "id": "d72",
+   "subject": "Deutsch",
+   "topic": "ie",
+   "front": "Wie schreibt man es richtig?\nDie **Preiese** steigen.",
+   "back": "Die **Preise** steigen.\nPreis hat **ei**. Nie ei und ie zusammen!",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-21",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Preise",
+     "Die Preise steigen."
+    ]
+   }
+  },
+  {
+   "id": "d73",
+   "subject": "Deutsch",
+   "topic": "Flüchtigkeit",
+   "front": "Wie schreibt man es richtig?\nDie Bank **zaht** dir Zinsen.",
+   "back": "Die Bank **zahlt** dir Zinsen.\nzahlen → sie zah**lt**: Das l nicht vergessen!",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-21",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "zahlt",
+     "Die Bank zahlt dir Zinsen."
+    ]
+   }
+  },
+  {
+   "id": "d74",
+   "subject": "Deutsch",
+   "topic": "Flüchtigkeit",
+   "front": "Wie schreibt man es richtig?\nDein Geld **wir** weniger wert.",
+   "back": "Dein Geld **wird** weniger wert.\nwerden → es **wird** (wir = du und ich)",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-21",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "wird",
+     "Dein Geld wird weniger wert."
+    ]
+   }
+  },
+  {
+   "id": "d75",
+   "subject": "Deutsch",
+   "topic": "Flüchtigkeit",
+   "front": "Wie schreibt man es richtig?\nNein, **weiel** alles teurer ist.",
+   "back": "Nein, **weil** alles teurer ist.\nw-ei-l: langsam nachlesen!",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-21",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "weil",
+     "Nein, weil alles teurer ist."
+    ]
+   }
+  },
+  {
+   "id": "d76",
+   "subject": "Deutsch",
+   "topic": "Wörter aus Geld",
+   "front": "Wie schreibt man es richtig?\nZinsen auf Zinsen heißt **Zintzaz**.",
+   "back": "Zinsen auf Zinsen heißt **Zinseszins**.\nZins-es-zins: zweimal **Zins**!",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-21",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Zinseszins"
+    ]
+   }
+  },
+  {
+   "id": "d77",
+   "subject": "Deutsch",
+   "topic": "Kurz oder lang?",
+   "front": "Kurz oder lang?\n**Sonne**",
+   "back": "**kurz**\n„Sooonne“ klingt komisch → kurz → **nn**",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 3",
+   "added": "2026-11-22",
+   "answer": {
+    "exact": [
+     "kurz",
+     "k"
+    ]
+   }
+  },
+  {
+   "id": "d78",
+   "subject": "Deutsch",
+   "topic": "Kurz oder lang?",
+   "front": "Kurz oder lang?\n**Sohn**",
+   "back": "**lang**\n„Soooohn“ klingt noch richtig → lang",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 3",
+   "added": "2026-11-22",
+   "answer": {
+    "exact": [
+     "lang",
+     "l"
+    ]
+   }
+  },
+  {
+   "id": "d79",
+   "subject": "Deutsch",
+   "topic": "ie",
+   "front": "Wann schreibt man **ie**?",
+   "back": "Wenn man ein **langes i** hört.\nLanges i – fast immer ie! (spielen, Tier, viel)",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 3",
+   "added": "2026-11-22",
+   "answer": {
+    "choice": [
+     "Wenn das i lang klingt (Biene, spielen)",
+     "Wenn das i kurz klingt (Kind, Tisch)",
+     "Immer nach einem Mitlaut",
+     "Nur am Wortende"
+    ]
+   }
+  },
+  {
+   "id": "d80",
+   "subject": "Deutsch",
+   "topic": "ie",
+   "front": "i oder ie?\nWir sp___len Fußball.",
+   "back": "Wir **spielen** Fußball.\nlanges i → **ie**",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 3",
+   "added": "2026-11-22",
+   "answer": {
+    "exact": [
+     "ie",
+     "spielen"
+    ]
+   }
+  },
+  {
+   "id": "d81",
+   "subject": "Deutsch",
+   "topic": "ie",
+   "front": "i oder ie?\nDas K___nd lacht.",
+   "back": "Das **Kind** lacht.\nkurzes i → **i**",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 3",
+   "added": "2026-11-22",
+   "answer": {
+    "exact": [
+     "i",
+     "Kind"
+    ]
+   }
+  },
+  {
+   "id": "d82",
+   "subject": "Deutsch",
+   "topic": "ie",
+   "front": "i oder ie?\nIch habe v___l Glück.",
+   "back": "Ich habe **viel** Glück.\nlanges i → **ie**",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 3",
+   "added": "2026-11-22",
+   "answer": {
+    "exact": [
+     "ie",
+     "viel"
+    ]
+   }
+  },
+  {
+   "id": "d83",
+   "subject": "Deutsch",
+   "topic": "ie",
+   "front": "i oder ie?\nDer T___ger brüllt.",
+   "back": "Der **Tiger** brüllt.\nlanges i, aber **Merkliste**: nur i!",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 3",
+   "added": "2026-11-22",
+   "answer": {
+    "exact": [
+     "i",
+     "Tiger"
+    ]
+   }
+  },
+  {
+   "id": "d84",
+   "subject": "Deutsch",
+   "topic": "ie",
+   "front": "Nenne ein Wort mit **langem i**, das man nur mit **i** schreibt.",
+   "back": "**mir, dir, wir**\nauch: Tiger, Kino, Igel",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 3",
+   "added": "2026-11-22",
+   "answer": {
+    "keys": [
+     [
+      "mir",
+      "dir",
+      "wir",
+      "tiger",
+      "kino",
+      "igel"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "d85",
+   "subject": "Deutsch",
+   "topic": "ie",
+   "front": "i oder ie?\nEr schr___b einen Brief.",
+   "back": "Er **schrieb** einen Brief.\nlanges i → **ie** (Brief auch!)",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 3",
+   "added": "2026-11-22",
+   "answer": {
+    "exact": [
+     "ie",
+     "schrieb"
+    ]
+   }
+  },
+  {
+   "id": "d86",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "Wie schreibt man es richtig?\nWir **wolten** dort spielen.",
+   "back": "Wir **wollten** dort spielen.\nkurzes o → **ll** (wollen → wollten)",
+   "mistake": true,
+   "lesson": "Deutsch Lektion 3",
+   "added": "2026-11-22",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "wollten",
+     "Wir wollten dort spielen."
+    ]
+   }
+  },
+  {
+   "id": "d87",
+   "subject": "Deutsch",
+   "topic": "Kurz oder lang?",
+   "front": "Kurz oder lang?\n**Sohn**",
+   "back": "**lang**\n„Soooohn“ klingt noch richtig → lang\n(und das stumme h verrät es auch)",
+   "mistake": true,
+   "lesson": "Deutsch Lektion 3",
+   "added": "2026-11-22",
+   "answer": {
+    "exact": [
+     "lang",
+     "l"
+    ]
+   }
+  },
+  {
+   "id": "d88",
+   "subject": "Deutsch",
+   "topic": "Kurz oder lang?",
+   "front": "Kurz oder lang?\n**Mitte**",
+   "back": "**kurz**\n„Miiiitte“ klingt komisch → kurz → darum **tt**\n(Miete ist lang → ie)",
+   "mistake": true,
+   "lesson": "Deutsch Lektion 3",
+   "added": "2026-11-22",
+   "answer": {
+    "exact": [
+     "kurz",
+     "k"
+    ]
+   }
+  },
+  {
+   "id": "d89",
+   "subject": "Deutsch",
+   "topic": "Lange Wörter",
+   "front": "Wie schreibt man es richtig?\nIch bin zum **Geburstag** eingeladen.",
+   "back": "Ich bin zum **Geburtstag** eingeladen.\nZerlegen: Geburt + s + Tag",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-22",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Geburtstag",
+     "Ich bin zum Geburtstag eingeladen."
+    ]
+   }
+  },
+  {
+   "id": "d90",
+   "subject": "Deutsch",
+   "topic": "Lange Wörter",
+   "front": "Wie schreibt man es richtig?\nWir spielen **Laserteg**.",
+   "back": "Wir spielen **Lasertag**.\nkommt aus dem Englischen: Laser + Tag",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-22",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Lasertag",
+     "Wir spielen Lasertag."
+    ]
+   }
+  },
+  {
+   "id": "d91",
+   "subject": "Deutsch",
+   "topic": "Lange Wörter",
+   "front": "Wie findest du Fehler in **langen Wörtern**?",
+   "back": "**Zerlegen!** Jedes Stück einzeln prüfen:\nGe-burt-s-tag, Fahr-rad, Schul-hof",
+   "mistake": false,
+   "lesson": "Deutsch Lektion 3",
+   "added": "2026-11-22",
+   "answer": {
+    "choice": [
+     "Zerlegen und jedes Stück prüfen: Ge-burt-s-tag",
+     "Schneller lesen",
+     "Einmal laut sagen, das reicht",
+     "Lange Wörter kleinschreiben"
+    ]
+   }
+  },
+  {
+   "id": "d92",
+   "subject": "Deutsch",
+   "topic": "ei oder ie",
+   "front": "Wie schreibt man es richtig?\nEine Aktie ist ein **Teiel** von einer Firma.",
+   "back": "Eine Aktie ist ein **Teil** von einer Firma.\nNur **ei**, kein e dahinter (wie weil, Preis)",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-25",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Teil",
+     "ein Teil"
+    ]
+   }
+  },
+  {
+   "id": "d93",
+   "subject": "Deutsch",
+   "topic": "stummes h",
+   "front": "Wie schreibt man es richtig?\ndas **Unternemen**",
+   "back": "das **Unternehmen**\nAbleiten: nehmen → unternehmen, das h fährt mit!",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-25",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Unternehmen",
+     "das Unternehmen"
+    ]
+   }
+  },
+  {
+   "id": "d94",
+   "subject": "Deutsch",
+   "topic": "Merkwörter",
+   "front": "Wie schreibt man es richtig?\nAktien von **ferschiedenen** Firmen",
+   "back": "Aktien von **verschiedenen** Firmen\nMerken: **ver-** am Anfang immer mit **v**!",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-25",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "verschiedenen"
+    ]
+   }
+  },
+  {
+   "id": "d95",
+   "subject": "Deutsch",
+   "topic": "Ableiten",
+   "front": "Wie schreibt man es richtig?\nAusschütten **beteutet** …",
+   "back": "Ausschütten **bedeutet** …\nAbleiten: deuten → be**d**euten",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-25",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "bedeutet"
+    ]
+   }
+  },
+  {
+   "id": "d96",
+   "subject": "Deutsch",
+   "topic": "ie",
+   "front": "Wie schreibt man es richtig?\nMan **krigt** Geld.",
+   "back": "Man **kriegt** Geld.\nlanges i → **ie**",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-25",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "kriegt",
+     "Man kriegt Geld."
+    ]
+   }
+  },
+  {
+   "id": "d97",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "Wie schreibt man es richtig?\nein **Markktplatz** für Aktien",
+   "back": "ein **Marktplatz** für Aktien\nNach dem a kommen schon **r** und **k** → nichts verdoppeln (wie Zelt)",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-25",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Marktplatz",
+     "ein Marktplatz"
+    ]
+   }
+  },
+  {
+   "id": "d98",
+   "subject": "Deutsch",
+   "topic": "Lange Wörter",
+   "front": "Wie schreibt man es richtig?\nDie 10 % sind der **Zintsatz**.",
+   "back": "Die 10 % sind der **Zinssatz**.\nZerlegen: Zins + Satz",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-25",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Zinssatz",
+     "der Zinssatz"
+    ]
+   }
+  },
+  {
+   "id": "d99",
+   "subject": "Deutsch",
+   "topic": "Doppelte Mitlaute",
+   "front": "Wie schreibt man es richtig?\nDer ETF will **ausschüten**.",
+   "back": "Der ETF will **ausschütten**.\nkurzes ü → **tt**",
+   "mistake": true,
+   "lesson": "Schreibprobe",
+   "added": "2026-11-25",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "ausschütten"
+    ]
+   }
+  },
+  {
+   "id": "e01",
+   "subject": "Englisch",
+   "topic": "he-she-it-s",
+   "front": "He, she, it – welcher Buchstabe muss ans Tunwort?",
+   "back": "Es bekommt ein **-s**.\nShe play**s**. He read**s**.\nMerksatz: He, she, it – das s muss mit!",
+   "mistake": false,
+   "lesson": "Lektion 1",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "s",
+     "ein s",
+     "das s"
+    ]
+   }
+  },
+  {
+   "id": "e02",
+   "subject": "Englisch",
+   "topic": "he-she-it-s",
+   "front": "Lisa ___ (eat) an apple.",
+   "back": "Lisa **eats** an apple.\nLisa = she → s muss mit!",
+   "mistake": true,
+   "lesson": "Lektion 1",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "eats"
+    ]
+   }
+  },
+  {
+   "id": "e03",
+   "subject": "Englisch",
+   "topic": "he-she-it-s",
+   "front": "My brother ___ (read) a book.",
+   "back": "My brother **reads** a book.\nmy brother = he → s muss mit!",
+   "mistake": true,
+   "lesson": "Lektion 1",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "reads"
+    ]
+   }
+  },
+  {
+   "id": "e04",
+   "subject": "Englisch",
+   "topic": "he-she-it-s",
+   "front": "We ___ (go) to school.",
+   "back": "We **go** to school.\nBei we gibt es kein s. (Nicht: got)",
+   "mistake": true,
+   "lesson": "Lektion 1",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "go"
+    ]
+   }
+  },
+  {
+   "id": "e05",
+   "subject": "Englisch",
+   "topic": "he-she-it-s",
+   "front": "Tom ___ (like) pizza.",
+   "back": "Tom **likes** pizza.\nDas ganze Wort bleibt: like + s = like**s** (nicht liks)",
+   "mistake": true,
+   "lesson": "Lektion 1",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "likes"
+    ]
+   }
+  },
+  {
+   "id": "e06",
+   "subject": "Englisch",
+   "topic": "-s oder -es",
+   "front": "Bei welchen Wort-Endungen kommt **-es** statt -s dran?\n(Es sind vier.)",
+   "back": "Bei Wörtern auf **-o, -sh, -ch, -ss**:\ngo → goes, wash → washes,\nwatch → watches, kiss → kisses",
+   "mistake": false,
+   "lesson": "Lektion 1b",
+   "added": "2026-11-15",
+   "answer": {
+    "keys": [
+     [
+      "o"
+     ],
+     [
+      "sh"
+     ],
+     [
+      "ch"
+     ],
+     [
+      "ss"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "e07",
+   "subject": "Englisch",
+   "topic": "-s oder -es",
+   "front": "He ___ (watch) TV.",
+   "back": "He **watches** TV.\nw-a-t-c-h + es",
+   "mistake": true,
+   "lesson": "Lektion 1b",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "watches"
+    ]
+   }
+  },
+  {
+   "id": "e08",
+   "subject": "Englisch",
+   "topic": "-s oder -es",
+   "front": "My dad ___ (wash) the car.",
+   "back": "My dad **washes** the car.\nwash endet auf -sh → -es",
+   "mistake": true,
+   "lesson": "Lektion 1b",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "washes"
+    ]
+   }
+  },
+  {
+   "id": "e09",
+   "subject": "Englisch",
+   "topic": "-s oder -es",
+   "front": "Tom ___ (play) football.",
+   "back": "Tom **plays** football.\nplay endet auf -y, nicht auf o/sh/ch/ss → nur -s (nicht playes)",
+   "mistake": true,
+   "lesson": "Lektion 1b",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "plays"
+    ]
+   }
+  },
+  {
+   "id": "e10",
+   "subject": "Englisch",
+   "topic": "-s oder -es",
+   "front": "She ___ (go) home.",
+   "back": "She **goes** home.\ngo endet auf -o → -es (nicht gos)",
+   "mistake": true,
+   "lesson": "Lektion 1b",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "goes"
+    ]
+   }
+  },
+  {
+   "id": "e11",
+   "subject": "Englisch",
+   "topic": "Vokabeln",
+   "front": "Was heißt **watch** und was heißt **wash** auf Deutsch?",
+   "back": "**watch** (t-c-h) = gucken\n**wash** (s-h) = waschen\n\"wach\" ist ein deutsches Wort!",
+   "mistake": true,
+   "lesson": "Lektion 1b",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "watch = (an)schauen, wash = waschen",
+     "watch = waschen, wash = schauen",
+     "watch = warten, wash = waschen",
+     "watch = wach, wash = was"
+    ]
+   }
+  },
+  {
+   "id": "e12",
+   "subject": "Englisch",
+   "topic": "-s oder -es",
+   "front": "watch – bekommt es -s oder -es?",
+   "back": "**-es** → watches\nwatch endet auf **ch**. Das t davor lenkt nur ab!",
+   "mistake": true,
+   "lesson": "Lektion 1b",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "es",
+     "watches"
+    ]
+   }
+  },
+  {
+   "id": "e13",
+   "subject": "Englisch",
+   "topic": "don't / doesn't",
+   "front": "Bei welchen drei Wörtern sagt man **doesn't**?",
+   "back": "**he, she, it** → doesn't\n(auch Tom, Lisa, my mum …)\nI, you, we, they → don't",
+   "mistake": false,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "keys": [
+     [
+      "he"
+     ],
+     [
+      "she"
+     ],
+     [
+      "it"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "e14",
+   "subject": "Englisch",
+   "topic": "don't / doesn't",
+   "front": "Was passiert mit dem Tunwort nach don't oder doesn't?",
+   "back": "Es bleibt **ohne s**!\nShe doesn't **like** fish.\nDas s ist schon in doe**s**n't.",
+   "mistake": false,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Es hat kein s mehr: She doesn't eat.",
+     "Es bekommt ein s: She doesn't eats.",
+     "Es bekommt -ing: She doesn't eating.",
+     "Es wird großgeschrieben: She doesn't Eat."
+    ]
+   }
+  },
+  {
+   "id": "e15",
+   "subject": "Englisch",
+   "topic": "don't / doesn't",
+   "front": "They ___ (not / have) a dog.",
+   "back": "They **don't have** a dog.\nthey = mehrere Leute → don't",
+   "mistake": true,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "don't have",
+     "do not have"
+    ]
+   }
+  },
+  {
+   "id": "e16",
+   "subject": "Englisch",
+   "topic": "don't / doesn't",
+   "front": "The cat ___ (not / sleep) in my bed.",
+   "back": "The cat **doesn't sleep** in my bed.\nthe cat = it → doesn't",
+   "mistake": true,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "doesn't sleep",
+     "does not sleep"
+    ]
+   }
+  },
+  {
+   "id": "e17",
+   "subject": "Englisch",
+   "topic": "don't / doesn't",
+   "front": "Mach den Satz negativ:\nShe eats pizza.",
+   "back": "She **doesn't eat** pizza.\n(nicht: doesn't eats)",
+   "mistake": true,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "She doesn't eat pizza",
+     "She does not eat pizza",
+     "doesn't eat",
+     "does not eat"
+    ]
+   }
+  },
+  {
+   "id": "e18",
+   "subject": "Englisch",
+   "topic": "don't / doesn't",
+   "front": "Mach den Satz negativ:\nWe watch TV.",
+   "back": "We **don't watch** TV.\nHier war gar kein s, also auch keins dazuschreiben!",
+   "mistake": true,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "We don't watch TV",
+     "We do not watch TV",
+     "don't watch",
+     "do not watch"
+    ]
+   }
+  },
+  {
+   "id": "e19",
+   "subject": "Englisch",
+   "topic": "don't / doesn't",
+   "front": "Mach den Satz negativ:\nMy dad goes to work.",
+   "back": "My dad **doesn't go** to work.\nmy dad = he → doesn't, und goes → go",
+   "mistake": true,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "My dad doesn't go to work",
+     "My dad does not go to work",
+     "doesn't go",
+     "does not go"
+    ]
+   }
+  },
+  {
+   "id": "e20",
+   "subject": "Englisch",
+   "topic": "don't / doesn't",
+   "front": "Mach den Satz negativ:\nTom likes apples.",
+   "back": "Tom **doesn't like** apples.\nTom = he → doesn't",
+   "mistake": true,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "Tom doesn't like apples",
+     "Tom does not like apples",
+     "doesn't like",
+     "does not like"
+    ]
+   }
+  },
+  {
+   "id": "e21",
+   "subject": "Englisch",
+   "topic": "Fehlerdetektiv",
+   "front": "Der Satz ist falsch. Schreib ihn richtig:\nShe doesn't plays football.",
+   "back": "**Falsch!**\nShe doesn't **play** football.\ndoesn't bleibt, nur das s beim Tunwort fällt weg.",
+   "mistake": true,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "She doesn't play football",
+     "She does not play football",
+     "doesn't play"
+    ]
+   }
+  },
+  {
+   "id": "e22",
+   "subject": "Englisch",
+   "topic": "Fehlerdetektiv",
+   "front": "Richtig oder falsch?\nTom doesn't watch TV.",
+   "back": "**Richtig!**\nTom = he → doesn't. doesn't darf sein s behalten.",
+   "mistake": true,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "richtig"
+    ]
+   }
+  },
+  {
+   "id": "e23",
+   "subject": "Englisch",
+   "topic": "Vokabeln",
+   "front": "Was heißt **Schule** auf Englisch?\nBuchstabiere es!",
+   "back": "**school**\ns-c-h-o-o-l",
+   "mistake": true,
+   "lesson": "Einstufungstest",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "school"
+    ]
+   }
+  },
+  {
+   "id": "e24",
+   "subject": "Englisch",
+   "topic": "Vokabeln",
+   "front": "Was heißt **Freund** auf Englisch?\nBuchstabiere es!",
+   "back": "**friend**\nf-r-i-e-n-d",
+   "mistake": true,
+   "lesson": "Einstufungstest",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "friend"
+    ]
+   }
+  },
+  {
+   "id": "e25",
+   "subject": "Englisch",
+   "topic": "Vokabeln",
+   "front": "Was heißt **Mittwoch** auf Englisch?\nBuchstabiere es!",
+   "back": "**Wednesday**\nW-e-d-n-e-s-d-a-y\nDas erste d spricht man nicht.",
+   "mistake": true,
+   "lesson": "Einstufungstest",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "Wednesday"
+    ]
+   }
+  },
+  {
+   "id": "e26",
+   "subject": "Englisch",
+   "topic": "Mehrzahl",
+   "front": "one child – two ___",
+   "back": "two **children**\nAusnahme! Nicht childs.",
+   "mistake": true,
+   "lesson": "Einstufungstest",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "children",
+     "two children"
+    ]
+   }
+  },
+  {
+   "id": "e27",
+   "subject": "Englisch",
+   "topic": "Vokabeln",
+   "front": "Was heißt **Äpfel** auf Englisch?\nBuchstabiere es!",
+   "back": "**apples**\na-p-p-**l-e**-s (nicht appels)",
+   "mistake": true,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "exact": [
+     "apples"
+    ]
+   }
+  },
+  {
+   "id": "e28",
+   "subject": "Englisch",
+   "topic": "do/does-Fragen",
+   "front": "Bei welchen drei Wörtern fragt man mit **Does**?",
+   "back": "**he, she, it**\n(und alles, was man so ersetzen kann: Lisa, my dad, the cat)",
+   "mistake": false,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-23",
+   "answer": {
+    "keys": [
+     [
+      "he"
+     ],
+     [
+      "she"
+     ],
+     [
+      "it"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "e29",
+   "subject": "Englisch",
+   "topic": "do/does-Fragen",
+   "front": "Do oder Does?\n___ you play Magic?",
+   "back": "**Do** you play Magic?\nyou → Do",
+   "mistake": false,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-23",
+   "answer": {
+    "exact": [
+     "Do"
+    ]
+   }
+  },
+  {
+   "id": "e30",
+   "subject": "Englisch",
+   "topic": "do/does-Fragen",
+   "front": "Do oder Does?\n___ Lisa tidy her room?",
+   "back": "**Does** Lisa tidy her room?\nLisa = she → Does",
+   "mistake": false,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-23",
+   "answer": {
+    "exact": [
+     "Does"
+    ]
+   }
+  },
+  {
+   "id": "e31",
+   "subject": "Englisch",
+   "topic": "do/does-Fragen",
+   "front": "Do oder Does?\n___ they help at home?",
+   "back": "**Do** they help at home?\nthey (mehrere) → Do",
+   "mistake": false,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-23",
+   "answer": {
+    "exact": [
+     "Do"
+    ]
+   }
+  },
+  {
+   "id": "e32",
+   "subject": "Englisch",
+   "topic": "do/does-Fragen",
+   "front": "Do oder Does?\n___ the cat sleep in the kitchen?",
+   "back": "**Does** the cat sleep in the kitchen?\nthe cat = it → Does",
+   "mistake": false,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-23",
+   "answer": {
+    "exact": [
+     "Does"
+    ]
+   }
+  },
+  {
+   "id": "e33",
+   "subject": "Englisch",
+   "topic": "do/does-Fragen",
+   "front": "Mach eine Frage daraus:\nShe washes the dishes.",
+   "back": "**Does** she **wash** the dishes?\n1. she → Does · 2. washes ✂️ wash",
+   "mistake": false,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-23",
+   "answer": {
+    "exact": [
+     "Does she wash the dishes?"
+    ]
+   }
+  },
+  {
+   "id": "e34",
+   "subject": "Englisch",
+   "topic": "do/does-Fragen",
+   "front": "Mach eine Frage daraus:\nYour dad cooks dinner.",
+   "back": "**Does** your dad **cook** dinner?\n1. your dad = he → Does · 2. cooks ✂️ cook",
+   "mistake": true,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-23",
+   "answer": {
+    "exact": [
+     "Does your dad cook dinner?"
+    ]
+   }
+  },
+  {
+   "id": "e35",
+   "subject": "Englisch",
+   "topic": "Kurze Antworten",
+   "front": "Kurz antworten:\nDo you like pizza? – Yes, …",
+   "back": "Yes, **I do**.\n(nicht: Yes, I like.)",
+   "mistake": true,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-23",
+   "answer": {
+    "exact": [
+     "I do",
+     "Yes, I do"
+    ]
+   }
+  },
+  {
+   "id": "e36",
+   "subject": "Englisch",
+   "topic": "Kurze Antworten",
+   "front": "Kurz antworten:\nDoes Lisa play football? – No, …",
+   "back": "No, **she doesn't**.",
+   "mistake": true,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-23",
+   "answer": {
+    "exact": [
+     "she doesn't",
+     "No, she doesn't",
+     "she does not",
+     "No, she does not"
+    ]
+   }
+  },
+  {
+   "id": "e37",
+   "subject": "Englisch",
+   "topic": "do/does-Fragen",
+   "front": "Der Satz ist falsch. Schreib ihn richtig:\nDoes she likes pizza?",
+   "back": "Does she **like** pizza?\nAuch bei der Frage klaut does das s!",
+   "mistake": false,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-23",
+   "answer": {
+    "exact": [
+     "Does she like pizza?"
+    ]
+   }
+  },
+  {
+   "id": "e38",
+   "subject": "Englisch",
+   "topic": "Vokabeln",
+   "front": "Was heißt **aufräumen** auf Englisch?",
+   "back": "**tidy** (tidy my room)",
+   "mistake": false,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-23",
+   "answer": {
+    "exact": [
+     "tidy",
+     "tidy up"
+    ]
+   }
+  },
+  {
+   "id": "e39",
+   "subject": "Englisch",
+   "topic": "Vokabeln",
+   "front": "Was heißt **abwaschen** (Geschirr spülen) auf Englisch?",
+   "back": "**wash the dishes**",
+   "mistake": false,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-23",
+   "answer": {
+    "exact": [
+     "wash the dishes",
+     "do the dishes",
+     "wash up"
+    ]
+   }
+  },
+  {
+   "id": "e40",
+   "subject": "Englisch",
+   "topic": "do/does-Fragen",
+   "front": "Do oder Does?\n___ your dad cook dinner?",
+   "back": "**Does** your dad cook dinner?\nyour dad = **he** (your heißt „dein“, nicht you!)",
+   "mistake": true,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-25",
+   "answer": {
+    "exact": [
+     "Does"
+    ]
+   }
+  },
+  {
+   "id": "e41",
+   "subject": "Englisch",
+   "topic": "do/does-Fragen",
+   "front": "**your mum** – ist das I, you, he, she oder it?",
+   "back": "**she**\nyour mum = deine Mama → she → Does",
+   "mistake": true,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-25",
+   "answer": {
+    "exact": [
+     "she"
+    ]
+   }
+  },
+  {
+   "id": "e42",
+   "subject": "Englisch",
+   "topic": "Kurze Antworten",
+   "front": "Kurz antworten:\nDo they have a cat? – Yes, …",
+   "back": "Yes, **they do**.\nDas Wer aus der Frage nehmen: they",
+   "mistake": true,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-25",
+   "answer": {
+    "exact": [
+     "they do",
+     "Yes, they do"
+    ]
+   }
+  },
+  {
+   "id": "e43",
+   "subject": "Englisch",
+   "topic": "Kurze Antworten",
+   "front": "Kurz antworten:\nDoes the dog sleep on the sofa? – No, …",
+   "back": "No, **it doesn't**.\nthe dog → it",
+   "mistake": true,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-25",
+   "answer": {
+    "exact": [
+     "it doesn't",
+     "No, it doesn't",
+     "it does not",
+     "No, it does not"
+    ]
+   }
+  },
+  {
+   "id": "e44",
+   "subject": "Englisch",
+   "topic": "Kurze Antworten",
+   "front": "Kurz antworten:\nDoes your mum work? – Yes, …",
+   "back": "Yes, **she does**.\nyour mum → she",
+   "mistake": true,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-25",
+   "answer": {
+    "exact": [
+     "she does",
+     "Yes, she does"
+    ]
+   }
+  },
+  {
+   "id": "e45",
+   "subject": "Englisch",
+   "topic": "Kurze Antworten",
+   "front": "Bei der kurzen Antwort: **Woher** nimmst du das Wer (he, she, they …)?",
+   "back": "**Aus der Frage!**\nDoes Lisa …? → she does. Nur bei **you** antwortest du mit **I**.",
+   "mistake": true,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-25",
+   "answer": {
+    "choice": [
+     "Aus der Frage: Does Lisa …? → she",
+     "Immer I, weil ich antworte",
+     "Immer you",
+     "Immer he"
+    ]
+   }
+  },
+  {
+   "id": "e46",
+   "subject": "Englisch",
+   "topic": "Schreibung",
+   "front": "Wie schreibt man **ich** auf Englisch: groß oder klein?",
+   "back": "**immer groß: I**\nYes, I do.",
+   "mistake": true,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-25",
+   "answer": {
+    "keys": [
+     [
+      "groß",
+      "gross"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "e47",
+   "subject": "Englisch",
+   "topic": "Schreibung",
+   "front": "Schreib den Satz richtig (mit Häkchen!):\nWe dont help at home.",
+   "back": "We **don't** help at home.",
+   "mistake": true,
+   "lesson": "Englisch Lektion 3",
+   "added": "2026-11-25",
+   "answer": {
+    "raw": true,
+    "exact": [
+     "We don't help at home."
+    ]
+   }
+  },
+  {
+   "id": "e48",
+   "subject": "Englisch",
+   "topic": "Kurze Antworten",
+   "front": "**your dad**: I, you, he, she, it oder they?",
+   "back": "**he**\nyour = dein, also nicht you!",
+   "mistake": false,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "he"
+    ]
+   }
+  },
+  {
+   "id": "e49",
+   "subject": "Englisch",
+   "topic": "Kurze Antworten",
+   "front": "**Tom and Lisa**: I, you, he, she, it oder they?",
+   "back": "**they** (mehrere)",
+   "mistake": false,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "they"
+    ]
+   }
+  },
+  {
+   "id": "e50",
+   "subject": "Englisch",
+   "topic": "Kurze Antworten",
+   "front": "Kurz antworten:\nDoes your dad cook? – Yes, …",
+   "back": "Yes, **he does**.\nyour dad → he",
+   "mistake": false,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "he does",
+     "Yes, he does"
+    ]
+   }
+  },
+  {
+   "id": "e51",
+   "subject": "Englisch",
+   "topic": "Kurze Antworten",
+   "front": "Kurz antworten:\nDo Tom and Lisa play football? – No, …",
+   "back": "No, **they don't**.",
+   "mistake": false,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "raw": true,
+    "exact": [
+     "they don't",
+     "No, they don't",
+     "they do not",
+     "No, they do not"
+    ]
+   }
+  },
+  {
+   "id": "e52",
+   "subject": "Englisch",
+   "topic": "Fragewörter",
+   "front": "Was heißt **Where**?",
+   "back": "**wo**\nTrick: Wh-**ere** hat „here“ (hier) drin",
+   "mistake": false,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "wo"
+    ]
+   }
+  },
+  {
+   "id": "e53",
+   "subject": "Englisch",
+   "topic": "Fragewörter",
+   "front": "Was heißt **When**?",
+   "back": "**wann**",
+   "mistake": false,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "wann"
+    ]
+   }
+  },
+  {
+   "id": "e54",
+   "subject": "Englisch",
+   "topic": "Fragewörter",
+   "front": "Was heißt **Why**, und mit welchem Wort fängt die Antwort an?",
+   "back": "**Why** = warum\nAntwort: **Because** … (weil …)",
+   "mistake": false,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "keys": [
+     [
+      "warum"
+     ],
+     [
+      "because"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "e55",
+   "subject": "Englisch",
+   "topic": "Fragewörter",
+   "front": "Bau die Frage:\n(Where / your dad / work)",
+   "back": "**Where does your dad work?**\nyour dad = he → does, work ohne s",
+   "mistake": false,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "Where does your dad work?"
+    ]
+   }
+  },
+  {
+   "id": "e56",
+   "subject": "Englisch",
+   "topic": "Fragewörter",
+   "front": "Bau die Frage:\n(When / Lisa / get up)",
+   "back": "**When does Lisa get up?**",
+   "mistake": false,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "When does Lisa get up?"
+    ]
+   }
+  },
+  {
+   "id": "e57",
+   "subject": "Englisch",
+   "topic": "Fragewörter",
+   "front": "Der Satz ist falsch. Schreib ihn richtig:\nWhere do Lisa live?",
+   "back": "Where **does** Lisa live?\nLisa = she → does",
+   "mistake": false,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "Where does Lisa live?"
+    ]
+   }
+  },
+  {
+   "id": "e58",
+   "subject": "Englisch",
+   "topic": "Vokabeln",
+   "front": "Was heißt **Küche** auf Englisch?",
+   "back": "**kitchen**",
+   "mistake": false,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "kitchen",
+     "the kitchen"
+    ]
+   }
+  },
+  {
+   "id": "e59",
+   "subject": "Englisch",
+   "topic": "Vokabeln",
+   "front": "Was heißt **Schlafzimmer** auf Englisch?",
+   "back": "**bedroom**",
+   "mistake": false,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "bedroom",
+     "the bedroom"
+    ]
+   }
+  },
+  {
+   "id": "e60",
+   "subject": "Englisch",
+   "topic": "Kurze Antworten",
+   "front": "Jemand fragt **dich**: *Do you …?*\nMit welchem Wort antwortest du?",
+   "back": "mit **I**\nDo you like pizza? – Yes, **I** do.",
+   "mistake": true,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "I",
+     "Yes, I do",
+     "I do"
+    ]
+   }
+  },
+  {
+   "id": "e61",
+   "subject": "Englisch",
+   "topic": "Kurze Antworten",
+   "front": "Kurz antworten:\nDoes the cat sleep in the kitchen? – Yes, …",
+   "back": "Yes, **it does**.\nhe, she, it → **does** (nicht do!)",
+   "mistake": true,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "it does",
+     "Yes, it does"
+    ]
+   }
+  },
+  {
+   "id": "e62",
+   "subject": "Englisch",
+   "topic": "Kurze Antworten",
+   "front": "Kurz antworten:\nDoes she like Magic? – Yes, …",
+   "back": "Yes, **she does**.\nshe → **does**",
+   "mistake": true,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "she does",
+     "Yes, she does"
+    ]
+   }
+  },
+  {
+   "id": "e63",
+   "subject": "Englisch",
+   "topic": "Fragewörter",
+   "front": "Bau die Frage:\n(What / you / eat for breakfast)",
+   "back": "**What do you eat for breakfast?**\nNach **do**: eat ohne s!",
+   "mistake": true,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "What do you eat for breakfast?"
+    ]
+   }
+  },
+  {
+   "id": "e64",
+   "subject": "Englisch",
+   "topic": "Fragewörter",
+   "front": "Bau die Frage:\n(Where / your cats / sleep)",
+   "back": "**Where do your cats sleep?**\nyour cats = they → do, sleep ohne s",
+   "mistake": true,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "Where do your cats sleep?"
+    ]
+   }
+  },
+  {
+   "id": "e65",
+   "subject": "Englisch",
+   "topic": "Fragewörter",
+   "front": "Der Satz ist falsch. Schreib ihn richtig:\nWhat does you eat?",
+   "back": "What **do** you eat?\nyou → do",
+   "mistake": true,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "What do you eat?"
+    ]
+   }
+  },
+  {
+   "id": "e66",
+   "subject": "Englisch",
+   "topic": "do/does-Fragen",
+   "front": "Nach **do** oder **does**: Hat das Tunwort ein **s**?",
+   "back": "**Nein, nie!**\nDoes she **like** …? · What do you **eat**?",
+   "mistake": true,
+   "lesson": "Englisch Lektion 4",
+   "added": "2026-11-30",
+   "answer": {
+    "keys": [
+     [
+      "nein",
+      "nie",
+      "ohne",
+      "kein*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "g01",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Aktie",
+   "front": "Was ist eine **Aktie**?",
+   "back": "Ein **Stück von einem Unternehmen**.\nWer eine Aktie hat, heißt **Aktionär** und gehört ein bisschen zur Firma.",
+   "mistake": false,
+   "lesson": "Lektion 1",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Ein kleines Stück von einem Unternehmen",
+     "Ein Sparbuch bei der Bank",
+     "Ein Kredit, den man zurückzahlen muss",
+     "Eine Münze aus Gold"
+    ]
+   }
+  },
+  {
+   "id": "g02",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Aktie",
+   "front": "Der Limonadenstand hat 10 Aktien. Du hast 1 davon. Wie viel gehört dir?",
+   "back": "**10 Prozent**\n1 von 10 Stücken",
+   "mistake": false,
+   "lesson": "Lektion 1",
+   "added": "2026-11-15",
+   "answer": {
+    "numbers": [
+     10
+    ]
+   }
+  },
+  {
+   "id": "g03",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Börse",
+   "front": "Was ist die **Börse**?",
+   "back": "Ein riesiger **Marktplatz für Aktien**.\nDort treffen sich Käufer und Verkäufer.\nZ. B. in Frankfurt und New York.",
+   "mistake": false,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Ein Marktplatz, auf dem Aktien gekauft und verkauft werden",
+     "Ein Geldbeutel für Münzen",
+     "Eine Bank, die Zinsen zahlt",
+     "Ein Amt, das Steuern einsammelt"
+    ]
+   }
+  },
+  {
+   "id": "g04",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Börse",
+   "front": "Was bedeutet das Wort **Kurs**?",
+   "back": "Der **aktuelle Preis** einer Aktie.\nEr ändert sich ständig.",
+   "mistake": false,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Der aktuelle Preis einer Aktie",
+     "Die Zinsen, die man bekommt",
+     "Die Anzahl der Aktien einer Firma",
+     "Der Gewinn der Firma"
+    ]
+   }
+  },
+  {
+   "id": "g05",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Börse",
+   "front": "Viele wollen eine Aktie **kaufen**: Was passiert mit dem Preis?\nUnd wenn viele **verkaufen**?",
+   "back": "Viele kaufen → Preis **steigt**\nViele verkaufen → Preis **fällt**\nWie bei Sammelkarten!",
+   "mistake": false,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Kaufen viele, steigt der Preis. Verkaufen viele, fällt er.",
+     "Kaufen viele, fällt der Preis. Verkaufen viele, steigt er.",
+     "Der Preis bleibt immer gleich.",
+     "Der Preis steigt in beiden Fällen."
+    ]
+   }
+  },
+  {
+   "id": "g06",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Börse",
+   "front": "Eine Firma verdient plötzlich viel mehr Geld. Warum steigt der Aktienpreis?",
+   "back": "Firma verdient mehr → Aktie ist **mehr wert** → viele wollen sie **kaufen** → Preis **steigt**",
+   "mistake": false,
+   "lesson": "Lektion 2",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Mehr Leute wollen die Aktie haben, weil die Firma mehr wert ist",
+     "Die Bank legt einen neuen Preis fest",
+     "Die Firma druckt mehr Aktien",
+     "Weil der Zinssatz steigt"
+    ]
+   }
+  },
+  {
+   "id": "g07",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Risiko",
+   "front": "Was heißt \"Nicht alle Eier in einen Korb legen\" bei Aktien?",
+   "back": "Sein Geld auf **verschiedene Aktien** verteilen.\nDas heißt **streuen** (Profi-Wort: Diversifikation).",
+   "mistake": false,
+   "lesson": "Lektion 3",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Das Geld auf viele verschiedene Firmen verteilen",
+     "Alles in die beste Aktie stecken",
+     "Nur Aktien von Lebensmittel-Firmen kaufen",
+     "Das Geld lieber im Sparschwein lassen"
+    ]
+   }
+  },
+  {
+   "id": "g08",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Risiko",
+   "front": "Rechne: 30 € werden **verdoppelt**, und 30 € werden **halbiert**.\nWas kommt jeweils raus?",
+   "back": "verdoppeln = **mal 2** → 30 × 2 = **60 €**\nhalbieren = **geteilt durch 2** → 30 ÷ 2 = **15 €**",
+   "mistake": true,
+   "lesson": "Lektion 3",
+   "added": "2026-11-15",
+   "answer": {
+    "numbers": [
+     60,
+     15
+    ]
+   }
+  },
+  {
+   "id": "g09",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Risiko",
+   "front": "50 € Eisdiele verdoppelt sich, 50 € Regenschirm-Laden halbiert sich. Wie viel hast du zusammen?",
+   "back": "Eisdiele: 50 × 2 = 100 €\nSchirm: 50 ÷ 2 = 25 €\nZusammen: **125 €**",
+   "mistake": true,
+   "lesson": "Lektion 3",
+   "added": "2026-11-15",
+   "answer": {
+    "numbers": [
+     125
+    ]
+   }
+  },
+  {
+   "id": "g10",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Risiko",
+   "front": "100 € stecken in der Eisdiele, und die verdoppelt sich. Wie viel hast du?",
+   "back": "100 × 2 = **200 €**",
+   "mistake": true,
+   "lesson": "Lektion 3",
+   "added": "2026-11-15",
+   "answer": {
+    "numbers": [
+     200
+    ]
+   }
+  },
+  {
+   "id": "g11",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Risiko",
+   "front": "Was ist **Risiko** bei Geld?",
+   "back": "Die **Gefahr, Geld zu verlieren**.\nStreuen macht das Risiko **kleiner**.",
+   "mistake": false,
+   "lesson": "Lektion 3",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Dass man Geld verlieren kann",
+     "Dass man sicher mehr Geld bekommt",
+     "Dass man Zinsen bezahlen muss",
+     "Dass die Preise steigen"
+    ]
+   }
+  },
+  {
+   "id": "g12",
+   "subject": "Geld & Wirtschaft",
+   "topic": "ETF",
+   "front": "Was ist ein **ETF**?",
+   "back": "Ein **Korb mit Aktien** von ganz vielen Firmen, wie eine gemischte Tüte.\nKeine einzelne Aktie!",
+   "mistake": true,
+   "lesson": "Lektion 4",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Ein Korb mit vielen verschiedenen Aktien",
+     "Eine einzelne Aktie einer großen Firma",
+     "Ein Sparbuch mit festen Zinsen",
+     "Eine Kreditkarte für Kinder"
+    ]
+   }
+  },
+  {
+   "id": "g13",
+   "subject": "Geld & Wirtschaft",
+   "topic": "ETF",
+   "front": "Wofür steht **ETF**?",
+   "back": "**E**xchange **T**raded **F**und\n= ein Fonds, den man an der Börse kaufen kann.\nFonds = großer Topf, in den viele ihr Geld legen.",
+   "mistake": false,
+   "lesson": "Lektion 4",
+   "added": "2026-11-15",
+   "answer": {
+    "keys": [
+     [
+      "exchange"
+     ],
+     [
+      "traded"
+     ],
+     [
+      "fund"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "g14",
+   "subject": "Geld & Wirtschaft",
+   "topic": "ETF",
+   "front": "Was ist ein **Index**? Und welche Beispiele gibt es?",
+   "back": "Eine **Liste von Firmen**, die ein ETF nachmacht.\n**DAX**: 40 größte Firmen aus Deutschland\n**MSCI World**: ca. 1.400 Firmen aus aller Welt",
+   "mistake": false,
+   "lesson": "Lektion 4",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Eine Liste von Firmen, z. B. DAX und MSCI World",
+     "Ein Sparkonto, z. B. Sparbuch und Girokonto",
+     "Der Preis einer Aktie, z. B. 10 € und 20 €",
+     "Eine Bank, z. B. Sparkasse und Volksbank"
+    ]
+   }
+  },
+  {
+   "id": "g15",
+   "subject": "Geld & Wirtschaft",
+   "topic": "ETF",
+   "front": "100 € in einem ETF mit 100 Firmen. Eine Firma geht pleite. Wie viel verlierst du?\nUnd ohne ETF, nur mit dieser Firma?",
+   "back": "Mit ETF: **1 €**\nNur diese Firma: **100 €**\nDarum streut ein ETF das Risiko.",
+   "mistake": false,
+   "lesson": "Lektion 4",
+   "added": "2026-11-15",
+   "answer": {
+    "numbers": [
+     1,
+     100
+    ]
+   }
+  },
+  {
+   "id": "g16",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Dividende",
+   "front": "Was ist eine **Dividende**?",
+   "back": "Die Firma zahlt einen Teil von ihrem **Gewinn** an die Aktionäre aus.\nMeistens einmal im Jahr.",
+   "mistake": false,
+   "lesson": "Lektion 5",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Ein Teil vom Gewinn, den die Firma an die Aktionäre auszahlt",
+     "Die Gebühr für den Kauf einer Aktie",
+     "Der Preis einer Aktie",
+     "Zinsen, die man der Bank zahlt"
+    ]
+   }
+  },
+  {
+   "id": "g17",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Dividende",
+   "front": "Du hast 4 Aktien. Die Firma zahlt 3 € Dividende pro Aktie. Wie viel bekommst du?",
+   "back": "4 × 3 € = **12 €**",
+   "mistake": false,
+   "lesson": "Lektion 5",
+   "added": "2026-11-15",
+   "answer": {
+    "numbers": [
+     12
+    ]
+   }
+  },
+  {
+   "id": "g18",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Dividende",
+   "front": "Warum zahlen manche Firmen **keine** Dividende?",
+   "back": "Sie stecken das Geld ins **Wachsen**, z. B. einen zweiten Limonadenstand.\nDann wird die Aktie hoffentlich mehr wert.",
+   "mistake": false,
+   "lesson": "Lektion 5",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Sie steckt den Gewinn ins Wachsen, z. B. in neue Stände",
+     "Weil Dividenden verboten sind",
+     "Weil die Börse geschlossen ist",
+     "Weil die Firma keine Aktionäre hat"
+    ]
+   }
+  },
+  {
+   "id": "g19",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Dividende",
+   "front": "Was ist der Unterschied zwischen einem **ausschüttenden** und einem **thesaurierenden** ETF?",
+   "back": "**ausschüttend**: Du bekommst die Dividenden ausgezahlt (wie Taschengeld).\n**thesaurierend**: Sie werden automatisch wieder angelegt (Schatz wächst).",
+   "mistake": true,
+   "lesson": "Lektion 5",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Ausschüttend: Gewinn wird ausgezahlt. Thesaurierend: Gewinn wird wieder angelegt.",
+     "Ausschüttend: Gewinn wird wieder angelegt. Thesaurierend: Gewinn wird ausgezahlt.",
+     "Beide zahlen jedes Jahr das ganze Geld zurück.",
+     "Ausschüttend ist teurer, thesaurierend billiger."
+    ]
+   }
+  },
+  {
+   "id": "g20",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Zinseszins",
+   "front": "Was ist der **Schneeball-Effekt** (Zinseszins)?",
+   "back": "Der **Gewinn macht selbst wieder Gewinn**.\nDarum wächst das Geld jedes Jahr ein bisschen schneller.",
+   "mistake": true,
+   "lesson": "Lektion 6",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Auch der Gewinn bringt wieder Gewinn, das Geld wächst immer schneller",
+     "Der Zinssatz steigt jedes Jahr",
+     "Das Geld wird im Winter mehr",
+     "Man zahlt jeden Monat Geld ein"
+    ]
+   }
+  },
+  {
+   "id": "g21",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Zinseszins",
+   "front": "200 € wachsen jedes Jahr um 10 %. Wie viel hast du nach 1 Jahr und nach 2 Jahren?",
+   "back": "Nach 1 Jahr: **220 €**\nNach 2 Jahren: **242 €**\nIm 2. Jahr wachsen die 20 € Gewinn mit → 22 € statt 20 €.",
+   "mistake": false,
+   "lesson": "Lektion 6",
+   "added": "2026-11-15",
+   "answer": {
+    "numbers": [
+     220,
+     242
+    ]
+   }
+  },
+  {
+   "id": "g22",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Zinseszins",
+   "front": "Warum ist es ein Vorteil, **früh** mit dem Anlegen anzufangen?",
+   "back": "Der Schneeball kann **länger rollen**.\nBeispiel: 100 € mit 10 % pro Jahr sind nach 30 Jahren ca. **1.745 €**.",
+   "mistake": false,
+   "lesson": "Lektion 6",
+   "added": "2026-11-15",
+   "answer": {
+    "choice": [
+     "Das Geld hat mehr Zeit zu wachsen, der Schneeball rollt länger",
+     "Am Anfang gibt es höhere Zinsen",
+     "Kinder bekommen einen besseren Zinssatz",
+     "Später darf man nicht mehr anlegen"
+    ]
+   }
+  },
+  {
+   "id": "g23",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Zinseszins",
+   "front": "Wie rechnet man schnell **10 %** aus?\nProbier's: 10 % von 350 €",
+   "back": "**Durch 10 teilen** (eine Null weg).\n10 % von 350 € = **35 €**",
+   "mistake": false,
+   "lesson": "Lektion 6",
+   "added": "2026-11-15",
+   "answer": {
+    "numbers": [
+     35
+    ]
+   }
+  },
+  {
+   "id": "g24",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Inflation",
+   "front": "Was bedeutet **Inflation**?",
+   "back": "Die **Preise steigen**.\nFür dasselbe Geld bekommt man **weniger**.",
+   "mistake": false,
+   "lesson": "Lektion 7",
+   "added": "2026-11-21",
+   "answer": {
+    "choice": [
+     "Die Preise steigen, für dasselbe Geld bekommt man weniger",
+     "Die Preise fallen",
+     "Man bekommt mehr Zinsen",
+     "Die Bank schenkt einem Geld"
+    ]
+   }
+  },
+  {
+   "id": "g25",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Inflation",
+   "front": "Ein Booster kostet **5 €**. Die Preise steigen um **10 %**.\nWie viel kostet er dann?",
+   "back": "10 % von 5 € = 0,50 €\n→ **5,50 €**",
+   "mistake": false,
+   "lesson": "Lektion 7",
+   "added": "2026-11-21",
+   "answer": {
+    "numbers": [
+     5.5
+    ]
+   }
+  },
+  {
+   "id": "g26",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Inflation",
+   "front": "Du hast **100 €** im Sparschwein. Ein Jahr später ist alles 10 % teurer.\nKannst du dir noch genauso viel kaufen?",
+   "back": "**Nein.** Die 100 € bleiben 100 €, aber alles kostet mehr.\nWas vorher 100 € gekostet hat, kostet jetzt 110 €.",
+   "mistake": false,
+   "lesson": "Lektion 7",
+   "added": "2026-11-21",
+   "answer": {
+    "keys": [
+     [
+      "nein",
+      "weniger",
+      "nicht"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "g27",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Inflation",
+   "front": "Um wie viel Prozent sollen die Preise pro Jahr ungefähr steigen?\n(Ziel der Europäischen Zentralbank)",
+   "back": "etwa **2 %** pro Jahr",
+   "mistake": false,
+   "lesson": "Lektion 7",
+   "added": "2026-11-21",
+   "answer": {
+    "numbers": [
+     2
+    ]
+   }
+  },
+  {
+   "id": "g28",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Inflation",
+   "front": "Warum kann ein **ETF** gegen Inflation helfen?",
+   "back": "Im ETF **wächst das Geld**, über viele Jahre oft schneller als die Preise.\nAber: **nicht garantiert**.",
+   "mistake": false,
+   "lesson": "Lektion 7",
+   "added": "2026-11-21",
+   "answer": {
+    "choice": [
+     "Er wächst auf lange Sicht meist schneller, als die Preise steigen",
+     "Er macht die Preise billiger",
+     "Er hat einen festen Zinssatz",
+     "Mit ihm kann man nie Geld verlieren"
+    ]
+   }
+  },
+  {
+   "id": "g29",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Zinseszins",
+   "front": "Was ist der Unterschied zwischen **Zinsen** und **Zinseszins**?",
+   "back": "**Zinsen:** Die Bank zahlt dir Geld dafür, dass dein Geld bei ihr liegt.\n**Zinseszins:** Im nächsten Jahr bekommst du auch auf die Zinsen Zinsen. **Zinsen auf Zinsen!**",
+   "mistake": true,
+   "lesson": "Lektion 7",
+   "added": "2026-11-21",
+   "answer": {
+    "choice": [
+     "Zinsen gibt es auf dein Geld. Beim Zinseszins gibt es auch auf die Zinsen Zinsen.",
+     "Das ist genau dasselbe",
+     "Zinseszins ist der Prozentsatz, z. B. 10 %",
+     "Zinsen zahlst du der Bank, Zinseszins zahlt die Bank dir"
+    ]
+   }
+  },
+  {
+   "id": "g30",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Inflation",
+   "front": "Wächst ein ETF **jedes Jahr um genau 10 %**?",
+   "back": "**Nein.** Die 10 % waren nur ein Rechenbeispiel.\nIn echt ist es jedes Jahr anders: mal mehr, mal weniger, mal minus.",
+   "mistake": true,
+   "lesson": "Lektion 7",
+   "added": "2026-11-21",
+   "answer": {
+    "keys": [
+     [
+      "nein",
+      "nicht",
+      "schwankt",
+      "anders",
+      "unterschiedlich"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "g31",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Zinseszins",
+   "front": "100 € wachsen jedes Jahr um 10 %.\nWie viel hast du nach **2 Jahren**?",
+   "back": "**121 €**\nJahr 1: + 10 € = 110 €\nJahr 2: + 11 € = 121 €",
+   "mistake": false,
+   "lesson": "Lektion 8",
+   "added": "2026-11-22",
+   "answer": {
+    "numbers": [
+     121
+    ]
+   }
+  },
+  {
+   "id": "g32",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Zinseszins",
+   "front": "Bei 100 € und 10 % gibt es in Jahr 2 **1 € mehr** Zinsen als in Jahr 1.\nWoher kommt dieser 1 €?",
+   "back": "Die **10 € Zinsen aus Jahr 1** bekommen selbst 10 % → 1 €.\nDas ist der **Zinseszins**: Zinsen auf die Zinsen!",
+   "mistake": true,
+   "lesson": "Lektion 8",
+   "added": "2026-11-22",
+   "answer": {
+    "choice": [
+     "Es sind Zinsen auf die 10 € Zinsen aus Jahr 1",
+     "Die Bank schenkt einen Bonus",
+     "Der Zinssatz steigt auf 11 %",
+     "Das ist ein Rechenfehler"
+    ]
+   }
+  },
+  {
+   "id": "g33",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Kosten",
+   "front": "Du hast 1.000 € angelegt. Wie viel Kosten zahlst du pro Jahr bei **2 %** und wie viel bei **0,2 %**?",
+   "back": "2 % → **20 €**\n0,2 % → **2 €**\nNiedrige Kosten sind wichtig!",
+   "mistake": false,
+   "lesson": "Lektion 8",
+   "added": "2026-11-22",
+   "answer": {
+    "numbers": [
+     20,
+     2
+    ]
+   }
+  },
+  {
+   "id": "g34",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Sparplan",
+   "front": "Was ist ein **Sparplan**?",
+   "back": "Man legt **jeden Monat automatisch** den gleichen Betrag an,\nzum Beispiel 10 € in einen ETF.",
+   "mistake": false,
+   "lesson": "Lektion 8",
+   "added": "2026-11-22",
+   "answer": {
+    "choice": [
+     "Man legt jeden Monat automatisch einen festen Betrag an",
+     "Ein Plan, wann man Geld ausgibt",
+     "Man legt einmal im Leben Geld an",
+     "Eine Liste mit Preisen"
+    ]
+   }
+  },
+  {
+   "id": "g35",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Kinderdepot",
+   "front": "Wer eröffnet ein Depot für ein Kind?",
+   "back": "Die **Eltern** (ein Kinderdepot).\nDas Geld gehört dem Kind, aber bis 18 entscheiden die Eltern mit.",
+   "mistake": false,
+   "lesson": "Lektion 8",
+   "added": "2026-11-22",
+   "answer": {
+    "keys": [
+     [
+      "eltern",
+      "mama",
+      "papa",
+      "mutter",
+      "vater",
+      "erwachsen*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "g36",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Zinseszins",
+   "front": "Was ist der **Zinssatz**?",
+   "back": "**Wie viel Prozent** es Zinsen gibt, zum Beispiel **10 %**.\nNicht verwechseln mit dem **Zinseszins** (Zinsen auf Zinsen)!",
+   "mistake": true,
+   "lesson": "Lektion 8",
+   "added": "2026-11-22",
+   "answer": {
+    "choice": [
+     "Wie viel Prozent Zinsen es gibt, z. B. 2 %",
+     "Das Geld, das man als Zinsen bekommt, z. B. 2 €",
+     "Zinsen auf die Zinsen",
+     "Der Preis einer Aktie"
+    ]
+   }
+  },
+  {
+   "id": "g37",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Zinseszins",
+   "front": "Zinsen, Zinssatz oder Zinseszins?\nDie Bank gibt **10 %** pro Jahr. Die 10 % sind der …",
+   "back": "**Zinssatz**\nZinsen = das Geld (z.B. 10 €)\nZinssatz = die Prozent (10 %)\nZinseszins = Zinsen auf Zinsen",
+   "mistake": true,
+   "lesson": "Lektion 8",
+   "added": "2026-11-22",
+   "answer": {
+    "exact": [
+     "Zinssatz",
+     "der Zinssatz"
+    ]
+   }
+  },
+  {
+   "id": "g38",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Zinseszins",
+   "front": "Zinsen, Zinssatz oder Zinseszins?\nDie 10 € Zinsen aus Jahr 1 bekommen in Jahr 2 selbst **1 €** Zinsen. Das ist der …",
+   "back": "**Zinseszins**: Zinsen auf die Zinsen!",
+   "mistake": true,
+   "lesson": "Lektion 8",
+   "added": "2026-11-22",
+   "answer": {
+    "exact": [
+     "Zinseszins",
+     "der Zinseszins"
+    ]
+   }
+  },
+  {
+   "id": "g39",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Risiko",
+   "front": "60 € Eisdiele + 60 € Regenschirm-Laden.\nSonniger Sommer: Eisdiele **verdoppelt**, Regenschirm **halbiert**.\nWie viel hast du zusammen?",
+   "back": "60 € × 2 = 120 €\n60 € ÷ 2 = 30 €\nzusammen **150 €**",
+   "mistake": false,
+   "lesson": "Lektion 9",
+   "added": "2026-11-25",
+   "answer": {
+    "numbers": [
+     150
+    ]
+   }
+  },
+  {
+   "id": "g40",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Zinseszins",
+   "front": "300 € wachsen jedes Jahr um 10 %.\nWie viel hast du nach 1 Jahr und nach 2 Jahren?",
+   "back": "nach 1 Jahr: **330 €**\nnach 2 Jahren: 330 € + 33 € = **363 €**",
+   "mistake": false,
+   "lesson": "Lektion 9",
+   "added": "2026-11-25",
+   "answer": {
+    "numbers": [
+     330,
+     363
+    ]
+   }
+  },
+  {
+   "id": "g41",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Inflation",
+   "front": "**Warum** wird Geld im Sparschwein weniger wert?\nAntworte mit „weil …“",
+   "back": "**Weil die Preise steigen** (Inflation).\nDas Geld bleibt gleich, aber man kann sich weniger dafür kaufen.",
+   "mistake": false,
+   "lesson": "Lektion 9",
+   "added": "2026-11-25",
+   "answer": {
+    "keys": [
+     [
+      "preis*",
+      "teurer",
+      "inflation"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "g42",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Zinseszins",
+   "front": "Zinsen, Zinssatz oder Zinseszins?\nDie **10 €**, die die Bank dir im ersten Jahr zahlt, sind die …",
+   "back": "**Zinsen** (das Geld)\nDie 10 % wären der Zinssatz.",
+   "mistake": true,
+   "lesson": "Lektion 9",
+   "added": "2026-11-25",
+   "answer": {
+    "exact": [
+     "Zinsen",
+     "die Zinsen"
+    ]
+   }
+  },
+  {
+   "id": "g43",
+   "subject": "Geld & Wirtschaft",
+   "topic": "Kosten",
+   "front": "Du legst **500 €** an. Wie viel kostet es pro Jahr bei **2 %** und wie viel bei **0,2 %**?",
+   "back": "2 % → **10 €**\n0,2 % → **1 €**\nRechentrick: 1 % = durch 100 teilen",
+   "mistake": true,
+   "lesson": "Lektion 9",
+   "added": "2026-11-25",
+   "answer": {
+    "numbers": [
+     10,
+     1
+    ]
+   }
+  },
+  {
+   "id": "e67",
+   "subject": "Englisch",
+   "topic": "Vokabeln",
+   "front": "Was heißt **der Anspitzer** auf Englisch?",
+   "back": "**sharpener**\nsharpen = spitzen → sharpen**er**",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "sharpener",
+     "a sharpener",
+     "the sharpener"
+    ]
+   }
+  },
+  {
+   "id": "e68",
+   "subject": "Englisch",
+   "topic": "Vokabeln",
+   "front": "Was heißt **das Lineal** auf Englisch?",
+   "back": "**ruler**\nNur **ein** l! (nicht ruller)",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "ruler",
+     "a ruler",
+     "the ruler"
+    ]
+   }
+  },
+  {
+   "id": "e69",
+   "subject": "Englisch",
+   "topic": "Vokabeln",
+   "front": "Was heißt **die Schere** auf Englisch?",
+   "back": "**scissors**\ns-c-i-ss-o-r-s · Das c spricht man nicht.",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "scissors",
+     "the scissors"
+    ]
+   }
+  },
+  {
+   "id": "e70",
+   "subject": "Englisch",
+   "topic": "Vokabeln",
+   "front": "Was heißt **braun** auf Englisch?",
+   "back": "**brown**\nNicht deutsch „braun“: b-r-**o-w**-n",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "brown"
+    ]
+   }
+  },
+  {
+   "id": "e71",
+   "subject": "Englisch",
+   "topic": "Vokabeln",
+   "front": "Was heißt **blau** auf Englisch?",
+   "back": "**blue**\nNicht deutsch „blau“: b-l-**u-e**",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "blue"
+    ]
+   }
+  },
+  {
+   "id": "e72",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Rechne und schreib das Ergebnis auf Englisch:\neighteen − five = ?",
+   "back": "**thirteen** (13)\nthir + **teen**",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "thirteen"
+    ]
+   }
+  },
+  {
+   "id": "e73",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Rechne und schreib das Ergebnis auf Englisch:\ntwenty − six = ?",
+   "back": "**fourteen** (14)\nfour + **teen** (nicht vier!)",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "fourteen"
+    ]
+   }
+  },
+  {
+   "id": "e74",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Rechne und schreib das Ergebnis auf Englisch:\nseven + eight = ?",
+   "back": "**fifteen** (15)\nfif + **teen** (nicht five-teen!)",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "fifteen"
+    ]
+   }
+  },
+  {
+   "id": "e75",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Rechne und schreib das Ergebnis auf Englisch:\nnine + ten = ?",
+   "back": "**nineteen** (19)\nnine + **teen**, das e von nine bleibt!",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "nineteen"
+    ]
+   }
+  },
+  {
+   "id": "e76",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Die Zahlen **13 bis 19** enden alle gleich. Wie?",
+   "back": "auf **-teen**\nthirteen, fourteen, fifteen … nineteen\nNie -tien oder -ten!",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "keys": [
+     [
+      "teen"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "e77",
+   "subject": "Englisch",
+   "topic": "have got",
+   "front": "We ___ (have got / has got) a whiteboard in our room.",
+   "back": "We **have got** …\nI, you, we, they → **have got**\nhe, she, it → **has got**",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "have got"
+    ]
+   }
+  },
+  {
+   "id": "e78",
+   "subject": "Englisch",
+   "topic": "have got",
+   "front": "**have got** oder **has got**: Welche drei Wörter bekommen **has got**?",
+   "back": "**he, she, it**\n(alle anderen: have got)",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "keys": [
+     [
+      "he"
+     ],
+     [
+      "she"
+     ],
+     [
+      "it"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "e79",
+   "subject": "Englisch",
+   "topic": "have got",
+   "front": "Mach eine Frage:\nYou have got a brown folder.",
+   "back": "**Have you got a brown folder?**\nHave nach vorne, **got** bleibt hinter dem Wer.\nWie bei: You are … → **Are you** …?",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "Have you got a brown folder?"
+    ]
+   }
+  },
+  {
+   "id": "e80",
+   "subject": "Englisch",
+   "topic": "have got",
+   "front": "Mach eine Frage:\nShe has got a dog.",
+   "back": "**Has she got a dog?**\nHas nach vorne, got bleibt.",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "Has she got a dog?"
+    ]
+   }
+  },
+  {
+   "id": "e81",
+   "subject": "Englisch",
+   "topic": "have got",
+   "front": "Verneine:\nThey ___ (have got + not) sixteen books in their schoolbag.",
+   "back": "They **haven't got** … / They **have not got** …\nDas **got** nicht vergessen!",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "raw": true,
+    "exact": [
+     "haven't got",
+     "have not got"
+    ]
+   }
+  },
+  {
+   "id": "e82",
+   "subject": "Englisch",
+   "topic": "have got",
+   "front": "Übersetze:\nIch habe einen blauen Stift in meiner Schultasche.",
+   "back": "**I have got a blue pen in my schoolbag.**\nblau → **blue**",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-11-30",
+   "answer": {
+    "exact": [
+     "I have got a blue pen in my schoolbag.",
+     "I have got a blue pencil in my schoolbag.",
+     "I've got a blue pen in my schoolbag.",
+     "I've got a blue pencil in my schoolbag."
+    ]
+   }
+  },
+  {
+   "id": "e83",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **12**",
+   "back": "**twelve**\nMit **e** am Ende: t-w-e-l-v-e",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-12-02",
+   "answer": {
+    "exact": [
+     "twelve"
+    ]
+   }
+  },
+  {
+   "id": "e84",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **20**",
+   "back": "**twenty**\nAm Ende **y**, nicht i!",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-12-02",
+   "answer": {
+    "exact": [
+     "twenty"
+    ]
+   }
+  },
+  {
+   "id": "e85",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **18**",
+   "back": "**eighteen**\neight + teen, aber nur **ein** t: eigh-teen",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-12-02",
+   "answer": {
+    "exact": [
+     "eighteen"
+    ]
+   }
+  },
+  {
+   "id": "e86",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Was heißt **vier** auf Englisch?",
+   "back": "**four**\nMit **f**, nicht v! → four, fourteen",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-12-02",
+   "answer": {
+    "exact": [
+     "four"
+    ]
+   }
+  },
+  {
+   "id": "e87",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Bei **13, 15 und 18** ändert sich der Anfang.\nSchreib alle drei auf Englisch.",
+   "back": "**thirteen** (nicht three-teen)\n**fifteen** (nicht five-teen)\n**eighteen** (nur ein t)",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-12-02",
+   "answer": {
+    "keys": [
+     [
+      "thirteen"
+     ],
+     [
+      "fifteen"
+     ],
+     [
+      "eighteen"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "e88",
+   "subject": "Englisch",
+   "topic": "have got",
+   "front": "Übersetze:\nMax hat 18 Stifte.",
+   "back": "**Max has got eighteen pencils.**\nhat → **has got** (Max = he)",
+   "mistake": true,
+   "lesson": "Englisch Übung zu Hause",
+   "added": "2026-12-02",
+   "answer": {
+    "exact": [
+     "Max has got eighteen pencils.",
+     "Max has got eighteen pens.",
+     "Max has got 18 pencils.",
+     "Max has got 18 pens."
+    ]
+   }
+  },
+  {
+   "id": "t00",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **0**",
+   "back": "**zero**\nz-e-r-o",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "zero"
+    ]
+   }
+  },
+  {
+   "id": "t01",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **1**",
+   "back": "**one**\no-n-e (klingt wie „wan“)",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "one"
+    ]
+   }
+  },
+  {
+   "id": "t02",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **2**",
+   "back": "**two**\nt-**w**-o, das w hört man nicht",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "two"
+    ]
+   }
+  },
+  {
+   "id": "t03",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **3**",
+   "back": "**three**\n**th**-r-ee",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "three"
+    ]
+   }
+  },
+  {
+   "id": "t04",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **4**",
+   "back": "**four**\nmit **f**, nicht v!",
+   "mistake": true,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "four"
+    ]
+   }
+  },
+  {
+   "id": "t05",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **5**",
+   "back": "**five**\nf-i-**v**-e",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "five"
+    ]
+   }
+  },
+  {
+   "id": "t06",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **6**",
+   "back": "**six**\ns-i-x",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "six"
+    ]
+   }
+  },
+  {
+   "id": "t07",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **7**",
+   "back": "**seven**\ns-e-v-e-n",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "seven"
+    ]
+   }
+  },
+  {
+   "id": "t08",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **8**",
+   "back": "**eight**\n**eigh**-t",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "eight"
+    ]
+   }
+  },
+  {
+   "id": "t09",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **9**",
+   "back": "**nine**\nn-i-n-e",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "nine"
+    ]
+   }
+  },
+  {
+   "id": "t10",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **10**",
+   "back": "**ten**\nt-e-n",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "ten"
+    ]
+   }
+  },
+  {
+   "id": "t11",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **11**",
+   "back": "**eleven**\ne-l-e-v-e-n",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "eleven"
+    ]
+   }
+  },
+  {
+   "id": "t13",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **13**",
+   "back": "**thirteen**\n**thir**-teen, nicht three-teen!",
+   "mistake": true,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "thirteen"
+    ]
+   }
+  },
+  {
+   "id": "t14",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **14**",
+   "back": "**fourteen**\n**four**-teen, mit f!",
+   "mistake": true,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "fourteen"
+    ]
+   }
+  },
+  {
+   "id": "t15",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **15**",
+   "back": "**fifteen**\n**fif**-teen, nicht five-teen!",
+   "mistake": true,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "fifteen"
+    ]
+   }
+  },
+  {
+   "id": "t16",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **16**",
+   "back": "**sixteen**\nsix-teen",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "sixteen"
+    ]
+   }
+  },
+  {
+   "id": "t17",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **17**",
+   "back": "**seventeen**\nseven-teen",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "seventeen"
+    ]
+   }
+  },
+  {
+   "id": "t19",
+   "subject": "Englisch",
+   "topic": "Zahlen",
+   "front": "Schreib die Zahl auf Englisch: **19**",
+   "back": "**nineteen**\nnine-teen, das e von nine bleibt!",
+   "mistake": true,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "nineteen"
+    ]
+   }
+  },
+  {
+   "id": "t30",
+   "subject": "Englisch",
+   "topic": "Farben",
+   "front": "Was heißt **schwarz** auf Englisch?",
+   "back": "**black**\nbla-**ck**",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "black"
+    ]
+   }
+  },
+  {
+   "id": "t31",
+   "subject": "Englisch",
+   "topic": "Farben",
+   "front": "Was heißt **gelb** auf Englisch?",
+   "back": "**yellow**\nye-**ll**-**ow**",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "t32",
+   "subject": "Englisch",
+   "topic": "Farben",
+   "front": "Was heißt **rot** auf Englisch?",
+   "back": "**red**\nr-e-d",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "red"
+    ]
+   }
+  },
+  {
+   "id": "t33",
+   "subject": "Englisch",
+   "topic": "Farben",
+   "front": "Was heißt **grün** auf Englisch?",
+   "back": "**green**\ngr-**ee**-n",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "green"
+    ]
+   }
+  },
+  {
+   "id": "t34",
+   "subject": "Englisch",
+   "topic": "Farben",
+   "front": "Was heißt **weiß** auf Englisch?",
+   "back": "**white**\n**wh**-i-t-e, das h hört man nicht",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "t35",
+   "subject": "Englisch",
+   "topic": "Farben",
+   "front": "Was heißt **orange** auf Englisch?",
+   "back": "**orange**\nwie im Deutschen",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "orange"
+    ]
+   }
+  },
+  {
+   "id": "t36",
+   "subject": "Englisch",
+   "topic": "Farben",
+   "front": "Was heißt **rosa** auf Englisch?",
+   "back": "**pink**\np-i-n-k",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "pink"
+    ]
+   }
+  },
+  {
+   "id": "t37",
+   "subject": "Englisch",
+   "topic": "Farben",
+   "front": "Was heißt **lila** auf Englisch?",
+   "back": "**purple**\np-**ur**-p-l-e",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "purple"
+    ]
+   }
+  },
+  {
+   "id": "t38",
+   "subject": "Englisch",
+   "topic": "Farben",
+   "front": "Was heißt **grau** auf Englisch?",
+   "back": "**grey**\ngrey (oder gray)",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "grey",
+     "gray"
+    ]
+   }
+  },
+  {
+   "id": "t40",
+   "subject": "Englisch",
+   "topic": "Farben",
+   "front": "Welche Farbe ist **purple**? (auf Deutsch)",
+   "back": "**lila**",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "lila",
+     "violett"
+    ]
+   }
+  },
+  {
+   "id": "t41",
+   "subject": "Englisch",
+   "topic": "Farben",
+   "front": "Welche Farbe ist **white**? (auf Deutsch)",
+   "back": "**weiß**",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "weiß",
+     "weiss"
+    ]
+   }
+  },
+  {
+   "id": "t42",
+   "subject": "Englisch",
+   "topic": "Farben",
+   "front": "Welche Farbe ist **yellow**? (auf Deutsch)",
+   "back": "**gelb**",
+   "mistake": false,
+   "lesson": "Test 04.12.2026",
+   "added": "2026-12-03",
+   "answer": {
+    "exact": [
+     "gelb"
+    ]
+   }
+  },
+  {
+   "id": "dr01",
+   "subject": "Drohne",
+   "topic": "Regeln",
+   "front": "Wie hoch darf deine Drohne höchstens fliegen?",
+   "back": "höchstens **120 Meter**\n(so hoch wie ein Hochhaus mit 40 Stockwerken)",
+   "mistake": false,
+   "lesson": "Drohne Lektion 1",
+   "added": "2026-12-03",
+   "answer": {
+    "numbers": [
+     120
+    ]
+   }
+  },
+  {
+   "id": "dr02",
+   "subject": "Drohne",
+   "topic": "Regeln",
+   "front": "Was musst du mit deiner Drohne **immer** können?",
+   "back": "Sie **mit eigenen Augen sehen**.\nNicht nur auf dem Bildschirm!",
+   "mistake": false,
+   "lesson": "Drohne Lektion 1",
+   "added": "2026-12-03",
+   "answer": {
+    "keys": [
+     [
+      "seh*",
+      "sicht*",
+      "blick*",
+      "auge*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dr03",
+   "subject": "Drohne",
+   "topic": "Regeln",
+   "front": "Ein **Hubschrauber** kommt. Was machst du?",
+   "back": "**Sofort landen.**\nHubschrauber und Flugzeuge haben immer Vorfahrt.",
+   "mistake": false,
+   "lesson": "Drohne Lektion 1",
+   "added": "2026-12-03",
+   "answer": {
+    "keys": [
+     [
+      "land*",
+      "runter",
+      "sofort"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dr04",
+   "subject": "Drohne",
+   "topic": "Regeln",
+   "front": "Darfst du über eine **Menschenmenge** fliegen?",
+   "back": "**Nein, nie!**\nFällt die Drohne runter, kann sie jemanden verletzen.",
+   "mistake": false,
+   "lesson": "Drohne Lektion 1",
+   "added": "2026-12-03",
+   "answer": {
+    "keys": [
+     [
+      "nein",
+      "nie",
+      "nicht",
+      "verboten"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dr05",
+   "subject": "Drohne",
+   "topic": "Regeln",
+   "front": "Wie viel **Abstand** musst du zu einem **Flughafen** halten?",
+   "back": "**1,5 km**",
+   "mistake": false,
+   "lesson": "Drohne Lektion 1",
+   "added": "2026-12-03",
+   "answer": {
+    "numbers": [
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "dr06",
+   "subject": "Drohne",
+   "topic": "Regeln",
+   "front": "In Berlin gibt es einen großen Verbotskreis (etwa 5,5 km). Um welches Gebäude?",
+   "back": "um den **Reichstag** (Bundestag)",
+   "mistake": false,
+   "lesson": "Drohne Lektion 1",
+   "added": "2026-12-03",
+   "answer": {
+    "keys": [
+     [
+      "reichstag*",
+      "bundestag*",
+      "regierung*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dr07",
+   "subject": "Drohne",
+   "topic": "Regeln",
+   "front": "Wo schaust du nach, ob du an einem Ort fliegen darfst?",
+   "back": "auf der **dipul-Karte** (dipul.de)",
+   "mistake": false,
+   "lesson": "Drohne Lektion 1",
+   "added": "2026-12-03",
+   "answer": {
+    "keys": [
+     [
+      "dipul*",
+      "karte*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dr08",
+   "subject": "Drohne",
+   "topic": "Regeln",
+   "front": "Du bist unter 16. Wer muss **direkt daneben** stehen, wenn du eine echte Drohne (kein Spielzeug) fliegst?",
+   "back": "ein **Erwachsener**, z. B. Mama oder Papa",
+   "mistake": false,
+   "lesson": "Drohne Lektion 1",
+   "added": "2026-12-03",
+   "answer": {
+    "keys": [
+     [
+      "erwachsen*",
+      "eltern",
+      "mama",
+      "papa",
+      "aufsicht*",
+      "vater",
+      "mutter"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dr09",
+   "subject": "Drohne",
+   "topic": "Regeln",
+   "front": "Darfst du fremde Leute filmen und das Video ins Internet stellen?",
+   "back": "**Nein.** Nur wenn sie es erlauben.\nDu willst ja auch nicht heimlich gefilmt werden.",
+   "mistake": false,
+   "lesson": "Drohne Lektion 1",
+   "added": "2026-12-03",
+   "answer": {
+    "keys": [
+     [
+      "nein",
+      "nicht",
+      "frag*",
+      "erlaub*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "m01",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "Wie heißt das Ergebnis beim **Plus**-Rechnen (Addition)?",
+   "back": "**die Summe**\n25 + 17 = 42 → 42 ist die Summe.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "exact": [
+     "Summe",
+     "die Summe"
+    ]
+   }
+  },
+  {
+   "id": "m02",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "Wie heißt das Ergebnis beim **Minus**-Rechnen (Subtraktion)?",
+   "back": "**die Differenz**\n50 − 18 = 32 → 32 ist die Differenz.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "exact": [
+     "Differenz",
+     "die Differenz"
+    ]
+   }
+  },
+  {
+   "id": "m03",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "Wie heißt das Ergebnis beim **Mal**-Rechnen (Multiplikation)?",
+   "back": "**das Produkt**\n12 · 5 = 60 → 60 ist das Produkt.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "exact": [
+     "Produkt",
+     "das Produkt"
+    ]
+   }
+  },
+  {
+   "id": "m04",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "Wie heißt das Ergebnis beim **Geteilt**-Rechnen (Division)?",
+   "back": "**der Quotient**\n48 : 6 = 8 → 8 ist der Quotient.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "exact": [
+     "Quotient",
+     "der Quotient"
+    ]
+   }
+  },
+  {
+   "id": "m05",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "25 + 17 = 42\nWie heißen die Zahlen **25** und **17**?",
+   "back": "**Summanden**\nSummand + Summand = Summe",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "keys": [
+     [
+      "summand*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "m06",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "12 · 5 = 60\nWie heißen die Zahlen **12** und **5**?",
+   "back": "**Faktoren**\nFaktor · Faktor = Produkt",
+   "mistake": true,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "keys": [
+     [
+      "faktor*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "m07",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "50 − 18 = 32\nWie heißen die **50** und die **18**?",
+   "back": "**50 = Minuend, 18 = Subtrahend**\nMinuend − Subtrahend = Differenz\nMerke: Der **S**ubtrahend wird **s**ubtrahiert (abgezogen).",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "keys": [
+     [
+      "minuend*"
+     ],
+     [
+      "subtrahend*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "m08",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "48 : 6 = 8\nWie heißt die **48**, also die Zahl, die geteilt wird?",
+   "back": "**der Dividend**\nDividend : Divisor = Quotient",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "exact": [
+     "Dividend",
+     "der Dividend"
+    ]
+   }
+  },
+  {
+   "id": "m09",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "48 : 6 = 8\nWie heißt die **6**, also die Zahl, durch die geteilt wird?",
+   "back": "**der Divisor**\nDividend : Divisor = Quotient\nMerke: Der Divis**or** steht hinten, durch ihn wird geteilt.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "exact": [
+     "Divisor",
+     "der Divisor"
+    ]
+   }
+  },
+  {
+   "id": "m10",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "Berechne das **Produkt** aus 15 und 4.",
+   "back": "Produkt heißt **mal**: 15 · 4 = **60**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     60
+    ]
+   }
+  },
+  {
+   "id": "m11",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "Berechne die **Differenz** aus 100 und 37.",
+   "back": "Differenz heißt **minus**: 100 − 37 = **63**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     63
+    ]
+   }
+  },
+  {
+   "id": "m12",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "Berechne den **Quotienten** aus 72 und 8.",
+   "back": "Quotient heißt **geteilt**: 72 : 8 = **9**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     9
+    ]
+   }
+  },
+  {
+   "id": "m13",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "Berechne die **Summe** aus 245 und 380.",
+   "back": "Summe heißt **plus**: 245 + 380 = **625**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     625
+    ]
+   }
+  },
+  {
+   "id": "m20",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Welches Rechengesetz ist das?\n7 + 5 = 5 + 7",
+   "back": "**Vertauschungsgesetz** (Kommutativgesetz)\nDie Zahlen tauschen den Platz.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Vertauschungsgesetz (Kommutativgesetz)",
+     "Verbindungsgesetz (Assoziativgesetz)",
+     "Verteilungsgesetz (Distributivgesetz)"
+    ]
+   }
+  },
+  {
+   "id": "m21",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Welches Rechengesetz ist das?\n(4 · 25) · 7 = 4 · (25 · 7)",
+   "back": "**Verbindungsgesetz** (Assoziativgesetz)\nDie Zahlen bleiben, wo sie sind. Nur die Klammer wandert.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Verbindungsgesetz (Assoziativgesetz)",
+     "Vertauschungsgesetz (Kommutativgesetz)",
+     "Verteilungsgesetz (Distributivgesetz)"
+    ]
+   }
+  },
+  {
+   "id": "m22",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Welches Rechengesetz ist das?\n6 · (10 + 3) = 6 · 10 + 6 · 3",
+   "back": "**Verteilungsgesetz** (Distributivgesetz)\nDie 6 wird an beide Zahlen in der Klammer verteilt.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Verteilungsgesetz (Distributivgesetz)",
+     "Vertauschungsgesetz (Kommutativgesetz)",
+     "Verbindungsgesetz (Assoziativgesetz)"
+    ]
+   }
+  },
+  {
+   "id": "m23",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Welches Rechengesetz ist das?\n8 · 17 + 8 · 3 = 8 · (17 + 3)",
+   "back": "**Verteilungsgesetz** (Distributivgesetz), rückwärts benutzt\nDie 8 kommt zweimal vor und wird ausgeklammert.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Verteilungsgesetz (Distributivgesetz)",
+     "Vertauschungsgesetz (Kommutativgesetz)",
+     "Verbindungsgesetz (Assoziativgesetz)"
+    ]
+   }
+  },
+  {
+   "id": "m24",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Was sagt das **Vertauschungsgesetz** (Kommutativgesetz)?",
+   "back": "Bei **Plus** und **Mal** darf man die Zahlen vertauschen. Das Ergebnis bleibt gleich.\n3 + 9 = 9 + 3   und   4 · 6 = 6 · 4",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Bei Plus und Mal darf man die Zahlen vertauschen, das Ergebnis bleibt gleich",
+     "Bei allen vier Rechenarten darf man die Zahlen vertauschen",
+     "Man darf Klammern beliebig setzen",
+     "Man muss immer von links nach rechts rechnen"
+    ]
+   }
+  },
+  {
+   "id": "m25",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Was sagt das **Verbindungsgesetz** (Assoziativgesetz)?",
+   "back": "Wenn nur **Plus** oder nur **Mal** vorkommt, darf man die **Klammern beliebig setzen**.\n(2 + 8) + 5 = 2 + (8 + 5)",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Bei nur Plus oder nur Mal darf man die Klammern beliebig setzen",
+     "Man darf die Zahlen vertauschen",
+     "Man nimmt jede Zahl in der Klammer einzeln mal",
+     "Man rechnet immer zuerst die Klammer aus"
+    ]
+   }
+  },
+  {
+   "id": "m26",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Was sagt das **Verteilungsgesetz** (Distributivgesetz)?",
+   "back": "Eine Zahl **mal eine Klammer** mit Plus oder Minus: Man nimmt **jede Zahl in der Klammer einzeln mal** und rechnet dann zusammen.\n3 · (20 + 4) = 3 · 20 + 3 · 4 = 60 + 12 = 72",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Zahl mal Klammer: jede Zahl in der Klammer einzeln malnehmen, dann zusammenrechnen",
+     "Man darf die Zahlen vertauschen",
+     "Bei nur Plus oder nur Mal darf man die Klammern beliebig setzen",
+     "Man darf die Klammer einfach weglassen"
+    ]
+   }
+  },
+  {
+   "id": "m27",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Gilt das Vertauschungsgesetz auch bei **Minus** und **Geteilt**?\nZum Beispiel: Ist 12 − 4 dasselbe wie 4 − 12?",
+   "back": "**Nein!** Nur bei Plus und Mal.\n12 − 4 = 8, aber 4 − 12 geht mit natürlichen Zahlen gar nicht.\n12 : 4 = 3, aber 4 : 12 ist keine ganze Zahl.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Nein, nur bei Plus und Mal",
+     "Ja, bei allen Rechenarten",
+     "Ja, aber nur bei Minus",
+     "Nur bei kleinen Zahlen"
+    ]
+   }
+  },
+  {
+   "id": "m28",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Wie heißt das **Kommutativgesetz** auf Deutsch?",
+   "back": "**Vertauschungsgesetz**\nkommutieren = vertauschen",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "keys": [
+     [
+      "vertausch*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "m29",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Wie heißt das **Assoziativgesetz** auf Deutsch?",
+   "back": "**Verbindungsgesetz**\nassoziieren = verbinden",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "keys": [
+     [
+      "verbindung*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "m30",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Wie heißt das **Distributivgesetz** auf Deutsch?",
+   "back": "**Verteilungsgesetz**\ndistribuieren = verteilen",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "keys": [
+     [
+      "verteilung*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "m31",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Ergänze mit dem Verteilungsgesetz:\n8 · (20 + 5) = 8 · ? + 8 · ?\nWelche zwei Zahlen fehlen?",
+   "back": "8 · (20 + 5) = 8 · **20** + 8 · **5** = 160 + 40 = 200",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     20,
+     5
+    ]
+   }
+  },
+  {
+   "id": "m35",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "Rechne geschickt (Verteilungsgesetz):\n7 · 98",
+   "back": "7 · 98 = 7 · 100 − 7 · 2 = 700 − 14 = **686**\nTrick: 98 ist fast 100.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     686
+    ]
+   }
+  },
+  {
+   "id": "m36",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "Rechne geschickt:\n4 · 37 · 25",
+   "back": "Erst 4 · 25 = 100 (Vertauschen erlaubt!), dann 100 · 37 = **3700**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     3700
+    ]
+   }
+  },
+  {
+   "id": "m37",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "Rechne geschickt:\n38 + 75 + 62 + 25",
+   "back": "(38 + 62) + (75 + 25) = 100 + 100 = **200**\nSuch Zahlen, die zusammen 100 ergeben.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     200
+    ]
+   }
+  },
+  {
+   "id": "m38",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "Rechne geschickt (Verteilungsgesetz rückwärts):\n12 · 15 + 12 · 85",
+   "back": "12 · (15 + 85) = 12 · 100 = **1200**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     1200
+    ]
+   }
+  },
+  {
+   "id": "m39",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "Rechne geschickt:\n9 · 104",
+   "back": "9 · 100 + 9 · 4 = 900 + 36 = **936**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     936
+    ]
+   }
+  },
+  {
+   "id": "m40",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "**Punkt vor Strich!**\n5 + 3 · 4",
+   "back": "Erst 3 · 4 = 12, dann 5 + 12 = **17**\nNicht 32! Mal und Geteilt kommen zuerst.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     17
+    ]
+   }
+  },
+  {
+   "id": "m41",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "**Klammer zuerst!**\n(5 + 3) · 4",
+   "back": "Erst die Klammer: 5 + 3 = 8, dann 8 · 4 = **32**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     32
+    ]
+   }
+  },
+  {
+   "id": "m42",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "Was kommt raus?\n60 − 20 : 4",
+   "back": "Punkt vor Strich: 20 : 4 = 5, dann 60 − 5 = **55**\nNicht 10!",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     55
+    ]
+   }
+  },
+  {
+   "id": "m45",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Schriftlich addieren:\n4 738 + 2 586 + 917\n*Rechne auf einem Zettel schriftlich. Tippe nur das Ergebnis.*",
+   "back": "**8 241**\nEiner unter Einer, Zehner unter Zehner. Überträge klein darüber schreiben.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     8241
+    ]
+   }
+  },
+  {
+   "id": "m46",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Schriftlich subtrahieren:\n8 402 − 3 765\n*Rechne auf einem Zettel schriftlich. Tippe nur das Ergebnis.*",
+   "back": "**4 637**\nProbe: 4 637 + 3 765 = 8 402 ✔",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     4637
+    ]
+   }
+  },
+  {
+   "id": "m47",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Schriftlich subtrahieren:\n1 000 − 386\n*Rechne auf einem Zettel schriftlich. Tippe nur das Ergebnis.*",
+   "back": "**614**\nProbe: 614 + 386 = 1 000 ✔",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     614
+    ]
+   }
+  },
+  {
+   "id": "m48",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Schriftlich multiplizieren:\n347 · 26\n*Rechne auf einem Zettel schriftlich. Tippe nur das Ergebnis.*",
+   "back": "347 · 20 = 6 940\n347 · 6 = 2 082\nZusammen: **9 022**\nÜberschlag: 350 · 25 = 8 750, passt.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     9022
+    ]
+   }
+  },
+  {
+   "id": "m49",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Schriftlich multiplizieren:\n508 · 43\n*Rechne auf einem Zettel schriftlich. Tippe nur das Ergebnis.*",
+   "back": "508 · 40 = 20 320\n508 · 3 = 1 524\nZusammen: **21 844**\nVorsicht bei der 0 in der Mitte!",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     21844
+    ]
+   }
+  },
+  {
+   "id": "m50",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Schriftlich dividieren:\n1 512 : 6\n*Rechne auf einem Zettel schriftlich. Tippe nur das Ergebnis.*",
+   "back": "**252**\nProbe: 252 · 6 = 1 512 ✔",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     252
+    ]
+   }
+  },
+  {
+   "id": "m51",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Schriftlich dividieren:\n2 436 : 4\n*Rechne auf einem Zettel schriftlich. Tippe nur das Ergebnis.*",
+   "back": "**609**\n24 : 4 = 6, dann **3 : 4 geht nicht → 0 hinschreiben!**, dann 36 : 4 = 9.\nProbe: 609 · 4 = 2 436 ✔",
+   "mistake": true,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     609
+    ]
+   }
+  },
+  {
+   "id": "m52",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Schriftlich dividieren mit Rest:\n1 234 : 5\nTippe Ergebnis und Rest.\n*Rechne auf einem Zettel schriftlich. Tippe nur das Ergebnis.*",
+   "back": "**246 Rest 4**\nProbe: 246 · 5 = 1 230, plus 4 = 1 234 ✔",
+   "mistake": true,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     246,
+     4
+    ]
+   }
+  },
+  {
+   "id": "m53",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Überschlage (erst runden, dann im Kopf rechnen):\n398 · 21 ≈ ?",
+   "back": "400 · 20 = **8 000**\nDas genaue Ergebnis (8 358) muss in der Nähe liegen.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     8000
+    ]
+   }
+  },
+  {
+   "id": "m54",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Beim schriftlichen Dividieren geht eine Stelle nicht, zum Beispiel 3 : 4. Was schreibst du ins Ergebnis?",
+   "back": "**Eine 0**, und dann die nächste Ziffer dazunehmen.\n2 436 : 4 = 6**0**9, nicht 69!",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Eine 0, dann die nächste Ziffer dazunehmen",
+     "Nichts, ich überspringe die Stelle",
+     "Eine 1",
+     "Ich höre auf zu rechnen"
+    ]
+   }
+  },
+  {
+   "id": "m55",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Wie machst du bei **2 436 : 4 = 609** die Probe?",
+   "back": "Umkehraufgabe: **609 · 4** muss 2 436 ergeben.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "609 · 4 rechnen, es muss 2 436 rauskommen",
+     "2 436 · 4 rechnen",
+     "609 + 4 rechnen",
+     "Die Aufgabe einfach noch einmal teilen"
+    ]
+   }
+  },
+  {
+   "id": "m56",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Worauf musst du beim schriftlichen Addieren beim **Untereinanderschreiben** achten?",
+   "back": "**Stellengerecht**: Einer unter Einer, Zehner unter Zehner. Die Zahlen stehen also **rechtsbündig**.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Einer unter Einer, Zehner unter Zehner (rechtsbündig)",
+     "Alle Zahlen fangen links an derselben Stelle an",
+     "Die größte Zahl kommt nach unten",
+     "Egal, Hauptsache ordentlich"
+    ]
+   }
+  },
+  {
+   "id": "m60",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Welches Viereck hat **4 rechte Winkel** und **4 gleich lange Seiten**?",
+   "back": "**Quadrat**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "exact": [
+     "Quadrat",
+     "das Quadrat",
+     "ein Quadrat"
+    ]
+   }
+  },
+  {
+   "id": "m61",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Welches Viereck hat **4 rechte Winkel**, aber nur die **gegenüberliegenden** Seiten sind gleich lang?",
+   "back": "**Rechteck**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "exact": [
+     "Rechteck",
+     "das Rechteck",
+     "ein Rechteck"
+    ]
+   }
+  },
+  {
+   "id": "m62",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Welches Viereck hat **4 gleich lange Seiten**, steht aber schief (die Winkel müssen keine rechten sein)?",
+   "back": "**Raute** (auch Rhombus)",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "exact": [
+     "Raute",
+     "die Raute",
+     "eine Raute",
+     "Rhombus"
+    ]
+   }
+  },
+  {
+   "id": "m63",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Bei welchem Viereck sind die gegenüberliegenden Seiten **parallel und gleich lang**, aber es steht schief?",
+   "back": "**Parallelogramm**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "keys": [
+     [
+      "parallelogram*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "m64",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Welches Viereck hat **genau ein Paar** paralleler Seiten?",
+   "back": "**Trapez**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "exact": [
+     "Trapez",
+     "das Trapez",
+     "ein Trapez"
+    ]
+   }
+  },
+  {
+   "id": "m65",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Welches Viereck sieht aus wie ein Flugdrachen? Es hat **zwei Paare benachbarter** gleich langer Seiten, und die Diagonalen stehen senkrecht aufeinander.",
+   "back": "**Drachenviereck** (Drachen)",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "keys": [
+     [
+      "drachen*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "m66",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Stimmt das? **Jedes Quadrat ist auch ein Rechteck.**",
+   "back": "**Ja.** Ein Quadrat hat 4 rechte Winkel und gegenüberliegende gleich lange Seiten. Es erfüllt also alles, was ein Rechteck braucht.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Ja, denn es hat alles, was ein Rechteck braucht",
+     "Nein, beim Rechteck sind zwei Seiten länger",
+     "Nur wenn es besonders groß ist",
+     "Nein, ein Quadrat ist eine Raute"
+    ]
+   }
+  },
+  {
+   "id": "m67",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Stimmt das? **Jedes Rechteck ist auch ein Quadrat.**",
+   "back": "**Nein.** Beim Rechteck müssen nicht alle 4 Seiten gleich lang sein.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Nein, beim Rechteck müssen nicht alle Seiten gleich lang sein",
+     "Ja, beide haben 4 rechte Winkel",
+     "Ja, das ist dasselbe",
+     "Nur wenn es schief ist"
+    ]
+   }
+  },
+  {
+   "id": "m68",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Stimmt das? **Jede Raute ist ein Parallelogramm.**",
+   "back": "**Ja.** Bei der Raute sind die gegenüberliegenden Seiten parallel und gleich lang. Sie hat sogar alle 4 Seiten gleich lang.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Ja, ihre gegenüberliegenden Seiten sind parallel und gleich lang",
+     "Nein, eine Raute hat keine parallelen Seiten",
+     "Nein, ein Parallelogramm hat 4 rechte Winkel",
+     "Nur wenn sie gerade steht"
+    ]
+   }
+  },
+  {
+   "id": "m69",
+   "subject": "Mathe",
+   "topic": "Linien und Winkel",
+   "front": "Was bedeutet **parallel** (Zeichen: g ∥ h)?",
+   "back": "Zwei Geraden haben **überall den gleichen Abstand** und treffen sich **nie**.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Überall gleicher Abstand, sie treffen sich nie",
+     "Sie schneiden sich im rechten Winkel",
+     "Sie sind gleich lang",
+     "Sie kreuzen sich irgendwo schräg"
+    ]
+   }
+  },
+  {
+   "id": "m70",
+   "subject": "Mathe",
+   "topic": "Linien und Winkel",
+   "front": "Was bedeutet **senkrecht** oder orthogonal (Zeichen: g ⊥ h)?",
+   "back": "Zwei Geraden schneiden sich im **rechten Winkel (90°)**.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Sie schneiden sich im rechten Winkel (90°)",
+     "Überall gleicher Abstand, sie treffen sich nie",
+     "Eine Linie geht von oben nach unten",
+     "Sie sind gleich lang"
+    ]
+   }
+  },
+  {
+   "id": "m71",
+   "subject": "Mathe",
+   "topic": "Linien und Winkel",
+   "front": "Wie viel Grad hat ein **rechter Winkel**?",
+   "back": "**90°**\nIm Geodreieck: die Mittellinie mit dem Zeichen ⊥",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "numbers": [
+     90
+    ]
+   }
+  },
+  {
+   "id": "m72",
+   "subject": "Mathe",
+   "topic": "Linien und Winkel",
+   "front": "Strecke, Strahl oder Gerade: Was hat **zwei Endpunkte**?",
+   "back": "**Strecke**\nzum Beispiel die Strecke AB. Man kann sie messen.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "exact": [
+     "Strecke",
+     "eine Strecke",
+     "die Strecke"
+    ]
+   }
+  },
+  {
+   "id": "m73",
+   "subject": "Mathe",
+   "topic": "Linien und Winkel",
+   "front": "Strecke, Strahl oder Gerade: Was hat **einen Anfangspunkt**, geht aber auf einer Seite unendlich weiter?",
+   "back": "**Strahl** (Halbgerade)\nDie **Gerade** hat gar keinen Endpunkt.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "exact": [
+     "Strahl",
+     "der Strahl",
+     "ein Strahl",
+     "Halbgerade"
+    ]
+   }
+  },
+  {
+   "id": "m74",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Was ist eine **Diagonale** in einem Viereck?",
+   "back": "Eine Strecke, die zwei **gegenüberliegende Ecken** verbindet.\nJedes Viereck hat 2 Diagonalen.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Eine Strecke, die zwei gegenüberliegende Ecken verbindet",
+     "Eine Seite des Vierecks",
+     "Die längste Seite",
+     "Eine Linie von einer Seitenmitte zur anderen"
+    ]
+   }
+  },
+  {
+   "id": "m75",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Bei welchen Vierecken stehen die Diagonalen **senkrecht** aufeinander?",
+   "back": "**Quadrat, Raute und Drachenviereck**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Quadrat, Raute und Drachenviereck",
+     "Rechteck und Parallelogramm",
+     "Bei allen Vierecken",
+     "Nur beim Trapez"
+    ]
+   }
+  },
+  {
+   "id": "m76",
+   "subject": "Mathe",
+   "topic": "Koordinatensystem",
+   "front": "Im Koordinatensystem steht der Punkt **A(3|5)**. Was bedeutet die **erste** Zahl?",
+   "back": "Die erste Zahl sagt, wie weit es **nach rechts** geht (x-Achse). Die zweite Zahl sagt, wie weit **nach oben** (y-Achse).\nMerke: **Erst laufen, dann springen.**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026",
+   "added": "2026-12-06",
+   "answer": {
+    "choice": [
+     "Wie weit nach rechts (x-Achse)",
+     "Wie weit nach oben (y-Achse)",
+     "Die Nummer des Punktes",
+     "Das ist egal, man darf tauschen"
+    ]
+   }
+  },
+  {
+   "id": "m77",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Ein Viereck hat **keine** parallelen Seiten, **keine** gleich langen Seiten und **keine** rechten Winkel. Wie heißt es?",
+   "back": "**allgemeines Viereck**\nEs hat keine besonderen Eigenschaften.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Buch S. 98/99, 124/125)",
+   "added": "2026-12-07",
+   "answer": {
+    "keys": [
+     [
+      "allgemein*"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "m78",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Ein Quadrat wird gedreht, bis es **auf einer Ecke steht**. Was ist es jetzt?",
+   "back": "**Immer noch ein Quadrat.** Beim Drehen ändern sich die Seitenlängen und Winkel nicht.\nViele sagen hier „Raute“. Das stimmt zwar auch (jedes Quadrat ist eine Raute), aber der genaue Name bleibt **Quadrat**.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Buch S. 98/99, 124/125)",
+   "added": "2026-12-07",
+   "answer": {
+    "choice": [
+     "Immer noch ein Quadrat, Seiten und Winkel bleiben gleich",
+     "Jetzt ist es nur noch eine Raute",
+     "Ein Drachen",
+     "Ein allgemeines Viereck"
+    ]
+   }
+  },
+  {
+   "id": "m79",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Ein Rechteck liegt **schräg** auf dem Blatt. Woran erkennst du, dass es trotzdem ein Rechteck ist?",
+   "back": "An den **4 rechten Winkeln**, und die gegenüberliegenden Seiten sind gleich lang. Die Lage auf dem Blatt ist egal.\nPrüfen kannst du das mit dem Geodreieck.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Buch S. 98/99, 124/125)",
+   "added": "2026-12-07",
+   "answer": {
+    "choice": [
+     "Alle 4 Winkel sind rechte Winkel, das prüfe ich mit dem Geodreieck",
+     "Die Seiten müssen parallel zum Heftrand liegen",
+     "Gar nicht, ein schräges Rechteck ist ein Parallelogramm",
+     "An der Farbe der Linien"
+    ]
+   }
+  },
+  {
+   "id": "m80",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Du zeichnest ein **schräges** Rechteck. Die Seite AB ist schon gezeichnet. Wie bekommst du bei B den rechten Winkel?",
+   "back": "Die **Mittellinie** des Geodreiecks (die Linie durch die 0) genau auf AB legen und die **0 auf B** schieben. Dann an der langen Kante entlang zeichnen.\nSo steht die neue Seite senkrecht auf AB, egal wie schräg AB liegt.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Buch S. 98/99, 124/125)",
+   "added": "2026-12-07",
+   "answer": {
+    "choice": [
+     "Mittellinie des Geodreiecks auf AB legen, 0 auf B, an der langen Kante entlang zeichnen",
+     "Das Geodreieck an den Heftrand legen und senkrecht nach oben zeichnen",
+     "Nach Augenmaß zeichnen",
+     "Mit dem Lineal eine Linie nach oben ziehen"
+    ]
+   }
+  },
+  {
+   "id": "m81",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "Rechne geschickt mit dem Verteilungsgesetz:\n484 : 4",
+   "back": "Zerlegen: 400 : 4 + 84 : 4 = 100 + 21 = **121**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Buch S. 98/99, 124/125)",
+   "added": "2026-12-07",
+   "answer": {
+    "numbers": [
+     121
+    ]
+   }
+  },
+  {
+   "id": "m82",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "Rechne geschickt:\n(70 + 14) : 7",
+   "back": "70 : 7 + 14 : 7 = 10 + 2 = **12**\nDas Verteilungsgesetz gilt auch beim Teilen, wenn die Klammer geteilt wird.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Buch S. 98/99, 124/125)",
+   "added": "2026-12-07",
+   "answer": {
+    "numbers": [
+     12
+    ]
+   }
+  },
+  {
+   "id": "m83",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "Rechne geschickt:\n(90 − 18) : 9",
+   "back": "90 : 9 − 18 : 9 = 10 − 2 = **8**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Buch S. 98/99, 124/125)",
+   "added": "2026-12-07",
+   "answer": {
+    "numbers": [
+     8
+    ]
+   }
+  },
+  {
+   "id": "m84",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Darf man bei **60 : (10 + 2)** das Verteilungsgesetz benutzen und **60 : 10 + 60 : 2** rechnen?",
+   "back": "**Nein!** Verteilen geht nur, wenn die **Klammer geteilt wird**: (a + b) : c.\nRichtig: 60 : 12 = **5**. Falsch verteilt käme 6 + 30 = 36 raus.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Buch S. 98/99, 124/125)",
+   "added": "2026-12-07",
+   "answer": {
+    "choice": [
+     "Nein, verteilen geht nur, wenn die Klammer geteilt wird: (a + b) : c",
+     "Ja, das geht immer",
+     "Ja, aber nur bei geraden Zahlen",
+     "Nein, beim Teilen gibt es gar keine Rechengesetze"
+    ]
+   }
+  },
+  {
+   "id": "m85",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "Welche Zahl fehlt?\n4 · ? = 100",
+   "back": "**25**\nMerkpaare für 100: 4 · 25, 2 · 50, 5 · 20",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Buch S. 98/99, 124/125)",
+   "added": "2026-12-07",
+   "answer": {
+    "numbers": [
+     25
+    ]
+   }
+  },
+  {
+   "id": "m86",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "Welche Zahl fehlt?\n8 · ? = 1000",
+   "back": "**125**\nMerkpaare für 1000: 8 · 125, 4 · 250, 2 · 500",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Buch S. 98/99, 124/125)",
+   "added": "2026-12-07",
+   "answer": {
+    "numbers": [
+     125
+    ]
+   }
+  },
+  {
+   "id": "m87",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "Rechne geschickt:\n2 · 37 · 50",
+   "back": "Erst 2 · 50 = 100, dann 100 · 37 = **3700**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Buch S. 98/99, 124/125)",
+   "added": "2026-12-07",
+   "answer": {
+    "numbers": [
+     3700
+    ]
+   }
+  },
+  {
+   "id": "m88",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "Rechne geschickt:\n125 · 9 · 8",
+   "back": "Erst 125 · 8 = 1000, dann 1000 · 9 = **9000**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Buch S. 98/99, 124/125)",
+   "added": "2026-12-07",
+   "answer": {
+    "numbers": [
+     9000
+    ]
+   }
+  },
+  {
+   "id": "m89",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "Rechne geschickt (geschickt zusammenfassen):\n23 · 13 − 23 · 3",
+   "back": "23 · (13 − 3) = 23 · 10 = **230**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Buch S. 98/99, 124/125)",
+   "added": "2026-12-07",
+   "answer": {
+    "numbers": [
+     230
+    ]
+   }
+  },
+  {
+   "id": "m90",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "Welche Rechnung hat **nicht** das Produkt 48?",
+   "back": "**5 · 9 = 45**, nicht 48.\n48 = 6 · 8 = 4 · 12 = 3 · 16 = 2 · 24",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Buch S. 98/99, 124/125)",
+   "added": "2026-12-07",
+   "answer": {
+    "choice": [
+     "5 · 9",
+     "6 · 8",
+     "4 · 12",
+     "3 · 16"
+    ]
+   }
+  },
+  {
+   "id": "m91",
+   "subject": "Mathe",
+   "topic": "Geschickt rechnen",
+   "front": "In der Arbeit steht: „Rechne geschickt. **Schreib den Rechenweg auf.**“\nWas schreibst du bei **6 · 99** hin?",
+   "back": "**6 · 100 − 6 · 1 = 600 − 6 = 594**\nNur das Ergebnis gibt höchstens die Hälfte der Punkte. In der Probearbeit hattest du 6 von 7 Ergebnissen richtig, aber keinen einzigen Rechenweg!",
+   "mistake": true,
+   "lesson": "Probearbeit 08.12.2026",
+   "added": "2026-12-08",
+   "answer": {
+    "choice": [
+     "6 · 100 − 6 · 1 = 600 − 6 = 594",
+     "594",
+     "6 · 99 = 594",
+     "6 · 100 = 600"
+    ]
+   }
+  },
+  {
+   "id": "m92",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Überschlage: **426 · 37 ≈ ?**\nErst jede Zahl auf ihre erste Stelle runden, dann im Kopf rechnen.",
+   "back": "426 → **400** (nicht 200!), 37 → **40**\n400 · 40 = **16 000**\nDas genaue Ergebnis 15 762 liegt nah dran. 14 762 wäre schon verdächtig.",
+   "mistake": true,
+   "lesson": "Probearbeit 08.12.2026",
+   "added": "2026-12-08",
+   "answer": {
+    "numbers": [
+     16000
+    ]
+   }
+  },
+  {
+   "id": "m93",
+   "subject": "Mathe",
+   "topic": "Sachaufgaben",
+   "front": "28 Klassen bekommen je 24 Hefte. Die Hefte kommen in Paketen zu je 8 Stück.\nWie rechnest du aus, wie viele **Pakete** es sind?",
+   "back": "**Erst alle Hefte, dann teilen:**\n28 · 24 = 672 Hefte, dann 672 : 8 = 84 Pakete.\nDas Ergebnis von a) brauchst du für b)!",
+   "mistake": true,
+   "lesson": "Probearbeit 08.12.2026",
+   "added": "2026-12-08",
+   "answer": {
+    "choice": [
+     "Erst alle Hefte: 28 · 24 = 672, dann 672 : 8",
+     "24 : 8",
+     "28 : 8",
+     "28 + 24 : 8"
+    ]
+   }
+  },
+  {
+   "id": "m94",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Schriftlich multiplizieren:\n28 · 24\n*Rechne auf einem Zettel schriftlich. Tippe nur das Ergebnis.*",
+   "back": "28 · 20 = 560\n28 · 4 = **112** (4 · 8 = 32, schreib 2, merk 3; 4 · 2 = 8, plus 3 = 11)\n560 + 112 = **672**",
+   "mistake": true,
+   "lesson": "Probearbeit 08.12.2026",
+   "added": "2026-12-08",
+   "answer": {
+    "numbers": [
+     672
+    ]
+   }
+  },
+  {
+   "id": "m95",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Schriftlich dividieren:\n3 618 : 6\n*Rechne auf einem Zettel schriftlich. Tippe nur das Ergebnis.*",
+   "back": "36 : 6 = 6, dann **1 : 6 geht nicht → 0**, dann 18 : 6 = 3\n= **603**\nProbe: 603 · 6 = 3 618 ✔",
+   "mistake": true,
+   "lesson": "Probearbeit 08.12.2026",
+   "added": "2026-12-08",
+   "answer": {
+    "numbers": [
+     603
+    ]
+   }
+  },
+  {
+   "id": "m96",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Schriftlich dividieren:\n4 235 : 7\n*Rechne auf einem Zettel schriftlich. Tippe nur das Ergebnis.*",
+   "back": "42 : 7 = 6, dann **3 : 7 geht nicht → 0**, dann 35 : 7 = 5\n= **605**\nProbe: 605 · 7 = 4 235 ✔",
+   "mistake": true,
+   "lesson": "Probearbeit 08.12.2026",
+   "added": "2026-12-08",
+   "answer": {
+    "numbers": [
+     605
+    ]
+   }
+  },
+  {
+   "id": "m97",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "Du hast **2 856 : 7 = 48** gerechnet. Mach die Probe: 48 · 7 = ?\nWas sagt dir das?",
+   "back": "48 · 7 = **336**. Das ist viel weniger als 2 856, also stimmt 48 **nicht**.\nRichtig ist **408**: Bei 5 : 7 geht es nicht, also kommt eine **0** ins Ergebnis.",
+   "mistake": true,
+   "lesson": "Probearbeit 08.12.2026",
+   "added": "2026-12-08",
+   "answer": {
+    "choice": [
+     "336, das ist viel zu wenig. Also stimmt 48 nicht",
+     "2 856, also stimmt es",
+     "Die Probe braucht man nicht",
+     "Eine Probe geht nur bei Plus"
+    ]
+   }
+  },
+  {
+   "id": "m98",
+   "subject": "Mathe",
+   "topic": "Koordinatensystem",
+   "front": "Die Punkte A(1|1), B(6|1), C(6|4), D(1|4) werden verbunden. Welches Viereck entsteht?",
+   "back": "**Rechteck.** Es ist 6 − 1 = **5** Kästchen breit, aber nur 4 − 1 = **3** Kästchen hoch.\nFür ein Quadrat müssten beide gleich sein. Immer die Kästchen zählen!",
+   "mistake": true,
+   "lesson": "Probearbeit 08.12.2026",
+   "added": "2026-12-08",
+   "answer": {
+    "choice": [
+     "Rechteck: 5 Kästchen breit, aber nur 3 hoch",
+     "Quadrat",
+     "Raute",
+     "Trapez"
+    ]
+   }
+  },
+  {
+   "id": "m99",
+   "subject": "Mathe",
+   "topic": "Vierecke",
+   "front": "Warum ist jedes Quadrat auch ein Rechteck? Welcher Grund ist der **entscheidende**?",
+   "back": "Weil es **4 rechte Winkel** hat. Das macht ein Rechteck aus.\n„Gegenüberliegende Seiten gleich lang“ reicht nicht als Grund. Das hat das Parallelogramm auch, und das ist kein Rechteck.",
+   "mistake": true,
+   "lesson": "Probearbeit 08.12.2026",
+   "added": "2026-12-08",
+   "answer": {
+    "choice": [
+     "Weil es 4 rechte Winkel hat",
+     "Weil die gegenüberliegenden Seiten gleich lang sind",
+     "Weil es 4 Ecken hat",
+     "Weil es eckig ist"
+    ]
+   }
+  },
+  {
+   "id": "m100",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Schreib das Fremdwort richtig:\nVertauschungsgesetz = **K…gesetz**",
+   "back": "**Kommutativgesetz**\nSchwingen: Kom-mu-ta-tiv-ge-setz\nmm wie in **Komm**a, am Ende **-tiv** mit v.",
+   "mistake": true,
+   "lesson": "Probearbeit 08.12.2026",
+   "added": "2026-12-08",
+   "answer": {
+    "exact": [
+     "Kommutativgesetz",
+     "das Kommutativgesetz"
+    ]
+   }
+  },
+  {
+   "id": "m101",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Schreib das Fremdwort richtig:\nVerteilungsgesetz = **D…gesetz**",
+   "back": "**Distributivgesetz**\nSchwingen: Dis-tri-bu-tiv-ge-setz\nWie „distribute“ (verteilen), am Ende **-tiv** mit v.",
+   "mistake": true,
+   "lesson": "Probearbeit 08.12.2026",
+   "added": "2026-12-08",
+   "answer": {
+    "exact": [
+     "Distributivgesetz",
+     "das Distributivgesetz"
+    ]
+   }
+  },
+  {
+   "id": "m102",
+   "subject": "Mathe",
+   "topic": "Rechengesetze",
+   "front": "Schreib das Fremdwort richtig:\nVerbindungsgesetz = **A…gesetz**",
+   "back": "**Assoziativgesetz**\nSchwingen: As-so-zi-a-tiv-ge-setz\nDoppel-**ss** am Anfang, am Ende **-tiv** mit v.",
+   "mistake": true,
+   "lesson": "Probearbeit 08.12.2026",
+   "added": "2026-12-08",
+   "answer": {
+    "exact": [
+     "Assoziativgesetz",
+     "das Assoziativgesetz"
+    ]
+   }
+  },
+  {
+   "id": "m103",
+   "subject": "Mathe",
+   "topic": "Fachbegriffe",
+   "front": "Schreib richtig: 9 · 7 = 63. Die 9 und die 7 heißen …",
+   "back": "**Faktoren** (Mehrzahl, mit **t**)\nEin Faktor, zwei Faktoren. Verlängern hilft: Fak-to-ren, da hört man das t.",
+   "mistake": true,
+   "lesson": "Probearbeit 08.12.2026",
+   "added": "2026-12-08",
+   "answer": {
+    "exact": [
+     "Faktoren",
+     "die Faktoren"
+    ]
+   }
+  },
+  {
+   "id": "m104",
+   "subject": "Mathe",
+   "topic": "Beschriften",
+   "front": "In welcher Reihenfolge beschriftest du die Ecken eines Vierecks?",
+   "back": "**Gegen den Uhrzeigersinn**, links unten mit **A** anfangen: A, B, C, D.\nGroße Buchstaben für Ecken, kleine für Seiten.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Zeichnen und beschriften)",
+   "added": "2026-12-08",
+   "answer": {
+    "choice": [
+     "Gegen den Uhrzeigersinn, links unten mit A anfangen",
+     "Im Uhrzeigersinn, oben links mit A anfangen",
+     "Egal, Hauptsache alle vier Buchstaben",
+     "Von oben nach unten"
+    ]
+   }
+  },
+  {
+   "id": "m105",
+   "subject": "Mathe",
+   "topic": "Beschriften",
+   "front": "Im Viereck ABCD: Wo liegt die Seite **b**?",
+   "back": "Zwischen **B und C**.\na = AB, b = BC, c = CD, d = DA",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Zeichnen und beschriften)",
+   "added": "2026-12-08",
+   "answer": {
+    "choice": [
+     "Zwischen B und C",
+     "Zwischen A und B",
+     "Gegenüber von B",
+     "Zwischen D und A"
+    ]
+   }
+  },
+  {
+   "id": "m106",
+   "subject": "Mathe",
+   "topic": "Beschriften",
+   "front": "Im **Dreieck** ABC: Wo liegt die Seite **a**?",
+   "back": "**Gegenüber von A**, also zwischen B und C.\nBeim Dreieck heißt jede Seite wie die Ecke gegenüber.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 09.12.2026 (Zeichnen und beschriften)",
+   "added": "2026-12-08",
+   "answer": {
+    "choice": [
+     "Gegenüber von A, also zwischen B und C",
+     "Zwischen A und B",
+     "Zwischen A und C",
+     "An der Ecke A"
+    ]
+   }
+  },
+  {
+   "id": "m107",
+   "subject": "Mathe",
+   "topic": "Schriftlich rechnen",
+   "front": "7 003 − 2 548 mit **Borgen**: Bei den Einern geht 3 − 8 nicht, aber bei den Zehnern und Hundertern steht eine **0**. Was machst du?",
+   "back": "Bis zu den **Tausendern** gehen: 7 wird **6**, jede 0 auf dem Weg wird **9**, und die 3 wird **13**.\n6 | 9 | 9 | 13, dann abziehen: 13 − 8 = 5, 9 − 4 = 5, 9 − 5 = 4, 6 − 2 = 4 → **4 455**\nIn der Probearbeit stand 4 451.",
+   "mistake": true,
+   "lesson": "Probearbeit 08.12.2026",
+   "added": "2026-12-08",
+   "answer": {
+    "choice": [
+     "Bei den Tausendern borgen: 7 wird 6, jede 0 wird 9, die 3 wird 13",
+     "Von der 0 daneben borgen, die wird dann −1",
+     "Einfach 8 − 3 = 5 rechnen",
+     "Die 0 überspringen und eine 0 hinschreiben"
+    ]
+   }
+  },
+  {
+   "id": "da01",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **fahren**:\ner ___",
+   "back": "er fährt → er **fuhr**\nNicht „fahrte“! fahren ist unregelmäßig.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "fuhr"
+    ]
+   }
+  },
+  {
+   "id": "da02",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **schreiben**:\ner ___",
+   "back": "er schreibt → er **schrieb**\n„hat geschrieben“ ist Perfekt, nicht Präteritum.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "schrieb"
+    ]
+   }
+  },
+  {
+   "id": "da03",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **gehen**:\ner ___",
+   "back": "er geht → er **ging**\n„ist gegangen“ ist Perfekt, nicht Präteritum.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "ging"
+    ]
+   }
+  },
+  {
+   "id": "da04",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **helfen**:\ner ___",
+   "back": "er hilft → er **half**",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "half"
+    ]
+   }
+  },
+  {
+   "id": "da05",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **singen**:\ner ___",
+   "back": "er singt → er **sang**\n„gesungen“ gehört zum Perfekt (hat gesungen).",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "sang"
+    ]
+   }
+  },
+  {
+   "id": "da06",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **lesen**:\ner ___",
+   "back": "er liest → er **las**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "las"
+    ]
+   }
+  },
+  {
+   "id": "da07",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **springen**:\ner ___",
+   "back": "er springt → er **sprang**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "sprang"
+    ]
+   }
+  },
+  {
+   "id": "da08",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **laufen**:\ner ___",
+   "back": "er läuft → er **lief**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "lief"
+    ]
+   }
+  },
+  {
+   "id": "da09",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **trinken**:\ner ___",
+   "back": "er trinkt → er **trank**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "trank"
+    ]
+   }
+  },
+  {
+   "id": "da10",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **essen**:\ner ___",
+   "back": "er isst → er **aß**\nmit ß, weil das a lang ist",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "aß"
+    ]
+   }
+  },
+  {
+   "id": "da11",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **sehen**:\ner ___",
+   "back": "er sieht → er **sah**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "sah"
+    ]
+   }
+  },
+  {
+   "id": "da12",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **kommen**:\ner ___",
+   "back": "er kommt → er **kam**\nNicht verwechseln mit „kann“ (können)!",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "kam"
+    ]
+   }
+  },
+  {
+   "id": "da13",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **schwimmen**:\ner ___",
+   "back": "er schwimmt → er **schwamm**\nmm bleibt",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "schwamm"
+    ]
+   }
+  },
+  {
+   "id": "da14",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **finden**:\ner ___",
+   "back": "er findet → er **fand**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "fand"
+    ]
+   }
+  },
+  {
+   "id": "da15",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **rufen**:\ner ___",
+   "back": "er ruft → er **rief**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "rief"
+    ]
+   }
+  },
+  {
+   "id": "da16",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **nehmen**:\ner ___",
+   "back": "er nimmt → er **nahm**\nDas h bleibt.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "nahm"
+    ]
+   }
+  },
+  {
+   "id": "da17",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **schlafen**:\ner ___",
+   "back": "er schläft → er **schlief**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "schlief"
+    ]
+   }
+  },
+  {
+   "id": "da18",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **sein**:\ner ___",
+   "back": "er ist → er **war**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "war"
+    ]
+   }
+  },
+  {
+   "id": "da19",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **spielen**:\ner ___",
+   "back": "er spielt → er **spielte**\nregelmäßig: -te anhängen",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "spielte"
+    ]
+   }
+  },
+  {
+   "id": "da20",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **regnen**:\ner ___",
+   "back": "es regnet → es **regnete**\nSchwingen: reg-ne-te. Erst g, dann n!",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "regnete"
+    ]
+   }
+  },
+  {
+   "id": "da21",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **lachen**:\ner ___",
+   "back": "er lacht → er **lachte**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "lachte"
+    ]
+   }
+  },
+  {
+   "id": "da22",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum (er/sie/es) von **kaufen**:\ner ___",
+   "back": "er kauft → er **kaufte**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "kaufte"
+    ]
+   }
+  },
+  {
+   "id": "da23",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präteritum",
+   "front": "Präteritum mit **wir** von **fahren**:\nwir ___",
+   "back": "wir **fuhren**\nNicht „fahrten“! Unregelmäßige Verben bekommen kein -te.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "fuhren"
+    ]
+   }
+  },
+  {
+   "id": "da24",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präsens",
+   "front": "Präsens (er/sie/es) von **springen**:\ner ___",
+   "back": "**er springt**\nIn der er/sie/es-Form endet das Verb meist auf **-t**. „springe“ ist die ich-Form.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "springt"
+    ]
+   }
+  },
+  {
+   "id": "da25",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präsens",
+   "front": "Präsens (er/sie/es) von **lachen**:\ner ___",
+   "back": "**er lacht**\n„lache“ ist die ich-Form.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "lacht"
+    ]
+   }
+  },
+  {
+   "id": "da26",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präsens",
+   "front": "Präsens (er/sie/es) von **fahren**:\ner ___",
+   "back": "**er fährt**\na wird ä, und das h bleibt.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "fährt"
+    ]
+   }
+  },
+  {
+   "id": "da27",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präsens",
+   "front": "Präsens (er/sie/es) von **laufen**:\ner ___",
+   "back": "**er läuft**\nau wird äu.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "läuft"
+    ]
+   }
+  },
+  {
+   "id": "da28",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präsens",
+   "front": "Präsens (er/sie/es) von **lesen**:\ner ___",
+   "back": "**er liest**\ne wird ie.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "liest"
+    ]
+   }
+  },
+  {
+   "id": "da29",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präsens",
+   "front": "Präsens (er/sie/es) von **nehmen**:\ner ___",
+   "back": "**er nimmt**\nAchtung: mm statt hm!",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "nimmt"
+    ]
+   }
+  },
+  {
+   "id": "da30",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präsens",
+   "front": "Präsens (er/sie/es) von **essen**:\ner ___",
+   "back": "**er isst**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "isst"
+    ]
+   }
+  },
+  {
+   "id": "da31",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Präsens",
+   "front": "Präsens (er/sie/es) von **regnen**:\ner ___",
+   "back": "**es regnet**\nreg-net: erst g, dann n.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "regnet"
+    ]
+   }
+  },
+  {
+   "id": "da32",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Zeitform",
+   "front": "In der Arbeit steht: **„Bestimme die Zeitform.“** Was sollst du hinschreiben?",
+   "back": "Den **Namen der Zeitform**: Präsens oder Präteritum.\nNicht die Grundform! Bei „Mia spielt …“ schreibst du **Präsens**, nicht „spielen“.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "Den Namen der Zeitform, zum Beispiel Präsens oder Präteritum",
+     "Die Grundform des Verbs, zum Beispiel spielen",
+     "Den Satz noch einmal abschreiben",
+     "Das Verb unterstreichen, sonst nichts"
+    ]
+   }
+  },
+  {
+   "id": "da33",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Zeitform",
+   "front": "Welche Zeitform?\nMia **spielt** nach der Schule.",
+   "back": "**Präsens**: Es passiert jetzt oder immer wieder.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "Präsens",
+     "Präteritum",
+     "Perfekt",
+     "Infinitiv"
+    ]
+   }
+  },
+  {
+   "id": "da34",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Zeitform",
+   "front": "Welche Zeitform?\nGestern **regnete** es den ganzen Tag.",
+   "back": "**Präteritum**: Es ist schon vorbei. Typisch: -te (regnete).",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "Präteritum",
+     "Präsens",
+     "Perfekt",
+     "Infinitiv"
+    ]
+   }
+  },
+  {
+   "id": "da35",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Zeitform",
+   "front": "Welche Zeitform?\nDie Kinder **sangen** im Chor.",
+   "back": "**Präteritum**: sangen ist eine Vergangenheitsform von singen.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "Präteritum",
+     "Präsens",
+     "Perfekt",
+     "Infinitiv"
+    ]
+   }
+  },
+  {
+   "id": "da36",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Zeitform",
+   "front": "Welche Zeitform?\nEr **hat** einen Brief **geschrieben**.",
+   "back": "**Perfekt**: zwei Teile, hat + geschrieben.\nPräteritum wäre: Er **schrieb** einen Brief.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "Perfekt",
+     "Präsens",
+     "Präteritum",
+     "Infinitiv"
+    ]
+   }
+  },
+  {
+   "id": "da37",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Zeitform",
+   "front": "Woran erkennst du das **Präteritum**?",
+   "back": "Das Präteritum ist **ein einziges Wort**, ohne hat oder ist: er schrieb, sie ging, wir lachten.\nZwei Teile (hat geschrieben, ist gegangen) = Perfekt.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "Es ist ein Wort, ohne hat oder ist: er schrieb, sie ging",
+     "Es hat immer hat oder ist davor",
+     "Es endet immer auf -en",
+     "Es steht immer am Satzende"
+    ]
+   }
+  },
+  {
+   "id": "da38",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Zeitform",
+   "front": "Was ist der **Infinitiv**?",
+   "back": "Die **Grundform** des Verbs. Sie endet auf -en oder -n: spielen, fahren, lächeln.\nSo steht das Verb im Wörterbuch.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "Die Grundform, zum Beispiel spielen oder fahren",
+     "Die Vergangenheit, zum Beispiel spielte",
+     "Die er-Form, zum Beispiel spielt",
+     "Ein Nomen, zum Beispiel das Spiel"
+    ]
+   }
+  },
+  {
+   "id": "da39",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Zeitform",
+   "front": "Warum ist **„wir fahrten“** falsch?",
+   "back": "fahren ist **unregelmäßig**. Dann ändert sich der Vokal, und es kommt **kein -te** dazu: wir **fuhren**.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "fahren ist unregelmäßig: wir fuhren",
+     "Es muss heißen: wir fahrteten",
+     "Es ist richtig",
+     "Es muss heißen: wir gefahren"
+    ]
+   }
+  },
+  {
+   "id": "da40",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Umschreiben",
+   "front": "Schreib den Satz im **Präteritum**:\nWir fahren mit dem Fahrrad zum See.",
+   "back": "Wir fuhren mit dem Fahrrad zum See.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "raw": true,
+    "strict": true,
+    "exact": [
+     "Wir fuhren mit dem Fahrrad zum See."
+    ]
+   }
+  },
+  {
+   "id": "da41",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Umschreiben",
+   "front": "Schreib den Satz im **Präteritum**:\nTim trinkt einen warmen Kakao.",
+   "back": "Tim trank einen warmen Kakao.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "raw": true,
+    "strict": true,
+    "exact": [
+     "Tim trank einen warmen Kakao."
+    ]
+   }
+  },
+  {
+   "id": "da42",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Umschreiben",
+   "front": "Schreib den Satz im **Präsens**:\nLena lief schnell nach Hause.",
+   "back": "Lena läuft schnell nach Hause.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "raw": true,
+    "strict": true,
+    "exact": [
+     "Lena läuft schnell nach Hause."
+    ]
+   }
+  },
+  {
+   "id": "da43",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Umschreiben",
+   "front": "Schreib den Satz im **Präsens**:\nDie Kinder halfen ihrer Lehrerin.",
+   "back": "Die Kinder helfen ihrer Lehrerin.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "raw": true,
+    "strict": true,
+    "exact": [
+     "Die Kinder helfen ihrer Lehrerin."
+    ]
+   }
+  },
+  {
+   "id": "da44",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Großschreibung",
+   "front": "Groß oder klein? Schreib das Wort richtig:\nDas schnelle ___ (laufen) macht Lena großen Spaß.",
+   "back": "**Laufen**, groß!\nVor dem Verb steht **das** (das schnelle Laufen). Dann ist es ein Nomen.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Laufen"
+    ]
+   }
+  },
+  {
+   "id": "da45",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Großschreibung",
+   "front": "Groß oder klein? Schreib das Wort richtig:\nAm Morgen ___ (trinkt) Tim einen Kakao.",
+   "back": "**trinkt**, klein!\nEs ist ein Verb, und es steht nicht am Satzanfang.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "trinkt"
+    ]
+   }
+  },
+  {
+   "id": "da46",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Großschreibung",
+   "front": "Groß oder klein? Schreib das Wort richtig:\n___ (beim) Schwimmen sah Tim einen Fisch.",
+   "back": "**Beim**, groß, weil es am Satzanfang steht.\nUnd **Schwimmen** ist groß, weil „beim“ davor steht.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Beim"
+    ]
+   }
+  },
+  {
+   "id": "da47",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Großschreibung",
+   "front": "Wann wird ein **Verb groß** geschrieben?",
+   "back": "Wenn ein **Begleiter** davor steht: **das** Laufen, **beim** Schwimmen, **zum** Lesen.\nDann ist es ein Nomen geworden.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "Wenn das, beim oder zum davor steht: das Laufen, beim Schwimmen",
+     "Wenn es ein langes Wort ist",
+     "Nie, Verben schreibt man immer klein",
+     "Wenn es in der Vergangenheit steht"
+    ]
+   }
+  },
+  {
+   "id": "da48",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Rechtschreibung",
+   "front": "Schreib richtig:\nTim trinkt ___ (g…rne) Kakao.",
+   "back": "**gerne**: ohne h!\nSchwingen: ger-ne. Ein h hört man nicht.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "gerne",
+     "gern"
+    ]
+   }
+  },
+  {
+   "id": "da49",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Rechtschreibung",
+   "front": "Schreib richtig:\nEs regnete den ___ (ganz) Tag.",
+   "back": "den **ganzen** Tag\nder ganze Tag, den gan**zen** Tag: Die Endung muss passen.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "exact": [
+     "ganzen"
+    ]
+   }
+  },
+  {
+   "id": "da50",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Wortarten",
+   "front": "Welche Wortart ist **mutig**?",
+   "back": "**Adjektiv**: Es beschreibt, **wie** jemand ist.\nTest: der mutige Junge. Man kann es vor ein Nomen stellen.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "Adjektiv",
+     "Nomen",
+     "Verb"
+    ]
+   }
+  },
+  {
+   "id": "da51",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Wortarten",
+   "front": "Welche Wortart ist **klettern**?",
+   "back": "**Verb**: Es sagt, was jemand **tut**.\nTest: ich klettere, er klettert.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "Verb",
+     "Nomen",
+     "Adjektiv"
+    ]
+   }
+  },
+  {
+   "id": "da52",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Wortarten",
+   "front": "Welche Wortart ist **Wolke**?",
+   "back": "**Nomen**: Man kann **die** davorsetzen: die Wolke. Nomen schreibt man groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "Nomen",
+     "Verb",
+     "Adjektiv"
+    ]
+   }
+  },
+  {
+   "id": "da53",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Wortarten",
+   "front": "Welche Wortart ist **freundlich**?",
+   "back": "**Adjektiv**: der freundliche Hund.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "Adjektiv",
+     "Nomen",
+     "Verb"
+    ]
+   }
+  },
+  {
+   "id": "da54",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Hörverständnis",
+   "front": "Hörverständnis: Was machst du **zuerst**, bevor der Text vorgelesen wird?",
+   "back": "**Die Fragen lesen.** Dann weißt du, worauf du achten musst.\nBeim ersten Hören nur zuhören, beim zweiten Mal Stichworte machen.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "Die Fragen lesen, dann weiß ich, worauf ich achten muss",
+     "Sofort alles mitschreiben",
+     "Gar nichts, einfach abwarten",
+     "Die Antworten raten"
+    ]
+   }
+  },
+  {
+   "id": "da55",
+   "subject": "Deutsch-Arbeit",
+   "topic": "Leseverständnis",
+   "front": "Leseverständnis: Eine Frage beginnt mit **„Warum …?“**. Wie fängst du deine Antwort am besten an?",
+   "back": "Mit **„…, weil …“** und einem ganzen Satz.\nZum Beispiel: „Man durfte dort fliegen, weil keine Häuser in der Nähe waren.“",
+   "mistake": false,
+   "lesson": "Klassenarbeit 14.12.2026",
+   "added": "2026-12-10",
+   "answer": {
+    "choice": [
+     "Mit einem ganzen Satz und „weil“",
+     "Mit einem einzelnen Wort",
+     "Mit „Ja“ oder „Nein“",
+     "Ich schreibe den Text ab"
+    ]
+   }
+  }
+ ]
+}

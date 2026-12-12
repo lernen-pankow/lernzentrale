@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0e1220">
+<title>Zauberfinger</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icons/icon-180.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+</head>
+<body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Gleiche Nachtwelt wie der Mana-Turm: oben Stufenkarte, im Training Text über der Tastatur mit Fingerfarben */
+:root {
+  --night: #10142e;
+  --night-2: #1a2050;
+  --panel: #1d2456;
+  --line: #333d80;
+  --ink: #eef0ff;
+  --dim: #a3aad8;
+  --crystal: #63e3d2;
+  --gold: #f4c652;
+  --danger: #ff7272;
+  --ok: #78e08f;
+  /* Fingerfarben: kleiner Finger, Ring, Mittel, Zeige – links und rechts gleich */
+  --f-little: #e98bd0;
+  --f-ring: #f2a65a;
+  --f-middle: #8fd16b;
+  --f-index: #5fb6f0;
+  --f-thumb: #b9a6ff;
+  --display: "Grenze Gotisch", Georgia, serif;
+  --body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "Atkinson Hyperlegible Mono", ui-monospace, Consolas, "Courier New", monospace;
+  color-scheme: dark;
+}
+html, body { min-height: 100%; }
+body {
+  background: var(--night); color: var(--ink); font-family: var(--body); font-size: 16px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 12px;
+  box-sizing: border-box;
+}
+* { box-sizing: border-box; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.app { max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+
+.top { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.brand { font-family: var(--display); font-size: 30px; color: var(--crystal); margin-right: auto; letter-spacing: .02em; }
+.daily { display: flex; align-items: center; gap: 10px; font-variant-numeric: tabular-nums; }
+.daily .bar { width: 120px; height: 10px; border-radius: 5px; background: var(--night-2); border: 1px solid var(--line); overflow: hidden; }
+.daily .bar i { display: block; height: 100%; background: var(--crystal); width: 0; }
+.lbl { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--dim); }
+.btn { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 7px 13px; font-size: 14px; }
+.primary { background: var(--crystal); color: #062a26; border: 0; border-radius: 12px; padding: 12px 20px; font-weight: 700; font-size: 17px; }
+
+.notice { background: color-mix(in srgb, var(--gold) 14%, var(--night)); border: 1px solid var(--gold); border-radius: 12px; padding: 10px 14px; line-height: 1.45; }
+
+/* Stufenkarte */
+.intro { color: var(--dim); line-height: 1.5; margin: 0; max-width: 68ch; }
+.stages { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+.stage { text-align: left; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; min-height: 104px; }
+.stage .num { font-size: 12px; color: var(--dim); text-transform: uppercase; letter-spacing: .08em; }
+.stage b { font-size: 17px; }
+.stage .keys { font-family: var(--mono); color: var(--crystal); letter-spacing: .12em; }
+.stage .stars { color: var(--gold); letter-spacing: 2px; margin-top: auto; font-size: 15px; }
+.stage .stars .off { color: var(--line); }
+.stage[disabled] { opacity: .45; cursor: default; }
+.stage.next { border-color: var(--crystal); box-shadow: 0 0 0 1px var(--crystal) inset; }
+
+/* Training */
+.lessonhead { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.lessonhead h1 { font-family: var(--display); font-size: 32px; margin: 0; color: var(--gold); font-weight: 800; letter-spacing: .02em; }
+.tip { margin: 0; color: var(--dim); line-height: 1.5; max-width: 75ch; }
+.textbox { background: var(--night-2); border: 2px solid var(--line); border-radius: 16px; padding: 18px 20px; font-family: var(--mono); font-size: 28px; line-height: 1.7; letter-spacing: .02em; word-break: break-word; min-height: 150px; }
+.textbox.focus { border-color: var(--crystal); }
+.textbox span { border-radius: 4px; }
+.textbox .done { color: var(--ok); }
+.textbox .fixed { color: var(--gold); }
+.textbox .todo { color: var(--ink); opacity: .7; }
+.textbox .cur { background: var(--crystal); color: #062a26; opacity: 1; }
+.textbox .cur.err { background: var(--danger); color: #2a0606; }
+.textbox .sp.cur { box-shadow: inset 0 -4px 0 #062a26; }
+.live { display: flex; gap: 20px; flex-wrap: wrap; font-variant-numeric: tabular-nums; align-items: baseline; }
+.live b { font-size: 22px; }
+.fingerline { display: flex; align-items: center; gap: 8px; font-size: 18px; }
+.dot { width: 14px; height: 14px; border-radius: 50%; display: inline-block; }
+
+.kbwrap { overflow-x: auto; }
+.kb { display: flex; flex-direction: column; gap: 5px; min-width: 640px; user-select: none; }
+.kbrow { display: flex; gap: 5px; }
+.key { flex: 1 0 0; height: 44px; border-radius: 8px; display: grid; place-items: center; font-family: var(--mono); font-size: 16px; color: #141834;
+  background: var(--fc, #59608f); opacity: .55; border: 2px solid transparent; position: relative; }
+.key.on { opacity: 1; }
+.key.wide1 { flex-grow: 1.5; } .key.wide2 { flex-grow: 1.8; } .key.wide3 { flex-grow: 2.3; } .key.space { flex-grow: 7; }
+.key.mod { background: #3a4278; color: var(--dim); font-family: var(--body); font-size: 12px; }
+.key.home::after { content: ""; position: absolute; bottom: 6px; width: 12px; height: 2px; border-radius: 1px; background: #141834; }
+.key.target { outline: 3px solid var(--ink); outline-offset: 1px; opacity: 1; transform: translateY(-2px); }
+.key.miss { animation: miss .35s; }
+@keyframes miss { 0%, 100% { transform: none; } 30% { transform: translateX(-3px); } 60% { transform: translateX(3px); } }
+.kb.hidehint .key.target { outline: none; transform: none; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--dim); }
+.legend span { display: flex; align-items: center; gap: 6px; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.toggle { display: flex; align-items: center; gap: 8px; color: var(--dim); font-size: 14px; }
+.toggle input { width: 18px; height: 18px; accent-color: var(--crystal); }
+
+/* Ergebnis und Eltern */
+.overlay { position: fixed; inset: 0; background: color-mix(in srgb, var(--night) 84%, transparent); display: grid; place-items: center; z-index: 20; overflow-y: auto;
+  padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.sheet { width: min(640px, 100%); background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 14px; }
+.sheet h2 { font-family: var(--display); font-size: 36px; margin: 0; color: var(--gold); font-weight: 800; line-height: 1.05; text-wrap: balance; }
+.sheet p { margin: 0; line-height: 1.5; }
+.bigstats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.bigstats div { background: var(--night); border: 1px solid var(--line); border-radius: 12px; padding: 10px; text-align: center; }
+.bigstats b { display: block; font-size: 26px; font-variant-numeric: tabular-nums; }
+.bigstats .good { color: var(--ok); } .bigstats .bad { color: var(--danger); }
+.starsbig { font-size: 34px; color: var(--gold); letter-spacing: 6px; }
+.starsbig .off { color: var(--line); }
+.muted { color: var(--dim); }
+.tablewrap { overflow-x: auto; max-height: 45vh; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: 14px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { color: var(--dim); font-weight: 400; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
+td.n, th.n { text-align: right; }
+@media (max-width: 560px) {
+  .textbox { font-size: 22px; padding: 14px; }
+  .bigstats b { font-size: 21px; }
+}
+@media (prefers-reduced-motion: reduce) { .key.miss { animation: none; } .key.target { transform: none; } }
+</style>
+
+<div class="app">
+  <header class="top">
+    <span class="brand">Zauberfinger</span>
+    <span class="daily"><span class="lbl">Heute</span><span class="bar"><i id="dayBar"></i></span><span id="dayText">0 von 10 Min.</span></span>
+    <button class="btn" id="parentsBtn">Für Eltern</button>
+  </header>
+
+  <div class="notice" id="touchNotice" hidden>Für den Zauberfinger brauchst du eine <b>echte Tastatur</b>, zum Beispiel eine Bluetooth-Tastatur am Tablet oder den Computer. Mit der Bildschirm-Tastatur lernt man kein Zehnfingersystem.</div>
+
+  <!-- Stufenkarte -->
+  <section id="mapView">
+    <div class="row" style="justify-content:space-between;margin-bottom:12px">
+      <p class="intro">Jede Stufe bringt neue Tasten. Eine Übung zählt als geschafft, wenn du <b>höchstens 5 Fehler auf 100 Zeichen</b> machst. Nach <b>2 geschafften Übungen</b> öffnet sich die nächste Stufe. Erst genau, dann schnell!</p>
+      <button class="primary" id="continueBtn">Weiter üben</button>
+    </div>
+    <div class="stages" id="stages"></div>
+  </section>
+
+  <!-- Training -->
+  <section id="lessonView" hidden>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <div class="lessonhead"><h1 id="lessonTitle">Stufe 1</h1><span class="muted" id="lessonCount"></span><button class="btn" id="backBtn" style="margin-left:auto">Zur Karte</button></div>
+      <p class="tip" id="lessonTip"></p>
+      <div class="textbox" id="textbox" aria-live="off"></div>
+      <div class="live">
+        <span><span class="lbl">Anschläge pro Minute</span> <b id="liveCpm">0</b></span>
+        <span><span class="lbl">Fehler</span> <b id="liveErr">0</b></span>
+        <span class="fingerline" id="fingerLine"></span>
+      </div>
+      <div class="kbwrap"><div class="kb" id="kb"></div></div>
+      <div class="row" style="justify-content:space-between">
+        <div class="legend">
+          <span><i class="dot" style="background:var(--f-little)"></i>kleiner Finger</span>
+          <span><i class="dot" style="background:var(--f-ring)"></i>Ringfinger</span>
+          <span><i class="dot" style="background:var(--f-middle)"></i>Mittelfinger</span>
+          <span><i class="dot" style="background:var(--f-index)"></i>Zeigefinger</span>
+          <span><i class="dot" style="background:var(--f-thumb)"></i>Daumen</span>
+        </div>
+        <label class="toggle"><input type="checkbox" id="hintIn" checked> Nächste Taste zeigen</label>
+      </div>
+      <p class="tip">Schau auf den Bildschirm, <b>nicht auf deine Finger</b>. Nach jeder Taste geht der Finger zurück in die Grundstellung (a s d f – j k l ö).</p>
+    </div>
+  </section>
+</div>
+
+<section class="overlay" id="ovResult" hidden>
+  <div class="sheet">
+    <h2 id="resTitle">Geschafft!</h2>
+    <div class="starsbig" id="resStars"></div>
+    <div class="bigstats">
+      <div><span class="lbl">Genauigkeit</span><b id="resAcc">0 %</b></div>
+      <div><span class="lbl">Anschläge/Min.</span><b id="resCpm">0</b></div>
+      <div><span class="lbl">Fehler</span><b id="resErr">0</b></div>
+    </div>
+    <p id="resText"></p>
+    <p class="muted" id="resMana" hidden>10 Minuten geschafft! Trag in der Lernkartei eine <b>Lerneinheit</b> ein (Fach „Anderes“, Notiz „Tippen“).</p>
+    <div class="row">
+      <button class="primary" id="resAgain">Nächste Übung</button>
+      <button class="btn" id="resMap">Zur Karte</button>
+    </div>
+  </div>
+</section>
+
+<section class="overlay" id="ovParents" hidden>
+  <div class="sheet">
+    <h2>Für Eltern</h2>
+    <p class="muted">Ziel: 10 Minuten am Tag, 5 Tage die Woche. Genauigkeit ab 95 % zählt als geschafft. Gespeichert wird nur auf diesem Gerät.</p>
+    <div class="tablewrap"><table><thead><tr><th>Stufe</th><th class="n">geschafft</th><th class="n">beste Genauigkeit</th><th class="n">beste Anschläge/Min.</th></tr></thead><tbody id="pStages"></tbody></table></div>
+    <p class="lbl">Letzte Übungen</p>
+    <div class="tablewrap"><table><thead><tr><th>Datum</th><th>Stufe</th><th class="n">Genauigkeit</th><th class="n">Anschläge/Min.</th><th class="n">Dauer</th></tr></thead><tbody id="pHist"></tbody></table></div>
+    <div class="row">
+      <button class="primary" id="pClose">Schließen</button>
+      <button class="btn" id="pReset">Fortschritt löschen</button>
+    </div>
+  </div>
+</section>
+
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const rand = n => Math.floor(Math.random() * n);
+  const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = rand(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+  // ---------- Deutsche Tastatur (QWERTZ) mit Fingern ----------
+  // L1..L4 = linker kleiner, Ring-, Mittel-, Zeigefinger; R1..R4 rechts von Zeige- bis kleiner Finger
+  const FINGER = {};
+  const setF = (keys, f) => [...keys].forEach(k => FINGER[k] = f);
+  setF("^1qay<", "L1"); setF("2wsx", "L2"); setF("3edc", "L3"); setF("45rtfgvb", "L4");
+  setF("67zuhjnm", "R1"); setF("8ik,", "R2"); setF("9ol.", "R3"); setF("0ßpüöä-´+#", "R4");
+  FINGER[" "] = "T";
+  const HOME = { L1: "a", L2: "s", L3: "d", L4: "f", R1: "j", R2: "k", R3: "l", R4: "ö" };
+  const FNAME = { L1: "linker kleiner Finger", L2: "linker Ringfinger", L3: "linker Mittelfinger", L4: "linker Zeigefinger",
+    R1: "rechter Zeigefinger", R2: "rechter Mittelfinger", R3: "rechter Ringfinger", R4: "rechter kleiner Finger", T: "Daumen" };
+  const FCOLOR = { L1: "--f-little", L2: "--f-ring", L3: "--f-middle", L4: "--f-index", R1: "--f-index", R2: "--f-middle", R3: "--f-ring", R4: "--f-little", T: "--f-thumb" };
+  const SHIFTED = { "?": "ß", "!": "1", ";": ",", ":": ".", "_": "-" };
+  // Welche Taste(n) braucht ein Zeichen?
+  function keyFor(ch) {
+    if (ch === " ") return { base: " ", shift: false };
+    if (SHIFTED[ch]) return { base: SHIFTED[ch], shift: true };
+    const low = ch.toLowerCase();
+    return { base: low, shift: ch !== low };
+  }
+  const ROWS = [
+    ["^", "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "ß", "´", ["⌫", "wide2 mod"]],
+    [["Tab", "wide1 mod"], "q", "w", "e", "r", "t", "z", "u", "i", "o", "p", "ü", "+", ["", "wide1 mod"]],
+    [["Feststell", "wide2 mod"], "a", "s", "d", "f", "g", "h", "j", "k", "l", "ö", "ä", "#", ["Enter", "wide1 mod"]],
+    [["Shift", "wide1 mod", "shiftL"], "<", "y", "x", "c", "v", "b", "n", "m", ",", ".", "-", ["Shift", "wide3 mod", "shiftR"]],
+    [[" ", "space"]],
+  ];
+
+  // ---------- Stufen ----------
+  const STAGES = [
+    { name: "Grundstellung links", keys: "asdf", tip: "Leg die linken Finger auf a s d f. Am f fühlst du einen kleinen Huckel. Der Daumen drückt die Leertaste." },
+    { name: "Grundstellung rechts", keys: "jklö", tip: "Die rechten Finger liegen auf j k l ö. Am j ist auch ein Huckel. So findest du ohne Hinsehen zurück." },
+    { name: "g und h", keys: "gh", tip: "Die Zeigefinger rutschen zur Mitte: links f → g, rechts j → h. Danach sofort zurück!" },
+    { name: "e und i", keys: "ei", tip: "Die Mittelfinger gehen nach oben: d → e, k → i." },
+    { name: "r und u", keys: "ru", tip: "Die Zeigefinger gehen nach oben: f → r, j → u." },
+    { name: "t und z", keys: "tz", tip: "Die Zeigefinger gehen schräg nach oben zur Mitte: f → t, j → z." },
+    { name: "w und o", keys: "wo", tip: "Die Ringfinger gehen nach oben: s → w, l → o." },
+    { name: "Großbuchstaben", keys: "", shift: true, tip: "Für Großbuchstaben hältst du Shift mit dem kleinen Finger der anderen Hand. Für ein großes F drückt also der rechte kleine Finger Shift." },
+    { name: "c und Komma", keys: "c,", tip: "Die Mittelfinger gehen nach unten: d → c, k → Komma." },
+    { name: "v, b, n und m", keys: "vbnm", tip: "Die Zeigefinger gehen nach unten: f → v und b, j → n und m." },
+    { name: "q, p und ü", keys: "qpü", tip: "Die kleinen Finger gehen nach oben: a → q, ö → p und ü." },
+    { name: "x, y, Punkt und Strich", keys: "xy.-", tip: "Nach unten: s → x, a → y, l → Punkt, ö → Strich." },
+    { name: "ä, ß, Fragezeichen und !", keys: "äß?!", tip: "Der rechte kleine Finger holt ä und ß. Das ? ist Shift + ß, das ! ist Shift + 1 (linker kleiner Finger)." },
+    { name: "Ganze Sätze", keys: "", sentences: true, tip: "Jetzt kommt alles zusammen: Sätze aus deinen Lektionen in Deutsch, Englisch und Geld." },
+  ];
+  const TARGET_CPM = i => i < 3 ? 50 : i < 8 ? 70 : 90;
+  function allowedAt(i) {
+    const set = new Set([" "]);
+    for (let s = 0; s <= i; s++) [...STAGES[s].keys].forEach(k => set.add(k));
+    return set;
+  }
+  const shiftAt = i => i >= 7;
+
+  // Wörter aus dem Lernstoff und Alltag
+  const WORDS = ("das dass da als also alles fall lass lag sah saß sag sagt hat halt hallo hass dass sollte lies las ja ah jaja lila alle " +
+    "die der er es ein eine und oder aber auf aus bei mit nicht nur noch jetzt schon sehr gut viel wie wo was wer warum weil wenn dann denn " +
+    "heute morgen gestern hier dort immer nie oft wir ihr sie ihm ihn ich du mir dir mein dein sein kein " +
+    "spielen lesen laufen fahren gehen sehen sagen fragen lernen schreiben rechnen wollen sollen fliegen kaufen sparen steigen fallen " +
+    "springen singen trinken essen schlafen helfen kochen waschen zahlen tippen zaubern wohnen holen legen liegen ziehen " +
+    "kurz lang schnell langsam hoch tief leicht schwer richtig falsch lieb wild frei fertig rot grau gelb grün blau weiß braun " +
+    "zehn elf zwei drei vier fünf sechs sieben acht neun " +
+    "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty zero " +
+    "black blue yellow red green white brown orange pink purple grey ruler rubber scissors sharpener pencil pen book bag school " +
+    "kitchen bedroom garden breakfast play eat sleep work cook like does do have got has she he it they we you where what when why " +
+    "Hund Katze Ball Fahrrad Geburtstag Schule Lehrerin Klasse Drohne Turm Karte Magic Mana Kristall Golem Zauber Geld Aktie Zinssatz " +
+    "Zinsen Firma Preis Teil Tag Woche Buch Heft Stift Tablet Tastatur Finger Mutter Vater Bruder Freund Spiel Welle Monster Wort Satz " +
+    "Brief Kino Tiger Igel Biene Lied Bild Kind Tisch Fisch Sonne Bett Tafel Zelt Hemd Wald See Opa Oma Name Zahl Uhr Jahr Abend Nacht " +
+    "Berlin Drache Zauber Deutsch Englisch Mathe Garten Haus Straße Ferien Winter Sommer Pizza Wasser Apfel " +
+    "fährt spät später heiß süß groß Fuß Käse Bär Mädchen lässt Spaß Grüße").split(/\s+/);
+  const SENTENCES = [
+    "Ich habe heute Geburtstag.", "Wir wollen Lasertag spielen.", "Der Hund spielt im Garten.", "Mein Opa fährt mit dem Fahrrad.",
+    "Wenn es warm ist, schwimmen wir im See.", "Die Preise steigen, weil alles teurer wird.", "Der Zinssatz ist zwei Prozent.",
+    "Eine Aktie ist ein Teil von einer Firma.", "Ich lerne jeden Tag zehn Minuten.", "Meine Drohne fliegt nie über Menschen.",
+    "She has got a green ruler.", "Does your dad cook? Yes, he does.", "Where do you live? I live in Berlin.",
+    "I have got fourteen yellow pencils.", "What do you eat for breakfast?", "My bag is blue and my pen is red.",
+    "Hast du Lust? Ja, ich schaffe das!", "Der Golem kommt! Schnell, zaubere!", "Magic macht Spaß, weil man Karten sammelt.",
+  ];
+
+  function fits(word, allowed, shift) {
+    for (const ch of word) {
+      const k = keyFor(ch);
+      if (k.shift && !shift) return false;
+      if (!allowed.has(k.base)) return false;
+      if (SHIFTED[ch] && !allowed.has(ch)) return false;
+    }
+    return true;
+  }
+  function makeText(i) {
+    const st = STAGES[i], allowed = allowedAt(i), shift = shiftAt(i);
+    if (st.sentences) return shuffle(SENTENCES.slice()).slice(0, 3).join(" ");
+    const letters = [...allowed].filter(c => c !== " " && /[a-zäöüß]/.test(c));
+    const fresh = [...st.keys];
+    const tokens = [];
+    // 1. Neue Tasten einschleifen: Grundtaste – neue Taste – Grundtaste
+    fresh.forEach(k => {
+      const f = FINGER[keyFor(k).base], h = HOME[f];
+      if (k === "?" || k === "!") { tokens.push(k + k + k); return; }
+      if (h && h !== k) tokens.push(h + k + h, k + k + k); else tokens.push(k + k + k, k + k);
+    });
+    if (st.shift) ["Fff", "Jjj", "Aha", "Hallo", "Lisa", "Der", "Die", "Das"].forEach(w => tokens.push(w));
+    // 2. Echte Wörter, bevorzugt mit den neuen Tasten
+    const ok = WORDS.filter(w => fits(w, allowed, shift));
+    const withNew = ok.filter(w => fresh.some(k => w.toLowerCase().includes(k)) || (st.shift && /[A-ZÄÖÜ]/.test(w)));
+    const pick = shuffle((withNew.length >= 6 ? withNew : ok).slice()).slice(0, 12);
+    const words = pick.concat(shuffle(ok.slice()).slice(0, 4));
+    // 3. Auffüllen mit Silben aus erlaubten Buchstaben
+    let text = shuffle(tokens).concat(shuffle(words)).join(" ");
+    const pool = fresh.filter(k => /[a-zäöüß]/.test(k)).concat(letters);
+    while (text.length < 150) {
+      let w = "";
+      const len = 2 + rand(3);
+      for (let n = 0; n < len; n++) w += (n === 0 && fresh.length && Math.random() < .5) ? pool[rand(Math.max(1, fresh.length))] : letters[rand(letters.length)];
+      text += " " + w;
+    }
+    // Satzzeichen ab ihrer Stufe auch hinter Wörtern
+    const punct = [",", ".", "?", "!"].filter(p => allowed.has(p) || (p === "?" && allowed.has("?")));
+    if (punct.length) text = text.split(" ").map((w, n) => n > 2 && Math.random() < .18 && /[a-zäöüß]$/i.test(w) ? w + punct[rand(punct.length)] : w).join(" ");
+    return text.slice(0, 190).replace(/\s+\S*$/, "");
+  }
+
+  // ---------- Speicher ----------
+  const KEY = "zauberfinger-v1";
+  const save = { stages: {}, hist: [], hint: true };
+  try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s) { save.stages = s.stages || {}; save.hist = s.hist || []; save.hint = s.hint !== false; } } catch (e) {}
+  const persist = () => { try { localStorage.setItem(KEY, JSON.stringify(save)); } catch (e) {} };
+  const today = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+  const prog = i => save.stages[i] || { passes: 0, stars: 0, acc: 0, cpm: 0 };
+  const unlocked = i => i === 0 || prog(i - 1).passes >= 2;
+  const minutesToday = () => save.hist.filter(h => h.d === today()).reduce((a, h) => a + h.sec, 0) / 60;
+
+  // ---------- Ansichten ----------
+  let cur = null; // { stage, text, pos, errors, correct, start, errAt }
+  function starHtml(n) { return "★".repeat(n) + '<span class="off">' + "★".repeat(3 - n) + "</span>"; }
+  function nextStage() { let i = 0; while (i < STAGES.length - 1 && unlocked(i + 1)) i++; return i; }
+  function renderDaily() {
+    const m = minutesToday();
+    $("dayBar").style.width = Math.min(100, m / 10 * 100) + "%";
+    $("dayText").textContent = (m >= 10 ? "✓ " : "") + Math.floor(m) + " von 10 Min.";
+  }
+  function renderMap() {
+    const nx = nextStage();
+    $("stages").innerHTML = STAGES.map((st, i) => {
+      const p = prog(i), open = unlocked(i);
+      const keys = st.sentences ? "alles" : st.shift ? "⇧ + Buchstabe" : [...st.keys].join(" ");
+      return '<button class="stage' + (i === nx ? " next" : "") + '" data-stage="' + i + '"' + (open ? "" : " disabled") + '>' +
+        '<span class="num">Stufe ' + (i + 1) + (open ? "" : " · gesperrt") + '</span><b>' + esc(st.name) + '</b><span class="keys">' + esc(keys) + '</span>' +
+        '<span class="stars">' + starHtml(p.stars) + ' <span class="muted" style="letter-spacing:0;font-size:13px">' + Math.min(p.passes, 99) + '× geschafft</span></span></button>';
+    }).join("");
+    renderDaily();
+  }
+  function show(view) {
+    $("mapView").hidden = view !== "map";
+    $("lessonView").hidden = view !== "lesson";
+    if (view === "map") renderMap();
+  }
+
+  function buildKeyboard(i) {
+    const allowed = allowedAt(i), shift = shiftAt(i);
+    $("kb").innerHTML = ROWS.map(row => '<div class="kbrow">' + row.map(k => {
+      const [label, cls, id] = Array.isArray(k) ? k : [k, "", ""];
+      const base = label === " " ? " " : label;
+      const f = FINGER[base];
+      const isKey = !String(cls).includes("mod");
+      const on = isKey && (allowed.has(base) || (base === "1" && allowed.has("!")) || (base === "ß" && allowed.has("?")));
+      const isShift = id === "shiftL" || id === "shiftR";
+      const color = isShift ? "--f-little" : f ? FCOLOR[f] : "";
+      const style = color && (on || (isShift && shift)) ? ' style="--fc:var(' + color + ')"' : "";
+      const home = ["f", "j"].includes(base) ? " home" : "";
+      return '<div class="key ' + (cls || "") + home + (on || (isShift && shift) ? " on" : "") + '" data-k="' + esc(id || base) + '"' + style + '>' + esc(label === " " ? "" : label) + '</div>';
+    }).join("") + '</div>').join("");
+  }
+  function startLesson(i) {
+    cur = { stage: i, text: makeText(i), pos: 0, errors: 0, correct: 0, start: 0, errAt: new Set(), finished: false };
+    const st = STAGES[i];
+    $("lessonTitle").textContent = "Stufe " + (i + 1) + ": " + st.name;
+    $("lessonCount").textContent = prog(i).passes + "× geschafft";
+    $("lessonTip").textContent = st.tip;
+    $("hintIn").checked = save.hint;
+    buildKeyboard(i);
+    renderText();
+    show("lesson");
+    $("textbox").classList.add("focus");
+  }
+  function renderText() {
+    const t = cur.text;
+    let h = "";
+    for (let n = 0; n < t.length; n++) {
+      const ch = t[n];
+      let cls = n < cur.pos ? (cur.errAt.has(n) ? "fixed" : "done") : n === cur.pos ? "cur" + (cur.errAt.has(n) ? " err" : "") : "todo";
+      if (ch === " ") cls += " sp";
+      h += '<span class="' + cls + '">' + (ch === " " ? "&nbsp;" : esc(ch)) + "</span>" + (ch === " " ? "<wbr>" : "");
+    }
+    $("textbox").innerHTML = h;
+    markTarget();
+    updateLive();
+  }
+  function markTarget() {
+    document.querySelectorAll(".key.target").forEach(k => k.classList.remove("target"));
+    const ch = cur.text[cur.pos];
+    $("kb").classList.toggle("hidehint", !save.hint);
+    if (ch === undefined) { $("fingerLine").innerHTML = ""; return; }
+    const k = keyFor(ch), f = FINGER[k.base];
+    const el = document.querySelector('.key[data-k="' + CSS.escape(k.base) + '"]');
+    if (el) el.classList.add("target");
+    let txt = f ? FNAME[f] : "";
+    if (k.shift) {
+      const side = f && f[0] === "L" ? "shiftR" : "shiftL";
+      const sh = document.querySelector('.key[data-k="' + side + '"]');
+      if (sh) sh.classList.add("target");
+      txt += " + Shift mit dem " + (side === "shiftR" ? "rechten" : "linken") + " kleinen Finger";
+    }
+    $("fingerLine").innerHTML = save.hint && f ? '<i class="dot" style="background:var(' + FCOLOR[f] + ')"></i>' + esc(txt) : "";
+  }
+  function cpmNow() {
+    if (!cur.start) return 0;
+    const min = Math.max(1 / 60, ((cur.end || performance.now()) - cur.start) / 60000);
+    return Math.round(cur.correct / min);
+  }
+  function updateLive() { $("liveCpm").textContent = cpmNow(); $("liveErr").textContent = cur.errors; }
+
+  function onKey(ev) {
+    if (!cur || cur.finished || $("lessonView").hidden || !$("ovResult").hidden || !$("ovParents").hidden) return;
+    if (ev.ctrlKey || ev.metaKey || ev.altKey && !ev.getModifierState("AltGraph")) return;
+    const key = ev.key;
+    if (key.length !== 1) return; // Shift, Dead keys, Pfeile …
+    ev.preventDefault();
+    if (!cur.start) cur.start = performance.now();
+    const want = cur.text[cur.pos];
+    if (key === want) {
+      cur.correct++;
+      cur.pos++;
+      if (cur.pos >= cur.text.length) { finish(); return; }
+    } else {
+      cur.errors++;
+      cur.errAt.add(cur.pos);
+      const el = document.querySelector('.key[data-k="' + CSS.escape(keyFor(key).base) + '"]');
+      if (el) { el.classList.remove("miss"); void el.offsetWidth; el.classList.add("miss"); }
+    }
+    renderText();
+  }
+
+  function finish() {
+    cur.finished = true;
+    cur.end = performance.now();
+    const i = cur.stage, total = cur.correct + cur.errors;
+    const acc = total ? cur.correct / total * 100 : 0, cpm = cpmNow(), sec = Math.round((cur.end - cur.start) / 1000);
+    const pass = acc >= 95, target = TARGET_CPM(i);
+    const stars = !pass ? 0 : (acc >= 98 && cpm >= target) ? 3 : (acc >= 98 || cpm >= target) ? 2 : 1;
+    const before = unlocked(i + 1);
+    const p = Object.assign({}, prog(i));
+    if (pass) p.passes++;
+    p.stars = Math.max(p.stars, stars); p.acc = Math.max(p.acc, Math.round(acc * 10) / 10); p.cpm = Math.max(p.cpm, cpm);
+    save.stages[i] = p;
+    const minBefore = minutesToday();
+    save.hist.push({ d: today(), s: i, acc: Math.round(acc * 10) / 10, cpm, sec });
+    if (save.hist.length > 400) save.hist = save.hist.slice(-400);
+    persist();
+    const newlyOpen = !before && unlocked(i + 1) && i + 1 < STAGES.length;
+    $("resTitle").textContent = pass ? (newlyOpen ? "Neue Stufe frei!" : "Geschafft!") : "Fast!";
+    $("resStars").innerHTML = starHtml(stars);
+    $("resAcc").textContent = (Math.round(acc * 10) / 10).toLocaleString("de-DE") + " %";
+    $("resAcc").className = pass ? "good" : "bad";
+    $("resCpm").textContent = cpm;
+    $("resErr").textContent = cur.errors;
+    $("resText").textContent = !pass
+      ? "Für „geschafft“ brauchst du mindestens 95 % Genauigkeit. Mach langsamer: Genau kommt vor schnell!"
+      : newlyOpen ? "Stufe " + (i + 2) + " ist jetzt offen: " + STAGES[i + 1].name + "."
+      : stars < 3 ? "Für 3 Sterne: mindestens 98 % genau und " + target + " Anschläge pro Minute." : "Drei Sterne! Stark.";
+    $("resMana").hidden = !(minBefore < 10 && minutesToday() >= 10);
+    $("resAgain").textContent = newlyOpen ? "Stufe " + (i + 2) + " starten" : "Nächste Übung";
+    $("resAgain").dataset.stage = newlyOpen ? i + 1 : i;
+    $("ovResult").hidden = false;
+    renderDaily();
+  }
+
+  function renderParents() {
+    $("pStages").innerHTML = STAGES.map((st, i) => { const p = prog(i); return '<tr><td>' + (i + 1) + '. ' + esc(st.name) + '</td><td class="n">' + p.passes + '</td><td class="n">' + (p.acc ? p.acc.toLocaleString("de-DE") + " %" : "–") + '</td><td class="n">' + (p.cpm || "–") + '</td></tr>'; }).join("");
+    const h = save.hist.slice(-15).reverse();
+    $("pHist").innerHTML = h.length ? h.map(x => '<tr><td>' + x.d.split("-").reverse().join(".") + '</td><td>' + (x.s + 1) + '</td><td class="n">' + x.acc.toLocaleString("de-DE") + ' %</td><td class="n">' + x.cpm + '</td><td class="n">' + Math.round(x.sec / 6) / 10 + ' min</td></tr>').join("")
+      : '<tr><td colspan="5" class="muted">Noch keine Übung gemacht.</td></tr>';
+    $("pReset").textContent = "Fortschritt löschen"; $("pReset").dataset.armed = "";
+  }
+
+  // ---------- Ereignisse ----------
+  document.addEventListener("keydown", onKey);
+  $("stages").addEventListener("click", ev => { const b = ev.target.closest("[data-stage]"); if (b && !b.disabled) startLesson(+b.dataset.stage); });
+  $("continueBtn").addEventListener("click", () => startLesson(nextStage()));
+  $("backBtn").addEventListener("click", () => { cur = null; show("map"); });
+  $("hintIn").addEventListener("change", () => { save.hint = $("hintIn").checked; persist(); if (cur) markTarget(); });
+  $("resAgain").addEventListener("click", () => { $("ovResult").hidden = true; startLesson(+$("resAgain").dataset.stage); });
+  $("resMap").addEventListener("click", () => { $("ovResult").hidden = true; cur = null; show("map"); });
+  $("parentsBtn").addEventListener("click", () => { renderParents(); $("ovParents").hidden = false; });
+  $("pClose").addEventListener("click", () => { $("ovParents").hidden = true; });
+  $("pReset").addEventListener("click", () => {
+    const b = $("pReset");
+    if (!b.dataset.armed) { b.dataset.armed = "1"; b.textContent = "Wirklich alles löschen? Nochmal tippen"; return; }
+    save.stages = {}; save.hist = []; persist(); renderParents(); renderMap();
+  });
+  const coarseOnly = window.matchMedia && matchMedia("(pointer: coarse)").matches && !matchMedia("(any-pointer: fine)").matches;
+  $("touchNotice").hidden = !coarseOnly;
+
+  show("map");
+})();
+</script>
+<script src="../app.js"></script>
+</body>
+</html>
