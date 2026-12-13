@@ -389,8 +389,16 @@ footer { font-size: 13px; color: var(--muted); text-align: center; }
       if (live.some(e => e.id.startsWith("sum-"))) { m[k] = live; return; }
       m[k] = [{ id: "sum-" + k, date: k, kind: "summe", pts: weekMana(k), note: "" }].concat(live.filter(e => e.kind === "booster"));
     });
+    // Protokolle der Übungen und Probearbeiten aus der App (uebung.js), damit ein Wochencode alles enthält
+    const u = {};
+    try {
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k && k.startsWith("uebung:")) u[k.slice(7)] = JSON.parse(localStorage.getItem(k));
+      }
+    } catch (e) {}
     const s = store.stats;
-    const obj = { v: 1, n: learner, t: today(), s: [s.points || 0, s.streak || 0, s.best || 0, s.lastDay || ""], c, d, m };
+    const obj = { v: 1, n: learner, t: today(), s: [s.points || 0, s.streak || 0, s.best || 0, s.lastDay || ""], c, d, m, u };
     return "LK1-" + btoa(unescape(encodeURIComponent(JSON.stringify(obj))));
   }
   function readCode(str) {
