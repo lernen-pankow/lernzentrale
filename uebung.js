@@ -215,7 +215,7 @@
   const current = () => sum(TASKS.map((_, ti) => lastOf(ti)), e => e ? e.got : 0);
 
   function renderTotal() {
-    const send = '<div class="send"><button type="button" class="btn primary" data-code="1">Ergebnis an Claude senden</button>' +
+    const send = '<div class="send"><button type="button" class="btn primary" data-code="1">Nur diese Übung an Claude senden</button>' +
       '<textarea class="inp wide code" id="codeOut" rows="3" readonly hidden aria-label="Ergebnis-Code"></textarea><p class="small" id="codeMsg"></p></div>';
     if (st.phase === "test") {
       const open = TASKS.length - TASKS.filter((_, ti) => st.sub[ti]).length;
@@ -238,7 +238,7 @@
       (U.hoertext || sayItems.length ? '<p class="small" style="margin-bottom:8px">Kommt beim Vorlesen kein Ton, lesen Sie bitte vor:</p><details class="box" style="background:transparent"><summary>Vorlesetexte anzeigen (nur für Eltern)</summary><div>' +
         (U.hoertext ? '<p class="small"><b>Hörtext (zweimal vorlesen):</b> ' + esc(U.hoertext) + "</p>" : "") +
         (sayItems.length ? '<p class="small"><b>Einzelne Wörter (Wort, Satz, Wort):</b> ' + sayItems.map(esc).join(" · ") + "</p>" : "") + "</div></details>" : "") +
-      '<p class="small" style="margin-top:8px">Die Ergebnisse stecken auch im <b>Wochencode der Lernkartei</b>. Für eine schnelle Rückmeldung reicht der Knopf „Ergebnis an Claude senden“.</p></div></details>';
+      '<p class="small" style="margin-top:8px">Die Ergebnisse stecken auch im <b>Wochencode der Lernkartei</b>. Der Knopf „Nur diese Übung an Claude senden“ ist nur für eine schnelle Rückmeldung direkt danach.</p></div></details>';
   }
 
   function render() {

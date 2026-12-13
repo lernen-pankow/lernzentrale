@@ -1232,9 +1232,20 @@ footer { font-size: 13px; color: var(--muted); text-align: center; }
     };
   }
 
+  // Sprung von der Startseite der App (#wochencode): Wochenauswertung für Eltern aufklappen und
+  // den Knopf „Wochencode senden“ zeigen. Das Teilen selbst braucht einen Fingertipp.
+  const toCode = location.hash === "#wochencode";
+  if (toCode) evalOpen = true;
+  function showCodeButton() {
+    const b = document.getElementById("evalshare");
+    if (!b) return;
+    b.scrollIntoView({ block: "center" });
+    b.style.boxShadow = "0 0 0 4px var(--hi)";
+  }
+
   loadLocal();
   render();
-  loadCards();
+  loadCards().then(() => { if (toCode) showCodeButton(); });
   startSync();
 })();
 </script>
