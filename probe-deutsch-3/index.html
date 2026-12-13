@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0e1220">
+<title>Probearbeit Deutsch 3</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icons/icon-180.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+</head>
+<body>
+<link rel="stylesheet" href="../uebung.css">
+
+<div class="wrap">
+  <header>
+    <a class="back" href="../">← Lernzentrale</a>
+    <h1>Probearbeit Deutsch 3</h1>
+    <p>Die Generalprobe für Montag, mit ganz neuen Sätzen. Mach alle Aufgaben wie in der echten Arbeit und tippe jeweils auf <b>Abgeben</b>. Danach siehst du dein Ergebnis und kannst verbessern.</p>
+  </header>
+
+  <details class="box">
+    <summary>Lernzettel: die vier Zeitformen (erst ohne versuchen!)</summary>
+    <div>
+      <table class="zf">
+        <tr><th>Zeitform</th><th>Wann?</th><th>Beispiel</th></tr>
+        <tr><td><b>Präsens</b></td><td>jetzt, immer</td><td>er spielt · er läuft</td></tr>
+        <tr><td><b>Präteritum</b></td><td>vorbei, ein Wort</td><td>er spielte · er lief</td></tr>
+        <tr><td><b>Perfekt</b></td><td>vorbei, zwei Teile</td><td>er <b>hat</b> gespielt · er <b>ist</b> gelaufen</td></tr>
+        <tr><td><b>Plusquamperfekt</b></td><td>noch früher</td><td>er <b>hatte</b> gespielt · er <b>war</b> gelaufen</td></tr>
+      </table>
+      <p class="tip"><b>Trick:</b> Zähl die Teile des Verbs. Ein Wort: Präsens oder Präteritum. Zwei Teile: hat/ist → Perfekt, hatte/war → Plusquamperfekt.</p>
+      <p class="tip">Bei Bewegung nimmt man <b>sein</b>: ich bin gelaufen. Nach <b>nachdem</b> kommt oft das Plusquamperfekt.</p>
+    </div>
+  </details>
+
+  <div id="uebung"></div>
+</div>
+
+<script>
+// Inhalt der Probearbeit. Darstellung, Bewertung und Protokoll kommen aus uebung.js.
+(() => {
+  const HOER = "Das Fußballturnier. Am Samstag spielte die Mannschaft von Jonas beim großen Turnier im Stadtpark. Das erste Spiel verloren sie mit null zu zwei. Danach erklärte die Trainerin, Frau Becker, einen neuen Plan. Im zweiten Spiel schoss Jonas ein Tor mit dem Kopf. Am Ende wurde die Mannschaft Dritter und bekam eine Medaille aus Bronze. Zur Feier gab es für alle Pizza.";
+
+  // choice: opts[ok] ist richtig (ok fehlt = 0), fixed = Reihenfolge nicht mischen.
+  // text: ans = erlaubte Antworten, cs = Groß/klein zählt, half = Teilpunkt, keys = Stichwort reicht.
+  const TASKS = [
+    { title: "Verben finden", intro: "Tippe alle <b>Verben</b> im Text an. Vorsicht: Wörter wie <i>heute</i> oder <i>jetzt</i> sind keine Verben.", items: [
+      { type: "tap", pts: 4, text: "Letzten Sommer fuhren wir ans Meer. Morgens schwammen wir im Wasser. Heute sitze ich wieder in der Schule. Jetzt denke ich oft an die Ferien.", correct: ["fuhren", "schwammen", "sitze", "denke"] },
+      { type: "choice", q: "Welches Wort zeigt, dass etwas <b>jetzt</b> passiert?", opts: ["Heute", "fuhren", "Sommer"] },
+    ]},
+    { title: "Bestimme die Zeitform", intro: "Welche Zeitform hat das <b>fett gedruckte</b> Verb? Tippe die richtige Zeitform an.", items:
+      [["Mama <b>kocht</b> Nudeln.", 0], ["Wir <b>schwammen</b> im See.", 1], ["Ich <b>habe</b> mein Zimmer <b>aufgeräumt</b>.", 2],
+       ["Nachdem er <b>gegessen hatte</b>, ging er schlafen.", 3], ["Die Katze <b>ist</b> auf den Schrank <b>gesprungen</b>.", 2], ["Opa <b>erzählte</b> eine Geschichte.", 1]]
+      .map(([q, ok]) => ({ type: "choice", q, ok, fixed: true, opts: ["Präsens", "Präteritum", "Perfekt", "Plusquamperfekt"] })) },
+    { title: "Präsens: Verben einsetzen", intro: "Setze die Verben <b>aus dem Kasten</b> ein, in der passenden Form. Vorsicht: Bei diesen Verben ändert sich der Vokal!", kasten: ["lesen", "essen", "laufen", "nehmen", "helfen", "schlafen"], items: [
+      { type: "text", q: "Lena ___ jeden Abend ein Buch.", ans: ["liest"] },
+      { type: "text", q: "Tom ___ gern Pizza.", ans: ["isst"] },
+      { type: "text", q: "Der Hund ___ über die Wiese.", ans: ["läuft"] },
+      { type: "text", q: "Mia ___ den Bus zur Schule.", ans: ["nimmt"] },
+      { type: "text", q: "Papa ___ mir bei den Hausaufgaben.", ans: ["hilft"] },
+      { type: "text", q: "Die Katze ___ auf dem Sofa.", ans: ["schläft"] },
+    ]},
+    { title: "Präteritum bilden", intro: "Schreib die Präteritum-Form mit <b>er</b>. Präteritum ist immer <b>ein</b> Wort!", items:
+      [["geben", "gab"], ["laufen", "lief"], ["nehmen", "nahm"], ["schwimmen", "schwamm"], ["singen", "sang"], ["kommen", "kam"], ["essen", "aß"], ["spielen", "spielte"]]
+      .map(([inf, pr]) => ({ type: "text", q: inf + " → er ___", ans: [pr] })) },
+    { title: "Sätze ins Präteritum", intro: "Schreib den ganzen Satz im Präteritum. Achte auf Groß- und Kleinschreibung.", items:
+      [["Wir fahren in die Stadt.", "Wir fuhren in die Stadt.", "fuhren"], ["Lena liest ein Buch.", "Lena las ein Buch.", "las"],
+       ["Der Hund bellt laut.", "Der Hund bellte laut.", "bellte"], ["Ich helfe meiner Oma.", "Ich half meiner Oma.", "half"]]
+      .map(([q, a, v]) => ({ type: "text", q, ans: [a], cs: true, wide: true, half: v, pts: 2 })) },
+    { title: "Perfekt", intro: "a) Schreib das <b>Partizip II</b>. &nbsp; b) Wähle <b>haben</b> oder <b>sein</b>.", items: [
+      ...[["singen", "gesungen"], ["bleiben", "geblieben"], ["fahren", "gefahren"], ["lesen", "gelesen"], ["kaufen", "gekauft"], ["schwimmen", "geschwommen"]]
+        .map(([inf, p]) => ({ type: "text", q: inf + " → ___", ans: [p] })),
+      { type: "choice", q: "Wir ___ nach Berlin gefahren.", opts: ["sind", "haben"] },
+      { type: "choice", q: "Ich ___ ein Buch gelesen.", opts: ["habe", "bin"] },
+      { type: "choice", q: "Lena ___ ins Wasser gesprungen.", opts: ["ist", "hat"] },
+      { type: "choice", q: "Ihr ___ ein Lied gesungen.", opts: ["habt", "seid"] },
+    ]},
+    { title: "Sätze im Perfekt bauen", intro: "Bau aus den Wörtern einen Satz im Perfekt. Das <b>Partizip II</b> steht am Ende. Großschreibung am Satzanfang!", items: [
+      { type: "text", tiles: ["ein Eis", "gegessen", "hat", "Mia"], ans: ["Mia hat ein Eis gegessen."], cs: true, wide: true, pts: 2 },
+      { type: "text", tiles: ["nach Hause", "gelaufen", "bin", "ich", "gestern"], ans: ["Gestern bin ich nach Hause gelaufen.", "Ich bin gestern nach Hause gelaufen."], cs: true, wide: true, pts: 2 },
+    ]},
+    { title: "Plusquamperfekt", intro: "Was passt?", items: [
+      { type: "choice", q: "Nachdem Tom gefrühstückt ___, ging er zur Schule.", opts: ["hatte", "hat", "war"] },
+      { type: "choice", q: "Nachdem wir angekommen ___, packten wir die Koffer aus.", opts: ["waren", "hatten", "sind"] },
+      { type: "choice", q: "Nachdem sie das Buch gelesen hatte, ___ sie es ihrer Freundin.", opts: ["gab", "gibt", "gegeben"] },
+      { type: "choice", q: "Welcher Satz steht im <b>Plusquamperfekt</b>?", opts: ["Er hatte lange geschlafen.", "Er hat lange geschlafen.", "Er schlief lange."] },
+    ]},
+    { title: "Fehlerdetektiv", intro: "In diesem Text sind <b>5 Wörter</b> falsch geschrieben. Tippe sie an. Tipp: Schwingen, Verlängern, Ableiten.", items: [
+      { type: "tap", pts: 5, fix: "Fater → Vater · spanend → spannend · heis → heiß · ferstanden → verstanden · Spass → Spaß",
+        text: "Am Wochenende ist mein Fater mit mir ins Kino gegangen. Der Film war sehr spanend. Danach haben wir ein Eis gegessen, weil es so heis war. Ich habe nicht alles ferstanden, aber es hat viel Spass gemacht.",
+        correct: ["Fater", "spanend", "heis", "ferstanden", "Spass"] },
+    ]},
+    { title: "Hören und schreiben", intro: "Tippe auf 🔊. Du hörst ein Wort, einen Satz und noch einmal das Wort. Schreib nur das <b>Wort</b>. Nomen schreibst du groß!", items:
+      [["vergessen", "Ich habe meine Mütze vergessen."], ["Straße", "Wir wohnen in einer langen Straße."], ["Zimmer", "Mein Zimmer ist groß."], ["gefahren", "Wir sind mit dem Bus gefahren."],
+       ["Geburtstag", "Morgen habe ich Geburtstag."], ["immer", "Ich spiele immer am Nachmittag."], ["Wasser", "Ich trinke ein Glas Wasser."], ["wohnen", "Wir wohnen in Berlin."]]
+      .map(([w, s], i) => ({ type: "text", q: "Wort " + (i + 1), say: w + ". " + s + " " + w + ".", ans: [w], cs: true })) },
+    { title: "Hörverständnis", intro: "Lies zuerst die Fragen. Dann tippe auf <b>Vorlesen</b>. Du darfst den Text <b>zweimal</b> hören.", listen: true, items: [
+      { type: "text", q: "Wo fand das Turnier statt?", keys: ["stadtpark", "park"], show: "im Stadtpark", wide: true },
+      { type: "choice", q: "Wie ging das erste Spiel aus?", opts: ["Sie verloren null zu zwei.", "Sie gewannen zwei zu null.", "Es war unentschieden."] },
+      { type: "text", q: "Wie heißt die Trainerin?", keys: ["becker"], show: "Frau Becker" },
+      { type: "choice", q: "Wie schoss Jonas sein Tor?", opts: ["mit dem Kopf", "mit dem linken Fuß", "mit einem Elfmeter"] },
+      { type: "choice", q: "Welchen Platz erreichte die Mannschaft?", opts: ["den dritten Platz", "den ersten Platz", "den zweiten Platz"] },
+      { type: "text", q: "Was gab es zur Feier?", keys: ["pizza"], show: "Pizza" },
+    ]},
+    { title: "Leseverständnis", intro: "Lies den Text genau und beantworte die Fragen.", read: [
+        "Seit Montag wohnt ein neuer Junge in unserem Haus. Er heißt Emre und ist elf Jahre alt.",
+        "Am ersten Tag trug er viele Kisten in den vierten Stock, weil der Aufzug kaputt war. Mia aus dem zweiten Stock half ihm.",
+        "Als Dank lud Emre sie zu einem Spieleabend ein. Dort spielten sie ein Kartenspiel bis zehn Uhr."], items: [
+      { type: "choice", q: "Wie alt ist Emre?", opts: ["elf Jahre", "zehn Jahre", "zwölf Jahre"] },
+      { type: "choice", q: "In welchen Stock zog Emre?", opts: ["in den vierten Stock", "in den zweiten Stock", "ins Erdgeschoss"] },
+      { type: "why", q: "Warum musste Emre die Kisten zu Fuß nach oben tragen? Antworte mit <b>weil</b>.", key: "kaputt", show: "Er musste sie zu Fuß tragen, weil der Aufzug kaputt war.", pts: 2, wide: true },
+      { type: "pick", q: "Schreib <b>zwei</b> Verben im Präteritum aus dem Text heraus. Trenne sie mit einem Komma.", set: ["trug", "war", "half", "lud", "spielten"], need: 2, pts: 2, wide: true },
+    ]},
+  ];
+
+  window.UEBUNG = { id: "probe-deutsch-3", titel: "Probearbeit Deutsch 3", hoertext: HOER, tasks: TASKS };
+})();
+</script>
+<script src="../uebung.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>
