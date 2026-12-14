@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0e1220">
+<title>Probearbeit Englisch</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icons/icon-180.png">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+</head>
+<body>
+<link rel="stylesheet" href="../uebung.css">
+<style>
+/* Nur für diese Seite: Englisch in Blau statt Rot */
+:root { --accent: #2f5fd0; --accent-soft: #e8eefc; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --accent: #84a6ff; --accent-soft: #232f52; } }
+:root[data-theme="dark"] { --accent: #84a6ff; --accent-soft: #232f52; }
+.cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 620px) { .cols { grid-template-columns: 1fr; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="back" href="../">← Lernzentrale</a>
+    <h1>Probearbeit Englisch</h1>
+    <p>Body, breakfast and grammar. Mach alle Aufgaben wie in der echten Arbeit und tippe jeweils auf <b>Abgeben</b>. Danach siehst du dein Ergebnis und kannst verbessern.</p>
+  </header>
+
+  <details class="box">
+    <summary>Lernzettel: die Grammatik (erst ohne versuchen!)</summary>
+    <div>
+      <div class="cols">
+        <table class="zf">
+          <tr><th>Pronoun</th><th>be</th><th>have got</th><th>my, your …</th></tr>
+          <tr><td>I</td><td>am</td><td>have got</td><td>my</td></tr>
+          <tr><td>you (du)</td><td>are</td><td>have got</td><td>your</td></tr>
+          <tr><td>he</td><td>is</td><td><b>has</b> got</td><td>his</td></tr>
+          <tr><td>she</td><td>is</td><td><b>has</b> got</td><td>her</td></tr>
+          <tr><td>it</td><td>is</td><td><b>has</b> got</td><td>its</td></tr>
+          <tr><td>we</td><td>are</td><td>have got</td><td>our</td></tr>
+          <tr><td>you (ihr)</td><td>are</td><td>have got</td><td>your</td></tr>
+          <tr><td>they</td><td>are</td><td>have got</td><td>their</td></tr>
+        </table>
+        <div>
+          <p class="tip"><b>have got</b> – Verneinung: I <b>haven't got</b> a dog. She <b>hasn't got</b> a cat. Das <b>got</b> nie vergessen!</p>
+          <p class="tip"><b>Frage:</b> <b>Have</b> you got a pen? <b>Has</b> she got a bike? – Yes, she has. / No, she hasn't.</p>
+          <p class="tip"><b>there is</b> + eine Sache: There is an apple. <b>there are</b> + mehrere: There are two eggs.</p>
+          <p class="tip"><b>a</b> vor Konsonant: a banana, a sausage. <b>an</b> vor Vokal-Laut: an apple, an egg, an orange.</p>
+          <p class="tip"><b>its</b> (ohne Apostroph) = sein/ihr bei Dingen und Tieren. <b>it's</b> = it is.</p>
+        </div>
+      </div>
+    </div>
+  </details>
+
+  <div id="uebung"></div>
+</div>
+
+<script>
+// Inhalt der Probearbeit. Darstellung, Bewertung und Protokoll kommen aus uebung.js.
+(() => {
+  const HOER = "Hi, I'm Sam. I'm eleven years old. Every morning I have breakfast with my sister Kate. I have got cereal with milk and a banana. Kate has got toast with jam. She doesn't like cheese. My dad drinks coffee and my mum drinks tea. There are two cats in our kitchen. Their names are Tiger and Smudge.";
+
+  // choice: opts[ok] ist richtig (ok fehlt = 0), fixed = Reihenfolge nicht mischen.
+  // text: ans = erlaubte Antworten, cs = Groß/klein zählt, keys = Stichwort reicht.
+  const TASKS = [
+    { title: "Body", intro: "Write the English word. <span class=\"small\">(Schreib das englische Wort.)</span>", items:
+      [["Kopf", "head"], ["Nase", "nose"], ["Mund", "mouth"], ["Zähne", "teeth"], ["Knie", "knee"], ["Füße", "feet"], ["Schulter", "shoulder"], ["Ohr", "ear"]]
+      .map(([de, en]) => ({ type: "text", q: de + " → ___", ans: [en] })) },
+    { title: "Breakfast", intro: "Write the English word. <span class=\"small\">(Schreib das englische Wort.)</span>", items:
+      [["Frühstück", ["breakfast"]], ["Käse", ["cheese"]], ["Marmelade", ["jam"]], ["Orangensaft", ["orange juice"]], ["Ei", ["egg"]], ["Brot", ["bread"]], ["Würstchen", ["sausage"]], ["Honig", ["honey"]]]
+      .map(([de, ans]) => ({ type: "text", q: de + " → ___", ans })) },
+    { title: "Listen and write", intro: "Tippe auf 🔊. Du hörst ein Wort, einen Satz und noch einmal das Wort. Schreib nur das <b>Wort</b>.", items:
+      [["breakfast", "I have breakfast at seven."], ["cheese", "I like cheese."], ["teeth", "I brush my teeth."], ["mouth", "Open your mouth, please."], ["sausage", "The dog eats a sausage."], ["knee", "My knee hurts."]]
+      .map(([w, s], i) => ({ type: "text", q: "Word " + (i + 1), say: w + ". " + s + " " + w + ".", ans: [w] })) },
+    { title: "Personal pronouns", intro: "Write the pronoun: <b>I, you, he, she, it, we, they</b>.", items: [
+      { type: "text", q: "Tom is my friend. → ___ is my friend.", ans: ["he"] },
+      { type: "text", q: "Lisa and I are at school. → ___ are at school.", ans: ["we"] },
+      { type: "text", q: "The dog is hungry. → ___ is hungry.", ans: ["it"] },
+      { type: "text", q: "My mum is a teacher. → ___ is a teacher.", ans: ["she"] },
+      { type: "text", q: "Ben and Mia are in the garden. → ___ are in the garden.", ans: ["they"] },
+      { type: "text", q: "Mr Smith is nice. → ___ is nice.", ans: ["he"] },
+    ]},
+    { title: "The verb be", intro: "<b>am</b>, <b>is</b> or <b>are</b>? Tippe die richtige Form an.", items:
+      [["I ___ hungry.", 0], ["My sister ___ ten years old.", 1], ["We ___ in the park.", 2], ["The apples ___ red.", 2], ["It ___ cold today.", 1], ["You ___ my best friend.", 2]]
+      .map(([q, ok]) => ({ type: "choice", q, ok, fixed: true, opts: ["am", "is", "are"] })) },
+    { title: "have got / has got", intro: "Fill in <b>have</b>, <b>has</b>, <b>haven't got</b> or <b>hasn't got</b>.", items: [
+      { type: "text", q: "I ___ got a red bike.", ans: ["have"] },
+      { type: "text", q: "My brother ___ got blue eyes.", ans: ["has"] },
+      { type: "text", q: "We ___ got a cat.", ans: ["have"] },
+      { type: "text", q: "Lisa ___ got long hair.", ans: ["has"] },
+      { type: "text", q: "Tom ___ (not) a pet.", ans: ["hasn't got", "has not got"] },
+      { type: "text", q: "___ you got a sister?", ans: ["have"] },
+    ]},
+    { title: "There is / there are", intro: "<b>is</b> or <b>are</b>?", items:
+      [["There ___ a banana on the plate.", 0], ["There ___ two eggs in the box.", 1], ["There ___ milk in the fridge.", 0], ["There ___ three sausages on the table.", 1], ["There ___ four children in the kitchen.", 1]]
+      .map(([q, ok]) => ({ type: "choice", q, ok, fixed: true, opts: ["is", "are"] })) },
+    { title: "my, your, his, her …", intro: "Write the right word: <b>my, your, his, her, its, our, their</b>.", items: [
+      { type: "text", q: "I have got a dog. ___ dog is brown.", ans: ["my"] },
+      { type: "text", q: "Tom has got a bike. ___ bike is new.", ans: ["his"] },
+      { type: "text", q: "Lisa has got a cat. ___ cat is black.", ans: ["her"] },
+      { type: "text", q: "We have got a garden. ___ garden is big.", ans: ["our"] },
+      { type: "text", q: "Mia and Ben have got a ball. ___ ball is red.", ans: ["their"] },
+      { type: "text", q: "The dog has got a bone. ___ bone is big.", ans: ["its"] },
+    ]},
+    { title: "a or an?", intro: "Tippe <b>a</b> oder <b>an</b> an.", items:
+      [["egg", 1], ["banana", 0], ["apple", 1], ["sausage", 0], ["orange", 1], ["sandwich", 0], ["eye", 1], ["hand", 0]]
+      .map(([w, ok]) => ({ type: "choice", q: "___ " + w, ok, fixed: true, opts: ["a", "an"] })) },
+    { title: "Make sentences", intro: "Bau einen englischen Satz aus den Wörtern. Großschreibung am Satzanfang und Punkt am Ende!", items: [
+      { type: "text", tiles: ["has got", "blue eyes", "Mia"], ans: ["Mia has got blue eyes."], cs: true, wide: true, pts: 2 },
+      { type: "text", tiles: ["there are", "in the fridge", "two eggs"], ans: ["There are two eggs in the fridge."], cs: true, wide: true, pts: 2 },
+    ]},
+    { title: "Listening", intro: "Lies zuerst die Fragen. Dann tippe auf <b>Vorlesen</b>. Du darfst den Text <b>zweimal</b> hören.", listen: true, items: [
+      { type: "choice", q: "How old is Sam?", opts: ["eleven", "twelve", "ten"] },
+      { type: "choice", q: "What has Sam got for breakfast?", opts: ["cereal with milk and a banana", "toast with jam", "eggs and sausages"] },
+      { type: "text", q: "Who has got toast with jam?", keys: ["kate"], show: "Kate, his sister", wide: true },
+      { type: "text", q: "What doesn't Kate like?", keys: ["cheese"], show: "cheese", wide: true },
+      { type: "choice", q: "What does Sam's mum drink?", opts: ["tea", "coffee", "orange juice"] },
+      { type: "choice", q: "How many cats are there in the kitchen?", opts: ["two", "three", "one"] },
+    ]},
+    { title: "Reading", intro: "Read the text and answer the questions.", read: [
+        "Hello, I'm Leo. I have got short brown hair and green eyes.",
+        "My nose is small, but my ears are big! I have got a small scar on my left knee.",
+        "My best friend is Ben. His hair is black and he has got glasses."], items: [
+      { type: "choice", q: "What colour is Leo's hair?", opts: ["brown", "black", "blond"] },
+      { type: "text", q: "What colour are Leo's eyes?", keys: ["green"], show: "green" },
+      { type: "choice", q: "Are Leo's ears small?", opts: ["No, they aren't.", "Yes, they are."] },
+      { type: "text", q: "Where is the scar?", keys: ["knee"], show: "on his left knee", wide: true },
+      { type: "choice", q: "True or false? Leo has got long hair.", opts: ["false", "true"], fixed: true },
+      { type: "choice", q: "Who has got glasses?", opts: ["Ben", "Leo", "Leo and Ben"] },
+    ]},
+  ];
+
+  window.UEBUNG = { id: "probe-englisch", titel: "Probearbeit Englisch", lang: "en-GB", hoertext: HOER, tasks: TASKS };
+})();
+</script>
+<script src="../uebung.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>

@@ -166,6 +166,8 @@ td.n { text-align: right; }
       <button class="choice" data-mode="mix" aria-pressed="true"><b>Alles</b><span>Zahlen und Farben</span></button>
       <button class="choice" data-mode="num" aria-pressed="false"><b>Zahlen 0–20</b><span>mit Rechenaufgaben</span></button>
       <button class="choice" data-mode="col" aria-pressed="false"><b>Farben</b><span>black, blue, green …</span></button>
+      <button class="choice" data-mode="body" aria-pressed="false"><b>Körper</b><span>head, teeth, knee …</span></button>
+      <button class="choice" data-mode="food" aria-pressed="false"><b>Frühstück</b><span>breakfast, cheese, jam …</span></button>
     </div>
     <p class="grp">Deutsch</p>
     <div class="row" role="group" aria-label="Deutsch üben">
@@ -280,6 +282,23 @@ td.n { text-align: right; }
     ["lila", "#8e4fc9", "purple", ["purpel", "pörpel", "purbel"]],
     ["grau", "#8d8f99", "grey", ["grau", "grai", "grei"]],
   ];
+  // Englisch: Körper und Frühstück (Klassenarbeit 18.12.2026). Trugbilder: Schreibweisen nach deutschem Klang, keine echten Wörter.
+  const BODY = [
+    ["Kopf", "head", ["hed", "haed", "hedd"]], ["Haare", "hair", ["haer", "hiar", "hairr"]], ["Auge", "eye", ["ei", "eyye", "ay"]],
+    ["Ohr", "ear", ["ier", "eer", "ar"]], ["Nase", "nose", ["nos", "nouse", "nohse"]], ["Mund", "mouth", ["mous", "mauth", "mouht"]],
+    ["Zähne", "teeth", ["tees", "tieth", "teath"]], ["Knie", "knee", ["nee", "knie", "kne"]], ["Füße", "feet", ["fiet", "foots", "fiit"]],
+    ["Fuß", "foot", ["fut", "fot", "fuut"]], ["Hand", "hand", ["händ", "hend", "hant"]], ["Bein", "leg", ["läg", "legg", "lek"]],
+    ["Schulter", "shoulder", ["sholder", "schoulder", "shoulda"]], ["Gesicht", "face", ["fase", "fäis", "facce"]],
+    ["Rücken", "back", ["bak", "bäck", "bacc"]], ["Hals", "neck", ["nek", "näck", "neckk"]], ["Finger", "finger", ["fingr", "finga", "fingger"]],
+  ];
+  const FOOD = [
+    ["Frühstück", "breakfast", ["brekfast", "breckfast", "breakfest"]], ["Käse", "cheese", ["chees", "chiese", "tschies"]],
+    ["Brot", "bread", ["bret", "braed", "bredd"]], ["Marmelade", "jam", ["jäm", "dscham", "jamm"]], ["Honig", "honey", ["hony", "hanny", "honay"]],
+    ["Ei", "egg", ["eg", "ägg", "egk"]], ["Milch", "milk", ["milch", "mielk", "milc"]], ["Saft", "juice", ["jus", "juse", "dschuice"]],
+    ["Würstchen", "sausage", ["sosage", "sausich", "sossage"]], ["Apfel", "apple", ["appel", "äpple", "aple"]], ["Banane", "banana", ["banane", "bananna", "benana"]],
+    ["Tee", "tea", ["ti", "tia", "teea"]], ["Butter", "butter", ["bater", "butta", "buter"]], ["Wasser", "water", ["wotter", "warter", "wata"]],
+    ["Joghurt", "yoghurt", ["jogurt", "yogurd", "joghurt"]], ["Orangensaft", "orange juice", ["orensch juice", "orange jus", "oranje juice"]],
+  ];
   // Deutsch, Rechtschreibung: Lückensatz, das richtige Wort, Trugbilder nach typischen Fehlermustern beim Üben.
   // Trugbilder sind nie echte Wörter (also nicht fiel statt viel), damit nichts Falsches hängen bleibt.
   const DE_WORDS = [
@@ -327,11 +346,13 @@ td.n { text-align: right; }
   const ITEMS = [];
   NUMBERS.forEach(([n, en, decoys]) => ITEMS.push({ id: "n" + n, kind: "num", lang: "en-GB", n, word: en, alt: [en], decoys }));
   COLOURS.forEach(([de, sw, en, decoys]) => ITEMS.push({ id: "c-" + en, kind: "col", lang: "en-GB", de, sw, word: en, alt: en === "grey" ? ["grey", "gray"] : [en], decoys }));
+  BODY.forEach(([de, en, decoys]) => ITEMS.push({ id: "b-" + en, kind: "body", lang: "en-GB", de, word: en, alt: [en], decoys, shaky: true }));
+  FOOD.forEach(([de, en, decoys]) => ITEMS.push({ id: "f-" + en, kind: "food", lang: "en-GB", de, word: en, alt: en === "yoghurt" ? ["yoghurt", "yogurt"] : [en], decoys, shaky: true }));
   DE_WORDS.forEach(([w, cue, decoys]) => ITEMS.push({ id: "dw-" + w, kind: "dw", lang: "de-DE", word: w, alt: [w], decoys, cue, say: cue.replace("___", w), shaky: true }));
   DE_PRAET.forEach(([inf, w, decoys]) => ITEMS.push({ id: "dv-p-" + inf, kind: "dv", lang: "de-DE", word: w, alt: [w], decoys, cue: inf + " → Präteritum (er …)", say: "er " + w, shaky: true }));
   DE_PART.forEach(([inf, hv, w, decoys]) => ITEMS.push({ id: "dv-pp-" + inf, kind: "dv", lang: "de-DE", word: w, alt: [w], decoys, cue: inf + " → Perfekt (er " + hv + " …)", say: "er " + hv + " " + w, shaky: true }));
   // Was oben als Aufgabe steht, kurz (für Listen und Statistik)
-  const label = it => it.kind === "col" ? it.de : it.kind === "num" ? String(it.n) : it.kind === "dv" ? it.cue : "";
+  const label = it => it.de ? it.de : it.kind === "num" ? String(it.n) : it.kind === "dv" ? it.cue : "";
   const isDe = it => it.lang === "de-DE";
   const BY_N = Object.fromEntries(NUMBERS.map(([n, en]) => [n, en]));
   // Wackelwörter aus der Lernkartei (03.12.2026) kommen von Anfang an öfter
@@ -817,6 +838,7 @@ td.n { text-align: right; }
     if (hide && !boss) { target.textContent = "?"; return; }
     if (it.kind === "dw" || it.kind === "dv") { target.className = "target sent"; target.textContent = it.cue; return; }
     if (it.kind === "col") target.innerHTML = '<span class="swatch" style="background:' + it.sw + '"></span>' + esc(it.de);
+    else if (it.de) target.textContent = it.de;
     else target.textContent = p.arith ? p.arith + " = ?" : String(it.n);
   }
   function wordChips(list) {

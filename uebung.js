@@ -122,18 +122,20 @@
   }
 
   // ---------- Vorlesen ----------
+  // Sprache der Übung: U.lang, zum Beispiel "en-GB" für Englisch; ohne Angabe Deutsch
+  const LANG = U.lang || "de-DE";
   let voice = null;
   const hasTTS = "speechSynthesis" in window;
   function pickVoice() {
-    const vs = speechSynthesis.getVoices();
-    voice = vs.find(v => /^de[-_]DE/i.test(v.lang)) || vs.find(v => /^de/i.test(v.lang)) || null;
+    const vs = speechSynthesis.getVoices(), same = v => v.lang.replace("_", "-").toLowerCase();
+    voice = vs.find(v => same(v) === LANG.toLowerCase()) || vs.find(v => same(v).startsWith(LANG.slice(0, 2).toLowerCase())) || null;
   }
   if (hasTTS) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
   function say(text) {
     if (!hasTTS) return noVoice();
     speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = "de-DE";
+    u.lang = LANG;
     if (voice) u.voice = voice;
     u.rate = 0.88;
     u.onerror = noVoice;

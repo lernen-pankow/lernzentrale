@@ -1,6 +1,6 @@
 // Service Worker der Lernzentrale: legt alle Dateien beim Installieren ab, damit die App offline läuft.
 // Version und Dateiliste trägt build.js ein. Jede neue Version bekommt einen eigenen Speicher.
-const VERSION = "2026-12-13-9b7c9d7";
+const VERSION = "2026-12-14-e97ce93";
 const FILES = [
  "./",
  "app.js",
@@ -33,6 +33,8 @@ const FILES = [
  "probe-deutsch-3/index.html",
  "probe-deutsch/",
  "probe-deutsch/index.html",
+ "probe-englisch/",
+ "probe-englisch/index.html",
  "uebung.css",
  "uebung.js",
  "zauberfinger/",

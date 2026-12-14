@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "cards": [
   {
    "id": "d01",
@@ -6029,7 +6029,7 @@
   },
   {
    "id": "da01",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **fahren**:\ner ___",
    "back": "er fährt → er **fuhr**\nNicht „fahrte“! fahren ist unregelmäßig.",
@@ -6044,7 +6044,7 @@
   },
   {
    "id": "da02",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **schreiben**:\ner ___",
    "back": "er schreibt → er **schrieb**\n„hat geschrieben“ ist Perfekt, nicht Präteritum.",
@@ -6059,7 +6059,7 @@
   },
   {
    "id": "da03",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **gehen**:\ner ___",
    "back": "er geht → er **ging**\n„ist gegangen“ ist Perfekt, nicht Präteritum.",
@@ -6074,7 +6074,7 @@
   },
   {
    "id": "da04",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **helfen**:\ner ___",
    "back": "er hilft → er **half**",
@@ -6089,7 +6089,7 @@
   },
   {
    "id": "da05",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **singen**:\ner ___",
    "back": "er singt → er **sang**\n„gesungen“ gehört zum Perfekt (hat gesungen).",
@@ -6104,7 +6104,7 @@
   },
   {
    "id": "da06",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **lesen**:\ner ___",
    "back": "er liest → er **las**",
@@ -6119,7 +6119,7 @@
   },
   {
    "id": "da07",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **springen**:\ner ___",
    "back": "er springt → er **sprang**",
@@ -6134,7 +6134,7 @@
   },
   {
    "id": "da08",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **laufen**:\ner ___",
    "back": "er läuft → er **lief**",
@@ -6149,7 +6149,7 @@
   },
   {
    "id": "da09",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **trinken**:\ner ___",
    "back": "er trinkt → er **trank**",
@@ -6164,7 +6164,7 @@
   },
   {
    "id": "da10",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **essen**:\ner ___",
    "back": "er isst → er **aß**\nmit ß, weil das a lang ist",
@@ -6179,7 +6179,7 @@
   },
   {
    "id": "da11",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **sehen**:\ner ___",
    "back": "er sieht → er **sah**",
@@ -6194,7 +6194,7 @@
   },
   {
    "id": "da12",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **kommen**:\ner ___",
    "back": "er kommt → er **kam**\nNicht verwechseln mit „kann“ (können)!",
@@ -6209,7 +6209,7 @@
   },
   {
    "id": "da13",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **schwimmen**:\ner ___",
    "back": "er schwimmt → er **schwamm**\nmm bleibt",
@@ -6224,7 +6224,7 @@
   },
   {
    "id": "da14",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **finden**:\ner ___",
    "back": "er findet → er **fand**",
@@ -6239,7 +6239,7 @@
   },
   {
    "id": "da15",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **rufen**:\ner ___",
    "back": "er ruft → er **rief**",
@@ -6254,7 +6254,7 @@
   },
   {
    "id": "da16",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **nehmen**:\ner ___",
    "back": "er nimmt → er **nahm**\nDas h bleibt.",
@@ -6269,7 +6269,7 @@
   },
   {
    "id": "da17",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **schlafen**:\ner ___",
    "back": "er schläft → er **schlief**",
@@ -6284,7 +6284,7 @@
   },
   {
    "id": "da18",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **sein**:\ner ___",
    "back": "er ist → er **war**",
@@ -6299,7 +6299,7 @@
   },
   {
    "id": "da19",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **spielen**:\ner ___",
    "back": "er spielt → er **spielte**\nregelmäßig: -te anhängen",
@@ -6314,7 +6314,7 @@
   },
   {
    "id": "da20",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **regnen**:\ner ___",
    "back": "es regnet → es **regnete**\nSchwingen: reg-ne-te. Erst g, dann n!",
@@ -6329,7 +6329,7 @@
   },
   {
    "id": "da21",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **lachen**:\ner ___",
    "back": "er lacht → er **lachte**",
@@ -6344,7 +6344,7 @@
   },
   {
    "id": "da22",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum (er/sie/es) von **kaufen**:\ner ___",
    "back": "er kauft → er **kaufte**",
@@ -6359,7 +6359,7 @@
   },
   {
    "id": "da23",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präteritum",
    "front": "Präteritum mit **wir** von **fahren**:\nwir ___",
    "back": "wir **fuhren**\nNicht „fahrten“! Unregelmäßige Verben bekommen kein -te.",
@@ -6374,7 +6374,7 @@
   },
   {
    "id": "da24",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präsens",
    "front": "Präsens (er/sie/es) von **springen**:\ner ___",
    "back": "**er springt**\nIn der er/sie/es-Form endet das Verb meist auf **-t**. „springe“ ist die ich-Form.",
@@ -6389,7 +6389,7 @@
   },
   {
    "id": "da25",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präsens",
    "front": "Präsens (er/sie/es) von **lachen**:\ner ___",
    "back": "**er lacht**\n„lache“ ist die ich-Form.",
@@ -6404,7 +6404,7 @@
   },
   {
    "id": "da26",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präsens",
    "front": "Präsens (er/sie/es) von **fahren**:\ner ___",
    "back": "**er fährt**\na wird ä, und das h bleibt.",
@@ -6419,7 +6419,7 @@
   },
   {
    "id": "da27",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präsens",
    "front": "Präsens (er/sie/es) von **laufen**:\ner ___",
    "back": "**er läuft**\nau wird äu.",
@@ -6434,7 +6434,7 @@
   },
   {
    "id": "da28",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präsens",
    "front": "Präsens (er/sie/es) von **lesen**:\ner ___",
    "back": "**er liest**\ne wird ie.",
@@ -6449,7 +6449,7 @@
   },
   {
    "id": "da29",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präsens",
    "front": "Präsens (er/sie/es) von **nehmen**:\ner ___",
    "back": "**er nimmt**\nAchtung: mm statt hm!",
@@ -6464,7 +6464,7 @@
   },
   {
    "id": "da30",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präsens",
    "front": "Präsens (er/sie/es) von **essen**:\ner ___",
    "back": "**er isst**",
@@ -6479,7 +6479,7 @@
   },
   {
    "id": "da31",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Präsens",
    "front": "Präsens (er/sie/es) von **regnen**:\ner ___",
    "back": "**es regnet**\nreg-net: erst g, dann n.",
@@ -6494,7 +6494,7 @@
   },
   {
    "id": "da32",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Zeitform",
    "front": "In der Arbeit steht: **„Bestimme die Zeitform.“** Was sollst du hinschreiben?",
    "back": "Den **Namen der Zeitform**: Präsens oder Präteritum.\nNicht die Grundform! Bei „Mia spielt …“ schreibst du **Präsens**, nicht „spielen“.",
@@ -6512,7 +6512,7 @@
   },
   {
    "id": "da33",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Zeitform",
    "front": "Welche Zeitform?\nMia **spielt** nach der Schule.",
    "back": "**Präsens**: Es passiert jetzt oder immer wieder.",
@@ -6530,7 +6530,7 @@
   },
   {
    "id": "da34",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Zeitform",
    "front": "Welche Zeitform?\nGestern **regnete** es den ganzen Tag.",
    "back": "**Präteritum**: Es ist schon vorbei. Typisch: -te (regnete).",
@@ -6548,7 +6548,7 @@
   },
   {
    "id": "da35",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Zeitform",
    "front": "Welche Zeitform?\nDie Kinder **sangen** im Chor.",
    "back": "**Präteritum**: sangen ist eine Vergangenheitsform von singen.",
@@ -6566,7 +6566,7 @@
   },
   {
    "id": "da36",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Zeitform",
    "front": "Welche Zeitform?\nEr **hat** einen Brief **geschrieben**.",
    "back": "**Perfekt**: zwei Teile, hat + geschrieben.\nPräteritum wäre: Er **schrieb** einen Brief.",
@@ -6584,7 +6584,7 @@
   },
   {
    "id": "da37",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Zeitform",
    "front": "Woran erkennst du das **Präteritum**?",
    "back": "Das Präteritum ist **ein einziges Wort**, ohne hat oder ist: er schrieb, sie ging, wir lachten.\nZwei Teile (hat geschrieben, ist gegangen) = Perfekt.",
@@ -6602,7 +6602,7 @@
   },
   {
    "id": "da38",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Zeitform",
    "front": "Was ist der **Infinitiv**?",
    "back": "Die **Grundform** des Verbs. Sie endet auf -en oder -n: spielen, fahren, lächeln.\nSo steht das Verb im Wörterbuch.",
@@ -6620,7 +6620,7 @@
   },
   {
    "id": "da39",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Zeitform",
    "front": "Warum ist **„wir fahrten“** falsch?",
    "back": "fahren ist **unregelmäßig**. Dann ändert sich der Vokal, und es kommt **kein -te** dazu: wir **fuhren**.",
@@ -6638,7 +6638,7 @@
   },
   {
    "id": "da40",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Umschreiben",
    "front": "Schreib den Satz im **Präteritum**:\nWir fahren mit dem Fahrrad zum See.",
    "back": "Wir fuhren mit dem Fahrrad zum See.",
@@ -6655,7 +6655,7 @@
   },
   {
    "id": "da41",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Umschreiben",
    "front": "Schreib den Satz im **Präteritum**:\nTim trinkt einen warmen Kakao.",
    "back": "Tim trank einen warmen Kakao.",
@@ -6672,7 +6672,7 @@
   },
   {
    "id": "da42",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Umschreiben",
    "front": "Schreib den Satz im **Präsens**:\nLena lief schnell nach Hause.",
    "back": "Lena läuft schnell nach Hause.",
@@ -6689,7 +6689,7 @@
   },
   {
    "id": "da43",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Umschreiben",
    "front": "Schreib den Satz im **Präsens**:\nDie Kinder halfen ihrer Lehrerin.",
    "back": "Die Kinder helfen ihrer Lehrerin.",
@@ -6706,7 +6706,7 @@
   },
   {
    "id": "da44",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Großschreibung",
    "front": "Groß oder klein? Schreib das Wort richtig:\nDas schnelle ___ (laufen) macht Lena großen Spaß.",
    "back": "**Laufen**, groß!\nVor dem Verb steht **das** (das schnelle Laufen). Dann ist es ein Nomen.",
@@ -6722,7 +6722,7 @@
   },
   {
    "id": "da45",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Großschreibung",
    "front": "Groß oder klein? Schreib das Wort richtig:\nAm Morgen ___ (trinkt) Tim einen Kakao.",
    "back": "**trinkt**, klein!\nEs ist ein Verb, und es steht nicht am Satzanfang.",
@@ -6738,7 +6738,7 @@
   },
   {
    "id": "da46",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Großschreibung",
    "front": "Groß oder klein? Schreib das Wort richtig:\n___ (beim) Schwimmen sah Tim einen Fisch.",
    "back": "**Beim**, groß, weil es am Satzanfang steht.\nUnd **Schwimmen** ist groß, weil „beim“ davor steht.",
@@ -6754,7 +6754,7 @@
   },
   {
    "id": "da47",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Großschreibung",
    "front": "Wann wird ein **Verb groß** geschrieben?",
    "back": "Wenn ein **Begleiter** davor steht: **das** Laufen, **beim** Schwimmen, **zum** Lesen.\nDann ist es ein Nomen geworden.",
@@ -6772,7 +6772,7 @@
   },
   {
    "id": "da48",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Rechtschreibung",
    "front": "Schreib richtig:\nTim trinkt ___ (g…rne) Kakao.",
    "back": "**gerne**: ohne h!\nSchwingen: ger-ne. Ein h hört man nicht.",
@@ -6788,7 +6788,7 @@
   },
   {
    "id": "da49",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Rechtschreibung",
    "front": "Schreib richtig:\nEs regnete den ___ (ganz) Tag.",
    "back": "den **ganzen** Tag\nder ganze Tag, den gan**zen** Tag: Die Endung muss passen.",
@@ -6803,7 +6803,7 @@
   },
   {
    "id": "da50",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Wortarten",
    "front": "Welche Wortart ist **mutig**?",
    "back": "**Adjektiv**: Es beschreibt, **wie** jemand ist.\nTest: der mutige Junge. Man kann es vor ein Nomen stellen.",
@@ -6820,7 +6820,7 @@
   },
   {
    "id": "da51",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Wortarten",
    "front": "Welche Wortart ist **klettern**?",
    "back": "**Verb**: Es sagt, was jemand **tut**.\nTest: ich klettere, er klettert.",
@@ -6837,7 +6837,7 @@
   },
   {
    "id": "da52",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Wortarten",
    "front": "Welche Wortart ist **Wolke**?",
    "back": "**Nomen**: Man kann **die** davorsetzen: die Wolke. Nomen schreibt man groß.",
@@ -6854,7 +6854,7 @@
   },
   {
    "id": "da53",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Wortarten",
    "front": "Welche Wortart ist **freundlich**?",
    "back": "**Adjektiv**: der freundliche Hund.",
@@ -6871,7 +6871,7 @@
   },
   {
    "id": "da54",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Hörverständnis",
    "front": "Hörverständnis: Was machst du **zuerst**, bevor der Text vorgelesen wird?",
    "back": "**Die Fragen lesen.** Dann weißt du, worauf du achten musst.\nBeim ersten Hören nur zuhören, beim zweiten Mal Stichworte machen.",
@@ -6889,7 +6889,7 @@
   },
   {
    "id": "da55",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Leseverständnis",
    "front": "Leseverständnis: Eine Frage beginnt mit **„Warum …?“**. Wie fängst du deine Antwort am besten an?",
    "back": "Mit **„…, weil …“** und einem ganzen Satz.\nZum Beispiel: „Man durfte dort fliegen, weil keine Häuser in der Nähe waren.“",
@@ -6907,7 +6907,7 @@
   },
   {
    "id": "da56",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Perfekt",
    "front": "Partizip II von **springen**:\ner ist ___",
    "back": "er ist **gesprungen**\nNicht „gesprung“! Unregelmäßige Verben enden im Partizip II auf **-en**.",
@@ -6922,7 +6922,7 @@
   },
   {
    "id": "da57",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Perfekt",
    "front": "Partizip II von **schreiben**:\ner hat ___",
    "back": "er hat **geschrieben**\nmit **ie**: geschr**ie**ben, wie schr**ie**b",
@@ -6937,7 +6937,7 @@
   },
   {
    "id": "da58",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Perfekt",
    "front": "Partizip II von **steigen**:\ner ist ___",
    "back": "er ist **gestiegen**\nmit **ie**: gest**ie**gen, wie st**ie**g",
@@ -6952,7 +6952,7 @@
   },
   {
    "id": "da59",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Perfekt",
    "front": "Partizip II von **trinken**:\ner hat ___",
    "back": "er hat **getrunken**",
@@ -6967,7 +6967,7 @@
   },
   {
    "id": "da60",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Perfekt",
    "front": "Partizip II von **laufen**:\ner ist ___",
    "back": "er ist **gelaufen**",
@@ -6982,7 +6982,7 @@
   },
   {
    "id": "da61",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Perfekt",
    "front": "Partizip II von **kaufen**:\ner hat ___",
    "back": "er hat **gekauft**\nregelmäßig: ge- … -t",
@@ -6997,7 +6997,7 @@
   },
   {
    "id": "da62",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Perfekt",
    "front": "haben oder sein?\nIch ___ nach Hause gelaufen.",
    "back": "Ich **bin** gelaufen.\nBei Bewegung (laufen, gehen, fahren, springen) nimmt man **sein**.",
@@ -7013,7 +7013,7 @@
   },
   {
    "id": "da63",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Perfekt",
    "front": "haben oder sein?\nWir ___ ein Eis gegessen.",
    "back": "Wir **haben** gegessen.\nKeine Bewegung → **haben**.",
@@ -7029,7 +7029,7 @@
   },
   {
    "id": "da64",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Plusquamperfekt",
    "front": "Was passt?\nNachdem wir gegessen ___, spielten wir Karten.",
    "back": "Nachdem wir gegessen **hatten**, …\nPlusquamperfekt = hatte/war + Partizip II. Es passierte **noch früher**.",
@@ -7046,7 +7046,7 @@
   },
   {
    "id": "da65",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Plusquamperfekt",
    "front": "Wie bildet man das **Plusquamperfekt**?",
    "back": "**hatte** oder **war** + Partizip II\nNachdem wir losgefahren **waren**, … · Nachdem er gegessen **hatte**, …\nSignalwort: **nachdem**",
@@ -7064,7 +7064,7 @@
   },
   {
    "id": "da66",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Zeitform",
    "front": "Welche Zeitform?\nNachdem es **geregnet hatte**, schien die Sonne.",
    "back": "**Plusquamperfekt**: hatte + geregnet",
@@ -7082,7 +7082,7 @@
   },
   {
    "id": "da67",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Zeitform",
    "front": "Ist **heute** ein Verb?",
    "back": "**Nein.** heute, früher, gestern, jetzt sind **Signalwörter**. Sie zeigen die Zeit an.\nVerben sind Tätigkeiten: spielen, gab, kämpften.",
@@ -7100,7 +7100,7 @@
   },
   {
    "id": "da68",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Aufgaben lesen",
    "front": "In der Aufgabe steht: **„Setze die Verben aus dem Kasten ein.“** Was machst du?",
    "back": "Ich nehme **nur** die Verben **aus dem Kasten** und passe die Form an den Satz an (z. B. treffen → trifft).\nKeine eigenen Wörter erfinden!",
@@ -7118,7 +7118,7 @@
   },
   {
    "id": "da69",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Rechtschreibung",
    "front": "Schreib richtig:\nEr ___ (haben, Präteritum) gute Karten.",
    "back": "Er **hatte** gute Karten.\nKurzes a → **tt**: hat-te",
@@ -7133,7 +7133,7 @@
   },
   {
    "id": "da70",
-   "subject": "Deutsch-Arbeit",
+   "subject": "Deutsch",
    "topic": "Rechtschreibung",
    "front": "Schreib richtig:\nDas Auto hatte eine ___ (P…e).",
    "back": "eine **Panne**\nKurzes a → **nn**: Pan-ne. Nomen groß!",
@@ -7144,6 +7144,1304 @@
     "strict": true,
     "exact": [
      "Panne"
+    ]
+   }
+  },
+  {
+   "id": "ea01",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Kopf** auf Englisch?",
+   "back": "**head**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "ea02",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Haare** auf Englisch?",
+   "back": "**hair**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "hair"
+    ]
+   }
+  },
+  {
+   "id": "ea03",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Auge** auf Englisch?",
+   "back": "**eye**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "eye"
+    ]
+   }
+  },
+  {
+   "id": "ea04",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Ohr** auf Englisch?",
+   "back": "**ear**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "ear"
+    ]
+   }
+  },
+  {
+   "id": "ea05",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Nase** auf Englisch?",
+   "back": "**nose**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "nose"
+    ]
+   }
+  },
+  {
+   "id": "ea06",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Mund** auf Englisch?",
+   "back": "**mouth**",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "mouth"
+    ]
+   }
+  },
+  {
+   "id": "ea07",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Zahn** auf Englisch?",
+   "back": "**tooth**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "tooth"
+    ]
+   }
+  },
+  {
+   "id": "ea08",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Zähne** auf Englisch?",
+   "back": "**teeth**\nMehrzahl: one tooth, two **teeth**",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "teeth"
+    ]
+   }
+  },
+  {
+   "id": "ea09",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Gesicht** auf Englisch?",
+   "back": "**face**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "face"
+    ]
+   }
+  },
+  {
+   "id": "ea10",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Hals** auf Englisch?",
+   "back": "**neck**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "neck"
+    ]
+   }
+  },
+  {
+   "id": "ea11",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Schulter** auf Englisch?",
+   "back": "**shoulder**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "shoulder"
+    ]
+   }
+  },
+  {
+   "id": "ea12",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Arm** auf Englisch?",
+   "back": "**arm**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "arm"
+    ]
+   }
+  },
+  {
+   "id": "ea13",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Hand** auf Englisch?",
+   "back": "**hand**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "hand"
+    ]
+   }
+  },
+  {
+   "id": "ea14",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Finger** auf Englisch?",
+   "back": "**finger**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "finger"
+    ]
+   }
+  },
+  {
+   "id": "ea15",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Bein** auf Englisch?",
+   "back": "**leg**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "leg"
+    ]
+   }
+  },
+  {
+   "id": "ea16",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Knie** auf Englisch?",
+   "back": "**knee**\nDas k spricht man nicht: **kn**ee",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "knee"
+    ]
+   }
+  },
+  {
+   "id": "ea17",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Fuß** auf Englisch?",
+   "back": "**foot**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "foot"
+    ]
+   }
+  },
+  {
+   "id": "ea18",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Füße** auf Englisch?",
+   "back": "**feet**\nMehrzahl: one foot, two **feet**",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "feet"
+    ]
+   }
+  },
+  {
+   "id": "ea19",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Zeh** auf Englisch?",
+   "back": "**toe**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "toe"
+    ]
+   }
+  },
+  {
+   "id": "ea20",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Rücken** auf Englisch?",
+   "back": "**back**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "back"
+    ]
+   }
+  },
+  {
+   "id": "ea21",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Bauch** auf Englisch?",
+   "back": "**tummy**\nauch: stomach",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "tummy",
+     "stomach",
+     "belly"
+    ]
+   }
+  },
+  {
+   "id": "ea22",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Frühstück** auf Englisch?",
+   "back": "**breakfast**\nbreak + fast: das Fasten brechen",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "breakfast"
+    ]
+   }
+  },
+  {
+   "id": "ea23",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Brot** auf Englisch?",
+   "back": "**bread**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "bread"
+    ]
+   }
+  },
+  {
+   "id": "ea24",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Butter** auf Englisch?",
+   "back": "**butter**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "butter"
+    ]
+   }
+  },
+  {
+   "id": "ea25",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Marmelade** auf Englisch?",
+   "back": "**jam**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "jam"
+    ]
+   }
+  },
+  {
+   "id": "ea26",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Honig** auf Englisch?",
+   "back": "**honey**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "honey"
+    ]
+   }
+  },
+  {
+   "id": "ea27",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Käse** auf Englisch?",
+   "back": "**cheese**",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "cheese"
+    ]
+   }
+  },
+  {
+   "id": "ea28",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Ei** auf Englisch?",
+   "back": "**egg**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "egg"
+    ]
+   }
+  },
+  {
+   "id": "ea29",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Milch** auf Englisch?",
+   "back": "**milk**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "milk"
+    ]
+   }
+  },
+  {
+   "id": "ea30",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Saft** auf Englisch?",
+   "back": "**juice**",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "juice"
+    ]
+   }
+  },
+  {
+   "id": "ea31",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Orangensaft** auf Englisch?",
+   "back": "**orange juice**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "orange juice"
+    ]
+   }
+  },
+  {
+   "id": "ea32",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Tee** auf Englisch?",
+   "back": "**tea**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "tea"
+    ]
+   }
+  },
+  {
+   "id": "ea33",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Toast** auf Englisch?",
+   "back": "**toast**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "toast"
+    ]
+   }
+  },
+  {
+   "id": "ea34",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Würstchen** auf Englisch?",
+   "back": "**sausage**",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "sausage"
+    ]
+   }
+  },
+  {
+   "id": "ea35",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Apfel** auf Englisch?",
+   "back": "**apple**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "apple"
+    ]
+   }
+  },
+  {
+   "id": "ea36",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Banane** auf Englisch?",
+   "back": "**banana**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "banana"
+    ]
+   }
+  },
+  {
+   "id": "ea37",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Joghurt** auf Englisch?",
+   "back": "**yoghurt**\nauch: yogurt",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "yoghurt",
+     "yogurt"
+    ]
+   }
+  },
+  {
+   "id": "ea38",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Wasser** auf Englisch?",
+   "back": "**water**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "water"
+    ]
+   }
+  },
+  {
+   "id": "ea39",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Brötchen** auf Englisch?",
+   "back": "**roll**\nauch: bread roll",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "roll",
+     "bread roll"
+    ]
+   }
+  },
+  {
+   "id": "ea40",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Cornflakes / Müsli** auf Englisch?",
+   "back": "**cereal**\nauch: cornflakes, muesli",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "cereal",
+     "cereals",
+     "cornflakes",
+     "muesli"
+    ]
+   }
+  },
+  {
+   "id": "ea41",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Kakao** auf Englisch?",
+   "back": "**hot chocolate**\nauch: cocoa",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "hot chocolate",
+     "cocoa"
+    ]
+   }
+  },
+  {
+   "id": "ea42",
+   "subject": "Englisch-Arbeit",
+   "topic": "Personalpronomen",
+   "front": "Ersetze durch ein Pronomen:\n**Tom** → ___",
+   "back": "**he**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "he"
+    ]
+   }
+  },
+  {
+   "id": "ea43",
+   "subject": "Englisch-Arbeit",
+   "topic": "Personalpronomen",
+   "front": "Ersetze durch ein Pronomen:\n**Lisa** → ___",
+   "back": "**she**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "she"
+    ]
+   }
+  },
+  {
+   "id": "ea44",
+   "subject": "Englisch-Arbeit",
+   "topic": "Personalpronomen",
+   "front": "Ersetze durch ein Pronomen:\n**the dog** → ___",
+   "back": "**it**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "it"
+    ]
+   }
+  },
+  {
+   "id": "ea45",
+   "subject": "Englisch-Arbeit",
+   "topic": "Personalpronomen",
+   "front": "Ersetze durch ein Pronomen:\n**Tom and I** → ___",
+   "back": "**we**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "we"
+    ]
+   }
+  },
+  {
+   "id": "ea46",
+   "subject": "Englisch-Arbeit",
+   "topic": "Personalpronomen",
+   "front": "Ersetze durch ein Pronomen:\n**Mia and Ben** → ___",
+   "back": "**they**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "they"
+    ]
+   }
+  },
+  {
+   "id": "ea47",
+   "subject": "Englisch-Arbeit",
+   "topic": "Personalpronomen",
+   "front": "Ersetze durch ein Pronomen:\n**my mum** → ___",
+   "back": "**she**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "she"
+    ]
+   }
+  },
+  {
+   "id": "ea48",
+   "subject": "Englisch-Arbeit",
+   "topic": "Personalpronomen",
+   "front": "Ersetze durch ein Pronomen:\n**the apple** → ___",
+   "back": "**it**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "it"
+    ]
+   }
+  },
+  {
+   "id": "ea49",
+   "subject": "Englisch-Arbeit",
+   "topic": "Personalpronomen",
+   "front": "Welche Pronomen gibt es im Englischen?",
+   "back": "**I, you, he, she, it, we, you, they**\n„you“ heißt du **und** ihr.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "choice": [
+     "I, you, he, she, it, we, you, they",
+     "I, du, he, she, it, we, ihr, they",
+     "I, you, him, her, it, we, you, them",
+     "me, you, he, she, it, us, you, they"
+    ]
+   }
+  },
+  {
+   "id": "ea50",
+   "subject": "Englisch-Arbeit",
+   "topic": "be",
+   "front": "am, is oder are?\nI ___ eleven years old.",
+   "back": "I **am** eleven years old.\nI → am · he/she/it → is · we/you/they → are",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "am"
+    ]
+   }
+  },
+  {
+   "id": "ea51",
+   "subject": "Englisch-Arbeit",
+   "topic": "be",
+   "front": "am, is oder are?\nShe ___ my sister.",
+   "back": "She **is** my sister.\nI → am · he/she/it → is · we/you/they → are",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "is"
+    ]
+   }
+  },
+  {
+   "id": "ea52",
+   "subject": "Englisch-Arbeit",
+   "topic": "be",
+   "front": "am, is oder are?\nWe ___ friends.",
+   "back": "We **are** friends.\nI → am · he/she/it → is · we/you/they → are",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "are"
+    ]
+   }
+  },
+  {
+   "id": "ea53",
+   "subject": "Englisch-Arbeit",
+   "topic": "be",
+   "front": "am, is oder are?\nThey ___ in the kitchen.",
+   "back": "They **are** in the kitchen.\nI → am · he/she/it → is · we/you/they → are",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "are"
+    ]
+   }
+  },
+  {
+   "id": "ea54",
+   "subject": "Englisch-Arbeit",
+   "topic": "be",
+   "front": "am, is oder are?\nIt ___ a cat.",
+   "back": "It **is** a cat.\nI → am · he/she/it → is · we/you/they → are",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "is"
+    ]
+   }
+  },
+  {
+   "id": "ea55",
+   "subject": "Englisch-Arbeit",
+   "topic": "be",
+   "front": "am, is oder are?\nYou ___ very nice.",
+   "back": "You **are** very nice.\nI → am · he/she/it → is · we/you/they → are",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "are"
+    ]
+   }
+  },
+  {
+   "id": "ea56",
+   "subject": "Englisch-Arbeit",
+   "topic": "be",
+   "front": "Verneine mit **not**:\nHe ___ (be + not) at school.",
+   "back": "He **isn't** at school. / He **is not** at school.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "raw": true,
+    "exact": [
+     "isn't",
+     "is not"
+    ]
+   }
+  },
+  {
+   "id": "ea57",
+   "subject": "Englisch-Arbeit",
+   "topic": "be",
+   "front": "Frage:\n___ you hungry?",
+   "back": "**Are** you hungry? – Yes, I am. / No, I'm not.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "Are"
+    ]
+   }
+  },
+  {
+   "id": "ea58",
+   "subject": "Englisch-Arbeit",
+   "topic": "have got",
+   "front": "have got oder has got?\nShe ___ got a little brother.",
+   "back": "She **has** got …\nhe/she/it → **has got**",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "has"
+    ]
+   }
+  },
+  {
+   "id": "ea59",
+   "subject": "Englisch-Arbeit",
+   "topic": "have got",
+   "front": "have got oder has got?\nWe ___ got a big garden.",
+   "back": "We **have** got …\nNicht „we has got“! Nur he/she/it → has.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "have"
+    ]
+   }
+  },
+  {
+   "id": "ea60",
+   "subject": "Englisch-Arbeit",
+   "topic": "have got",
+   "front": "Verneine:\nTom ___ (has got + not) a dog.",
+   "back": "Tom **hasn't got** a dog.\nDas **got** nicht vergessen!",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "raw": true,
+    "exact": [
+     "hasn't got",
+     "has not got"
+    ]
+   }
+  },
+  {
+   "id": "ea61",
+   "subject": "Englisch-Arbeit",
+   "topic": "have got",
+   "front": "Frage bauen:\n___ you got a pen?",
+   "back": "**Have** you got a pen?\nHave/Has steht vorne, **got** bleibt hinter dem Wer.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "Have"
+    ]
+   }
+  },
+  {
+   "id": "ea62",
+   "subject": "Englisch-Arbeit",
+   "topic": "have got",
+   "front": "Kurzantwort:\nHas Lisa got a cat? – Yes, ___ ___.",
+   "back": "Yes, **she has**.\nIn der Kurzantwort **ohne** got.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "raw": true,
+    "exact": [
+     "she has"
+    ]
+   }
+  },
+  {
+   "id": "ea63",
+   "subject": "Englisch-Arbeit",
+   "topic": "there is/are",
+   "front": "is oder are?\nThere ___ an apple on the table.",
+   "back": "There **is** an apple …\nEins → there **is**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "is"
+    ]
+   }
+  },
+  {
+   "id": "ea64",
+   "subject": "Englisch-Arbeit",
+   "topic": "there is/are",
+   "front": "is oder are?\nThere ___ three eggs in the box.",
+   "back": "There **are** three eggs …\nMehrere → there **are**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "are"
+    ]
+   }
+  },
+  {
+   "id": "ea65",
+   "subject": "Englisch-Arbeit",
+   "topic": "there is/are",
+   "front": "is oder are?\nThere ___ two bananas and an apple.",
+   "back": "There **are** two bananas …\nDas Erste, was kommt, zählt: two bananas → are",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "are"
+    ]
+   }
+  },
+  {
+   "id": "ea66",
+   "subject": "Englisch-Arbeit",
+   "topic": "there is/are",
+   "front": "Wann sagst du **there is**, wann **there are**?",
+   "back": "**there is** + eine Sache (there is a cat)\n**there are** + mehrere Sachen (there are two cats)",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "choice": [
+     "there is bei einer Sache, there are bei mehreren",
+     "there is bei mehreren, there are bei einer Sache",
+     "Das ist egal",
+     "there are nur bei Menschen"
+    ]
+   }
+  },
+  {
+   "id": "ea67",
+   "subject": "Englisch-Arbeit",
+   "topic": "my, your, his …",
+   "front": "**I** → ___ book",
+   "back": "**my** book",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "my"
+    ]
+   }
+  },
+  {
+   "id": "ea68",
+   "subject": "Englisch-Arbeit",
+   "topic": "my, your, his …",
+   "front": "**you** → ___ book",
+   "back": "**your** book",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "your"
+    ]
+   }
+  },
+  {
+   "id": "ea69",
+   "subject": "Englisch-Arbeit",
+   "topic": "my, your, his …",
+   "front": "**he** → ___ book",
+   "back": "**his** book",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "his"
+    ]
+   }
+  },
+  {
+   "id": "ea70",
+   "subject": "Englisch-Arbeit",
+   "topic": "my, your, his …",
+   "front": "**she** → ___ book",
+   "back": "**her** book",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "her"
+    ]
+   }
+  },
+  {
+   "id": "ea71",
+   "subject": "Englisch-Arbeit",
+   "topic": "my, your, his …",
+   "front": "**it** → ___ book",
+   "back": "**its** book\nOhne Apostroph! **it's** heißt „it is“.",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "raw": true,
+    "exact": [
+     "its"
+    ]
+   }
+  },
+  {
+   "id": "ea72",
+   "subject": "Englisch-Arbeit",
+   "topic": "my, your, his …",
+   "front": "**we** → ___ book",
+   "back": "**our** book",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "our"
+    ]
+   }
+  },
+  {
+   "id": "ea73",
+   "subject": "Englisch-Arbeit",
+   "topic": "my, your, his …",
+   "front": "**they** → ___ book",
+   "back": "**their** book",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "their"
+    ]
+   }
+  },
+  {
+   "id": "ea74",
+   "subject": "Englisch-Arbeit",
+   "topic": "my, your, his …",
+   "front": "Lisa has got a cat. ___ cat is black.",
+   "back": "**Her** cat is black.\nLisa ist ein Mädchen → **her**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "Her"
+    ]
+   }
+  },
+  {
+   "id": "ea75",
+   "subject": "Englisch-Arbeit",
+   "topic": "my, your, his …",
+   "front": "Tom has got a bike. ___ bike is new.",
+   "back": "**His** bike is new.\nTom ist ein Junge → **his**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "His"
+    ]
+   }
+  },
+  {
+   "id": "ea76",
+   "subject": "Englisch-Arbeit",
+   "topic": "my, your, his …",
+   "front": "Mia and Ben have got a dog. ___ dog is old.",
+   "back": "**Their** dog is old.\nMehrere Personen → **their**",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "Their"
+    ]
+   }
+  },
+  {
+   "id": "ea77",
+   "subject": "Englisch-Arbeit",
+   "topic": "a / an",
+   "front": "a oder an?\n___ egg",
+   "back": "**an egg**\nDas Wort fängt mit einem Vokal-Laut an (a, e, i, o, u) → **an**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "an"
+    ]
+   }
+  },
+  {
+   "id": "ea78",
+   "subject": "Englisch-Arbeit",
+   "topic": "a / an",
+   "front": "a oder an?\n___ banana",
+   "back": "**a banana**\nDas Wort fängt mit einem Konsonanten an → **a**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "a"
+    ]
+   }
+  },
+  {
+   "id": "ea79",
+   "subject": "Englisch-Arbeit",
+   "topic": "a / an",
+   "front": "a oder an?\n___ apple",
+   "back": "**an apple**\nDas Wort fängt mit einem Vokal-Laut an (a, e, i, o, u) → **an**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "an"
+    ]
+   }
+  },
+  {
+   "id": "ea80",
+   "subject": "Englisch-Arbeit",
+   "topic": "a / an",
+   "front": "a oder an?\n___ orange",
+   "back": "**an orange**\nDas Wort fängt mit einem Vokal-Laut an (a, e, i, o, u) → **an**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "an"
+    ]
+   }
+  },
+  {
+   "id": "ea81",
+   "subject": "Englisch-Arbeit",
+   "topic": "a / an",
+   "front": "a oder an?\n___ sausage",
+   "back": "**a sausage**\nDas Wort fängt mit einem Konsonanten an → **a**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "a"
+    ]
+   }
+  },
+  {
+   "id": "ea82",
+   "subject": "Englisch-Arbeit",
+   "topic": "a / an",
+   "front": "a oder an?\n___ eye",
+   "back": "**an eye**\nDas Wort fängt mit einem Vokal-Laut an (a, e, i, o, u) → **an**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "an"
+    ]
+   }
+  },
+  {
+   "id": "ea83",
+   "subject": "Englisch-Arbeit",
+   "topic": "a / an",
+   "front": "a oder an?\n___ ear",
+   "back": "**an ear**\nDas Wort fängt mit einem Vokal-Laut an (a, e, i, o, u) → **an**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "an"
+    ]
+   }
+  },
+  {
+   "id": "ea84",
+   "subject": "Englisch-Arbeit",
+   "topic": "a / an",
+   "front": "a oder an?\n___ nose",
+   "back": "**a nose**\nDas Wort fängt mit einem Konsonanten an → **a**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "exact": [
+     "a"
+    ]
+   }
+  },
+  {
+   "id": "ea85",
+   "subject": "Englisch-Arbeit",
+   "topic": "a / an",
+   "front": "Wann sagst du **an** statt a?",
+   "back": "Wenn das nächste Wort mit einem **Vokal-Laut** anfängt: an apple, an egg, an orange, an ear.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "choice": [
+     "Wenn das nächste Wort mit a, e, i, o, u anfängt",
+     "Bei allen Nomen in der Mehrzahl",
+     "Bei Essen und Trinken",
+     "Wenn das Wort lang ist"
     ]
    }
   }
