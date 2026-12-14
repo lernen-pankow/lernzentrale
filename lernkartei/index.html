@@ -302,8 +302,12 @@ footer { font-size: 13px; color: var(--muted); text-align: center; }
   let confirmImport = null;
   let view = "home";
   let session = null;
-  let filter = "Alle";
-  try { filter = localStorage.getItem("lk-filter") || "Alle"; } catch (e) {}
+  // Ausgewählte Fächer (mehrere möglich); leer = alle Fächer
+  let picked = new Set();
+  try {
+    const v = localStorage.getItem("lk-filter");
+    if (v && v !== "Alle") picked = new Set(v.startsWith("[") ? JSON.parse(v) : [v]);
+  } catch (e) {}
 
   // ---------- helpers ----------
   const pad = n => String(n).padStart(2, "0");
@@ -327,7 +331,7 @@ footer { font-size: 13px; color: var(--muted); text-align: center; }
   const dayDoc = d => store.days.get(d) || { date: d, reviewed: 0, right: 0, wrong: 0, goalHit: false, results: {} };
   const boxOf = id => { const p = store.progress.get(id); return p && p.box ? p.box : 0; };
   function isDue(id) { const p = store.progress.get(id); return !p || !p.due || p.due <= today(); }
-  const matches = c => filter === "Alle" || c.subject === filter;
+  const matches = c => !picked.size || picked.has(c.subject);
   function filteredCards() { return [...store.cards.values()].filter(matches); }
 
   function toast(msg) {
@@ -366,6 +370,9 @@ footer { font-size: 13px; color: var(--muted); text-align: center; }
       if (!res.ok) throw new Error(res.status);
       const j = await res.json();
       store.cards = new Map((j.cards || []).map(c => [c.id, c]));
+      // Fächer, die es nicht mehr gibt (z. B. nach einer Klassenarbeit), aus der Auswahl nehmen
+      const subj = new Set([...store.cards.values()].map(c => c.subject));
+      picked = new Set([...picked].filter(s => subj.has(s)));
       loaded.cards = true;
       netNote = "";
     } catch (e) {
@@ -1024,11 +1031,11 @@ footer { font-size: 13px; color: var(--muted); text-align: center; }
         '<div class="start-body">Für heute ist nichts mehr fällig. Super!<br>Willst du trotzdem eine Runde üben?</div></button></div>';
     }
 
-    // subject chips
+    // subject chips (mehrere Fächer gleichzeitig möglich)
     const subjects = [...new Set([...store.cards.values()].map(c => c.subject))].sort();
-    h += '<div class="chips" role="group" aria-label="Fach auswählen">' +
-      ['Alle'].concat(subjects).map(s => '<button class="chip" data-subj="' + esc(s) + '" aria-pressed="' + (filter === s) + '" style="--c:' + (s === "Alle" ? "var(--muted)" : colorOf(s)) + '"><span class="sw"></span>' + esc(s) + ' <span class="muted num">' + (s === "Alle" ? store.cards.size : [...store.cards.values()].filter(c => c.subject === s).length) + '</span></button>').join("") +
-      '</div>';
+    h += '<div class="chips" role="group" aria-label="Fächer auswählen">' +
+      ['Alle'].concat(subjects).map(s => '<button class="chip" data-subj="' + esc(s) + '" aria-pressed="' + (s === "Alle" ? !picked.size : picked.has(s)) + '" style="--c:' + (s === "Alle" ? "var(--muted)" : colorOf(s)) + '"><span class="sw"></span>' + esc(s) + ' <span class="muted num">' + (s === "Alle" ? store.cards.size : [...store.cards.values()].filter(c => c.subject === s).length) + '</span></button>').join("") +
+      '</div><p class="muted" style="margin:-4px 0 0;font-size:13px">Tipp: Du kannst mehrere Fächer antippen.</p>';
 
     // Karteikasten
     const counts = [0, 0, 0, 0, 0, 0];
@@ -1106,8 +1113,11 @@ footer { font-size: 13px; color: var(--muted); text-align: center; }
     const sb = document.getElementById("start"); if (sb) sb.onclick = () => startRound("due");
     const fb = document.getElementById("free"); if (fb) fb.onclick = () => startRound("free");
     app.querySelectorAll(".chip").forEach(b => b.onclick = () => {
-      filter = b.dataset.subj;
-      try { localStorage.setItem("lk-filter", filter); } catch (e) {}
+      const s = b.dataset.subj;
+      if (s === "Alle") picked.clear();
+      else if (picked.has(s)) picked.delete(s);
+      else picked.add(s);
+      try { localStorage.setItem("lk-filter", JSON.stringify([...picked])); } catch (e) {}
       renderHome();
     });
   }

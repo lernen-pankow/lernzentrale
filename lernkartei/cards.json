@@ -8444,6 +8444,312 @@
      "Wenn das Wort lang ist"
     ]
    }
+  },
+  {
+   "id": "ea86",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **head** auf Deutsch?",
+   "back": "**der Kopf**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Kopf",
+     "der Kopf"
+    ]
+   }
+  },
+  {
+   "id": "ea87",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **hair** auf Deutsch?",
+   "back": "**die Haare**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Haare",
+     "die Haare"
+    ]
+   }
+  },
+  {
+   "id": "ea88",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **eye** auf Deutsch?",
+   "back": "**das Auge**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Auge",
+     "das Auge"
+    ]
+   }
+  },
+  {
+   "id": "ea89",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **ear** auf Deutsch?",
+   "back": "**das Ohr**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Ohr",
+     "das Ohr"
+    ]
+   }
+  },
+  {
+   "id": "ea90",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **nose** auf Deutsch?",
+   "back": "**die Nase**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Nase",
+     "die Nase"
+    ]
+   }
+  },
+  {
+   "id": "ea91",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **mouth** auf Deutsch?",
+   "back": "**der Mund**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Mund",
+     "der Mund"
+    ]
+   }
+  },
+  {
+   "id": "ea92",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **teeth** auf Deutsch?",
+   "back": "**die Zähne**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Zähne",
+     "die Zähne"
+    ]
+   }
+  },
+  {
+   "id": "ea93",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **knee** auf Deutsch?",
+   "back": "**das Knie**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Knie",
+     "das Knie"
+    ]
+   }
+  },
+  {
+   "id": "ea94",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **feet** auf Deutsch?",
+   "back": "**die Füße**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Füße",
+     "die Füße"
+    ]
+   }
+  },
+  {
+   "id": "ea95",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **shoulder** auf Deutsch?",
+   "back": "**die Schulter**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Schulter",
+     "die Schulter"
+    ]
+   }
+  },
+  {
+   "id": "ea96",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **breakfast** auf Deutsch?",
+   "back": "**das Frühstück**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Frühstück",
+     "das Frühstück"
+    ]
+   }
+  },
+  {
+   "id": "ea97",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **cheese** auf Deutsch?",
+   "back": "**der Käse**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Käse",
+     "der Käse"
+    ]
+   }
+  },
+  {
+   "id": "ea98",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **jam** auf Deutsch?",
+   "back": "**die Marmelade**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Marmelade",
+     "die Marmelade"
+    ]
+   }
+  },
+  {
+   "id": "ea99",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **honey** auf Deutsch?",
+   "back": "**der Honig**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Honig",
+     "der Honig"
+    ]
+   }
+  },
+  {
+   "id": "ea100",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **bread** auf Deutsch?",
+   "back": "**das Brot**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Brot",
+     "das Brot"
+    ]
+   }
+  },
+  {
+   "id": "ea101",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **sausage** auf Deutsch?",
+   "back": "**das Würstchen**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Würstchen",
+     "das Würstchen"
+    ]
+   }
+  },
+  {
+   "id": "ea102",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **juice** auf Deutsch?",
+   "back": "**der Saft**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Saft",
+     "der Saft"
+    ]
+   }
+  },
+  {
+   "id": "ea103",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **egg** auf Deutsch?",
+   "back": "**das Ei**\nNomen schreibt man im Deutschen groß.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026",
+   "added": "2026-12-14",
+   "answer": {
+    "strict": true,
+    "exact": [
+     "Ei",
+     "das Ei"
+    ]
+   }
   }
  ]
 }

@@ -152,7 +152,7 @@ td.n { text-align: right; }
     <div class="hint" id="bossHint"></div>
   </form>
 
-  <p class="help" id="help">Tippe das Monster an, dessen Wort richtig geschrieben ist. Oder drück die Taste der Reihe: <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd>. <kbd>Esc</kbd> pausiert.</p>
+  <p class="help" id="help">Tippe das Monster mit dem richtigen Wort an. Oder drück die Taste der Reihe: <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd>. <kbd>Esc</kbd> pausiert.</p>
 </div>
 
 <!-- Start -->
@@ -161,9 +161,9 @@ td.n { text-align: right; }
     <h1>Mana-Turm</h1>
     <p>Monster ziehen auf deinen Zauberturm zu. Jedes trägt ein Wort, aber <b>nur eins ist richtig geschrieben</b>. Triff das richtige, bevor es den Turm erreicht. Die anderen sind Trugbilder.</p>
     <p class="muted">Jede dritte Welle kommt ein Golem. Den besiegst du nur, wenn du das Wort selbst richtig eintippst.</p>
+    <p class="muted" style="margin:0">Tippe an, was du üben willst. <b>Mehrere gehen auch.</b></p>
     <p class="grp">Englisch</p>
     <div class="row" role="group" aria-label="Englisch üben">
-      <button class="choice" data-mode="mix" aria-pressed="true"><b>Alles</b><span>Zahlen und Farben</span></button>
       <button class="choice" data-mode="num" aria-pressed="false"><b>Zahlen 0–20</b><span>mit Rechenaufgaben</span></button>
       <button class="choice" data-mode="col" aria-pressed="false"><b>Farben</b><span>black, blue, green …</span></button>
       <button class="choice" data-mode="body" aria-pressed="false"><b>Körper</b><span>head, teeth, knee …</span></button>
@@ -174,7 +174,13 @@ td.n { text-align: right; }
       <button class="choice" data-mode="dw" aria-pressed="false"><b>Rechtschreibung</b><span>gerne, hatte, Panne …</span></button>
       <button class="choice" data-mode="dv" aria-pressed="false"><b>Verbformen</b><span>fuhr, gesprungen …</span></button>
     </div>
-    <label class="toggle"><input type="checkbox" id="listenIn"> Hör-Modus: Das Wort wird nur vorgelesen (schwerer, nicht bei Verbformen)</label>
+    <p class="grp">Richtung bei Englisch</p>
+    <div class="row" role="group" aria-label="Richtung">
+      <button class="choice" data-dir="de-en" aria-pressed="true"><b>Deutsch → Englisch</b><span>Kopf → triff head</span></button>
+      <button class="choice" data-dir="en-de" aria-pressed="false"><b>Englisch → Deutsch</b><span>head → triff Kopf</span></button>
+      <button class="choice" data-dir="dik" aria-pressed="false"><b>Englisch-Diktat</b><span>hör head, triff die Schreibweise</span></button>
+    </div>
+    <label class="toggle"><input type="checkbox" id="listenIn"> Hör-Modus: Die Aufgabe wird nur vorgelesen (schwerer, nicht bei Verbformen)</label>
     <div class="row">
       <button class="primary" id="startBtn">Turm verteidigen</button>
       <button class="secondary" id="parentsBtn">Für Eltern</button>
@@ -361,11 +367,15 @@ td.n { text-align: right; }
 
   // ---------- Speicher (nur dieses Gerät) ----------
   const KEY = "manaturm-v1";
-  const save = { stats: {}, gems: 0, up: { speed: 0, frost: 0, shield: 0, owl: 0 }, best: 0, mode: "mix", listen: false, sound: true };
+  const save = { stats: {}, gems: 0, up: { speed: 0, frost: 0, shield: 0, owl: 0 }, best: 0, modes: ["num", "col"], dir: "de-en", listen: false, sound: true };
   try {
     const s = JSON.parse(localStorage.getItem(KEY) || "null");
     if (s) { Object.assign(save, s); save.up = Object.assign({ speed: 0, frost: 0, shield: 0, owl: 0 }, s.up || {}); save.stats = s.stats || {}; }
   } catch (e) {}
+  // ältere Spielstände hatten nur eine Kategorie (mode)
+  if (save.mode) { save.modes = save.mode !== "mix" ? [save.mode] : ["num", "col"]; delete save.mode; }
+  if (!Array.isArray(save.modes) || !save.modes.length) save.modes = ["num", "col"];
+  if (!["de-en", "en-de", "dik"].includes(save.dir)) save.dir = "de-en";
   function persist() { try { localStorage.setItem(KEY, JSON.stringify(save)); } catch (e) {} }
   function stat(item, ok) {
     const s = save.stats[item.id] || (save.stats[item.id] = { r: 0, f: 0 });
@@ -416,9 +426,32 @@ td.n { text-align: right; }
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const reduced = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  function pool() { return ITEMS.filter(it => save.mode === "mix" ? it.kind === "num" || it.kind === "col" : it.kind === save.mode); }
-  // Hör-Modus gibt es bei Verbformen nicht: Dort muss man die Aufgabe sehen
-  const listening = () => save.listen && save.mode !== "dv";
+  function pool() { return ITEMS.filter(it => save.modes.includes(it.kind)); }
+  // deutsches Wort zu einem englischen Eintrag (Zahlen als Ziffern)
+  const deWord = it => it.kind === "num" ? String(it.n) : it.de;
+  // Wird die Aufgabe nur vorgelesen? Bei Verbformen nie, beim Diktat immer.
+  const hearing = p => p.dir === "dik" || (save.listen && p.item.kind !== "dv");
+  // Was oben steht bzw. vorgelesen wird, was richtig ist und welche Trugbilder mitlaufen
+  function setup(p) {
+    const it = p.item, en = !isDe(it);
+    p.dir = en ? save.dir : "de";
+    if (p.dir === "en-de") {
+      p.ans = deWord(it); p.ansLang = "de-DE";
+      const others = [...new Set(ITEMS.filter(x => x.kind === it.kind && x !== it).map(deWord))].filter(w => w !== p.ans);
+      p.decoys = shuffle(others).slice(0, 3);
+      p.cue = { text: it.word, lang: "en-GB" };
+    } else {
+      p.ans = it.word; p.ansLang = it.lang; p.decoys = it.decoys;
+      p.cue = p.dir === "dik" ? { text: it.word, lang: "en-GB" }
+        : it.kind === "dw" ? { text: it.say, lang: "de-DE" }
+        : en ? { text: deWord(it), lang: "de-DE" } : { text: it.say || it.word, lang: it.lang };
+    }
+    p.hear = hearing(p);
+    return p;
+  }
+  const sayCue = p => say(p.cue.text, p.cue.lang);
+  // Nach einem Treffer: englische Wörter immer englisch aussprechen, Verbformen als „er fuhr“
+  const sayAnswer = p => isDe(p.item) ? speak(p.item, p.item.kind === "dv") : say(p.item.word, "en-GB");
   function weight(it) {
     const s = save.stats[it.id] || { r: 0, f: 0 };
     return Math.max(0.4, 1 + (SHAKY.has(it.id) || it.shaky ? 1.5 : 0) + s.f * 1.5 - Math.min(s.r, 6) * 0.25);
@@ -430,9 +463,9 @@ td.n { text-align: right; }
     return list[list.length - 1];
   }
   function makePrompt(item, wave) {
-    const p = { item, misses: 0, arith: null, logged: false };
-    // Ab Welle 2 kommen auch Rechenaufgaben wie im Arbeitsblatt (seven + eight)
-    if (item.kind === "num" && wave >= 2 && Math.random() < 0.35) {
+    const p = setup({ item, misses: 0, arith: null, logged: false });
+    // Ab Welle 2 kommen auch Rechenaufgaben wie im Arbeitsblatt (seven + eight), nur wenn die Zahl zu sehen ist
+    if (item.kind === "num" && p.dir === "de-en" && !p.hear && wave >= 2 && Math.random() < 0.35) {
       const n = item.n;
       if (n >= 2 && (n > 15 || Math.random() < 0.5)) { const a = 1 + rand(n - 1); p.arith = BY_N[a] + " + " + BY_N[n - a]; }
       else if (n < 20) { const a = n + 1 + rand(20 - n); p.arith = BY_N[a] + " − " + BY_N[a - n]; }
@@ -494,11 +527,11 @@ td.n { text-align: right; }
     G.cur.misses = 0;
     spawnGroup(G.cur);
     setPrompt(G.cur);
-    if (listening()) speak(G.cur.item, true);
+    if (G.cur.hear) sayCue(G.cur);
   }
   function spawnGroup(p) {
-    const nDecoys = Math.min(p.item.decoys.length, G.wave <= 1 ? 2 : 3);
-    const words = shuffle([{ word: p.item.word, correct: true }].concat(shuffle(p.item.decoys.slice()).slice(0, nDecoys).map(w => ({ word: w, correct: false }))));
+    const nDecoys = Math.min(p.decoys.length, G.wave <= 1 ? 2 : 3);
+    const words = shuffle([{ word: p.ans, correct: true }].concat(shuffle(p.decoys.slice()).slice(0, nDecoys).map(w => ({ word: w, correct: false }))));
     const rows = shuffle([0, 1, 2, 3]);
     const speed = (LW - TOWER_X) / crossTime();
     words.forEach((w, i) => {
@@ -533,8 +566,8 @@ td.n { text-align: right; }
     save.gems += first ? 2 : 1; persist();
     e.dying = 0.01;
     burst(e.x, ROW_Y[e.row] - 30, "#63e3d2", reduced ? 8 : 24);
-    float(e.x, ROW_Y[e.row] - 100, (first ? "+2 ◆  " : "+1 ◆  ") + p.item.word, "#78e08f");
-    speak(p.item, p.item.kind === "dv");
+    float(e.x, ROW_Y[e.row] - 100, (first ? "+2 ◆  " : "+1 ◆  ") + p.ans, "#78e08f");
+    sayAnswer(p);
     dissolveGroup(p, e);
     G.cur = null;
     setPrompt(p, true);
@@ -560,7 +593,7 @@ td.n { text-align: right; }
     G.hearts--;
     G.shake = reduced ? 0 : 0.35;
     burst(TOWER_X, ROW_Y[e.row] - 30, "#ff7272", reduced ? 6 : 20);
-    float(TOWER_X + 30, ROW_Y[e.row] - 110, "Richtig wäre: " + p.item.word, "#f4c652", 2.6);
+    float(TOWER_X + 30, ROW_Y[e.row] - 110, "Richtig wäre: " + p.ans, "#f4c652", 2.6);
     dissolveGroup(p, e);
     G.cur = null;
     setPrompt(p, true);
@@ -599,11 +632,12 @@ td.n { text-align: right; }
   function nextBossWord() {
     const b = G.boss;
     b.item = bossItem(); b.used.push(b.item); b.tries = 0;
+    b.p = setup({ item: b.item, arith: null });
     $("bossIn").value = "";
     $("bossHint").textContent = "";
-    $("bossLabel").textContent = isDe(b.item) ? "Golem! Schreib das richtige Wort:" : "Golem! Schreib das englische Wort:";
-    setPrompt({ item: b.item, arith: null }, false, true);
-    if (listening()) speak(b.item, true);
+    $("bossLabel").textContent = isDe(b.item) ? "Golem! Schreib das richtige Wort:" : b.p.ansLang === "de-DE" ? "Golem! Schreib das deutsche Wort:" : "Golem! Schreib das englische Wort:";
+    setPrompt(b.p, false, true);
+    if (b.p.hear) sayCue(b.p);
   }
   function submitBoss() {
     const b = G.boss;
@@ -611,7 +645,7 @@ td.n { text-align: right; }
     const typed = norm($("bossIn").value);
     if (!typed) return;
     // Deutsch: Groß- und Kleinschreibung zählt mit
-    const ok = isDe(b.item) ? $("bossIn").value.trim().replace(/\s+/g, " ") === b.item.word : b.item.alt.includes(typed);
+    const ok = b.p.ansLang === "de-DE" ? $("bossIn").value.trim().replace(/\s+/g, " ") === b.p.ans : b.item.alt.includes(typed);
     if (ok) {
       const first = b.tries === 0;
       stat(b.item, first);
@@ -620,15 +654,15 @@ td.n { text-align: right; }
       b.hp--; b.hurt = 0.4; b.x = Math.min(LW + 40, b.x + 90);
       const tx = b.x, ty = 250;
       G.bolts.push({ x0: 66, y0: 58, tx, ty, t: 0, dur: 0.3, big: true, boss: true });
-      float(b.x, 110, b.item.word + "!", "#78e08f");
-      speak(b.item, b.item.kind === "dv");
+      float(b.x, 110, b.p.ans + "!", "#78e08f");
+      sayAnswer(b.p);
       hud();
       if (b.hp <= 0) { after(0.5, bossDefeated); $("bossIn").value = ""; return; }
       nextBossWord();
     } else {
       if (b.tries === 0) { stat(b.item, false); G.gameLog.push({ item: b.item, ok: false }); b.log.push({ item: b.item, ok: false }); }
       b.tries++;
-      const en = b.item.word;
+      const en = b.p.ans;
       $("bossHint").innerHTML = b.tries === 1
         ? "Fast! Das Wort hat <b>" + en.length + "</b> Buchstaben und fängt mit <b>" + esc(en.slice(0, 2)) + "</b> an."
         : "So schreibt man es: <b>" + esc(en) + "</b>. Tipp es genau so ab!";
@@ -827,16 +861,19 @@ td.n { text-align: right; }
   }
   function setPrompt(p, solved, boss) {
     const ask = $("ask"), target = $("target");
-    $("replayBtn").hidden = !(p && listening());
+    $("replayBtn").hidden = !(p && p.hear);
     target.className = "target";
     if (!p) { ask.textContent = "Mach dich bereit …"; target.innerHTML = ""; return; }
     const it = p.item;
-    const hide = listening() && !solved;
-    ask.textContent = boss ? (isDe(it) ? "Golem! Tipp unten das richtige Wort" : "Golem! Tipp unten das englische Wort für") : solved ? "Das war:" : hide ? "Hör genau hin und triff das richtige Wort" :
-      it.kind === "dw" ? "Triff das richtig geschriebene Wort:" : it.kind === "dv" ? "Triff die richtige Verbform:" : "Triff das richtig geschriebene Wort für";
-    if (solved) { target.textContent = it.word; return; }
+    const hide = p.hear && !solved;
+    ask.textContent = boss ? (isDe(it) ? "Golem! Tipp unten das richtige Wort" : p.ansLang === "de-DE" ? "Golem! Tipp unten das deutsche Wort für" : "Golem! Tipp unten das englische Wort für")
+      : solved ? "Das war:"
+      : hide ? (p.dir === "en-de" ? "Hör das englische Wort und triff das deutsche" : p.dir === "dik" ? "Hör genau hin und triff die richtige Schreibweise" : isDe(it) ? "Hör genau hin und triff das richtige Wort" : "Hör das deutsche Wort und triff das englische")
+      : it.kind === "dw" ? "Triff das richtig geschriebene Wort:" : it.kind === "dv" ? "Triff die richtige Verbform:" : p.dir === "en-de" ? "Triff das deutsche Wort für" : "Triff das richtig geschriebene Wort für";
+    if (solved) { target.textContent = p.ans === it.word ? it.word : it.word + " = " + p.ans; return; }
     if (hide && !boss) { target.textContent = "?"; return; }
     if (it.kind === "dw" || it.kind === "dv") { target.className = "target sent"; target.textContent = it.cue; return; }
+    if (p.dir === "en-de" || p.dir === "dik") { target.textContent = it.word; return; }
     if (it.kind === "col") target.innerHTML = '<span class="swatch" style="background:' + it.sw + '"></span>' + esc(it.de);
     else if (it.de) target.textContent = it.de;
     else target.textContent = p.arith ? p.arith + " = ?" : String(it.n);
@@ -882,7 +919,8 @@ td.n { text-align: right; }
     showStart();
   }
   function showStart() {
-    document.querySelectorAll(".choice").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === save.mode)));
+    document.querySelectorAll(".choice[data-mode]").forEach(b => b.setAttribute("aria-pressed", String(save.modes.includes(b.dataset.mode))));
+    document.querySelectorAll(".choice[data-dir]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.dir === save.dir)));
     $("listenIn").checked = !!save.listen;
     $("bestLine").textContent = save.best ? "Dein Rekord: Welle " + save.best + " · ◆ " + save.gems + " Kristalle" : "";
     hud();
@@ -923,7 +961,13 @@ td.n { text-align: right; }
     }
   });
   $("bossForm").addEventListener("submit", ev => { ev.preventDefault(); submitBoss(); });
-  document.querySelectorAll(".choice").forEach(b => b.addEventListener("click", () => { save.mode = b.dataset.mode; persist(); showStart(); }));
+  // Kategorien an- und abwählen (mindestens eine bleibt), Richtung wählen
+  document.querySelectorAll(".choice[data-mode]").forEach(b => b.addEventListener("click", () => {
+    const m = b.dataset.mode, i = save.modes.indexOf(m);
+    if (i < 0) save.modes.push(m); else if (save.modes.length > 1) save.modes.splice(i, 1);
+    persist(); showStart();
+  }));
+  document.querySelectorAll(".choice[data-dir]").forEach(b => b.addEventListener("click", () => { save.dir = b.dataset.dir; persist(); showStart(); }));
   $("listenIn").addEventListener("change", () => { save.listen = $("listenIn").checked; persist(); });
   $("startBtn").addEventListener("click", () => { $("ovStart").hidden = true; say(" "); newGame(); });
   $("parentsBtn").addEventListener("click", () => { renderParents(); $("ovParents").hidden = false; });
@@ -940,7 +984,7 @@ td.n { text-align: right; }
   $("menuBtn").addEventListener("click", toMenu);
   $("againBtn").addEventListener("click", () => { $("ovOver").hidden = true; newGame(); });
   $("nextBtn").addEventListener("click", () => { $("ovBetween").hidden = true; nextWave(); });
-  $("replayBtn").addEventListener("click", () => { const it = G && (G.boss ? G.boss.item : G.cur && G.cur.item); if (it) speak(it, true); });
+  $("replayBtn").addEventListener("click", () => { const p = G && (G.boss ? G.boss.p : G.cur); if (p) sayCue(p); });
   $("shop").addEventListener("click", ev => {
     const b = ev.target.closest("button[data-up]");
     if (!b) return;
