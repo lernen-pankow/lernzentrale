@@ -174,7 +174,7 @@ td.n { text-align: right; }
       <button class="choice" data-mode="dw" aria-pressed="false"><b>Rechtschreibung</b><span>gerne, hatte, Panne …</span></button>
       <button class="choice" data-mode="dv" aria-pressed="false"><b>Verbformen</b><span>fuhr, gesprungen …</span></button>
     </div>
-    <p class="grp">Richtung bei Englisch</p>
+    <p class="grp">Richtung bei Englisch · mehrere = gemischt</p>
     <div class="row" role="group" aria-label="Richtung">
       <button class="choice" data-dir="de-en" aria-pressed="true"><b>Deutsch → Englisch</b><span>Kopf → triff head</span></button>
       <button class="choice" data-dir="en-de" aria-pressed="false"><b>Englisch → Deutsch</b><span>head → triff Kopf</span></button>
@@ -367,7 +367,7 @@ td.n { text-align: right; }
 
   // ---------- Speicher (nur dieses Gerät) ----------
   const KEY = "manaturm-v1";
-  const save = { stats: {}, gems: 0, up: { speed: 0, frost: 0, shield: 0, owl: 0 }, best: 0, modes: ["num", "col"], dir: "de-en", listen: false, sound: true };
+  const save = { stats: {}, gems: 0, up: { speed: 0, frost: 0, shield: 0, owl: 0 }, best: 0, modes: ["num", "col"], dirs: ["de-en"], listen: false, sound: true };
   try {
     const s = JSON.parse(localStorage.getItem(KEY) || "null");
     if (s) { Object.assign(save, s); save.up = Object.assign({ speed: 0, frost: 0, shield: 0, owl: 0 }, s.up || {}); save.stats = s.stats || {}; }
@@ -375,7 +375,10 @@ td.n { text-align: right; }
   // ältere Spielstände hatten nur eine Kategorie (mode)
   if (save.mode) { save.modes = save.mode !== "mix" ? [save.mode] : ["num", "col"]; delete save.mode; }
   if (!Array.isArray(save.modes) || !save.modes.length) save.modes = ["num", "col"];
-  if (!["de-en", "en-de", "dik"].includes(save.dir)) save.dir = "de-en";
+  // Richtungen: mehrere möglich, dann wird pro Wort gewürfelt (ältere Spielstände hatten nur dir)
+  if (save.dir) { save.dirs = [save.dir]; delete save.dir; }
+  save.dirs = (Array.isArray(save.dirs) ? save.dirs : []).filter(d => ["de-en", "en-de", "dik"].includes(d));
+  if (!save.dirs.length) save.dirs = ["de-en"];
   function persist() { try { localStorage.setItem(KEY, JSON.stringify(save)); } catch (e) {} }
   function stat(item, ok) {
     const s = save.stats[item.id] || (save.stats[item.id] = { r: 0, f: 0 });
@@ -434,7 +437,7 @@ td.n { text-align: right; }
   // Was oben steht bzw. vorgelesen wird, was richtig ist und welche Trugbilder mitlaufen
   function setup(p) {
     const it = p.item, en = !isDe(it);
-    p.dir = en ? save.dir : "de";
+    p.dir = en ? save.dirs[rand(save.dirs.length)] : "de";
     if (p.dir === "en-de") {
       p.ans = deWord(it); p.ansLang = "de-DE";
       const others = [...new Set(ITEMS.filter(x => x.kind === it.kind && x !== it).map(deWord))].filter(w => w !== p.ans);
@@ -920,7 +923,7 @@ td.n { text-align: right; }
   }
   function showStart() {
     document.querySelectorAll(".choice[data-mode]").forEach(b => b.setAttribute("aria-pressed", String(save.modes.includes(b.dataset.mode))));
-    document.querySelectorAll(".choice[data-dir]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.dir === save.dir)));
+    document.querySelectorAll(".choice[data-dir]").forEach(b => b.setAttribute("aria-pressed", String(save.dirs.includes(b.dataset.dir))));
     $("listenIn").checked = !!save.listen;
     $("bestLine").textContent = save.best ? "Dein Rekord: Welle " + save.best + " · ◆ " + save.gems + " Kristalle" : "";
     hud();
@@ -967,7 +970,11 @@ td.n { text-align: right; }
     if (i < 0) save.modes.push(m); else if (save.modes.length > 1) save.modes.splice(i, 1);
     persist(); showStart();
   }));
-  document.querySelectorAll(".choice[data-dir]").forEach(b => b.addEventListener("click", () => { save.dir = b.dataset.dir; persist(); showStart(); }));
+  document.querySelectorAll(".choice[data-dir]").forEach(b => b.addEventListener("click", () => {
+    const d = b.dataset.dir, i = save.dirs.indexOf(d);
+    if (i < 0) save.dirs.push(d); else if (save.dirs.length > 1) save.dirs.splice(i, 1);
+    persist(); showStart();
+  }));
   $("listenIn").addEventListener("change", () => { save.listen = $("listenIn").checked; persist(); });
   $("startBtn").addEventListener("click", () => { $("ovStart").hidden = true; say(" "); newGame(); });
   $("parentsBtn").addEventListener("click", () => { renderParents(); $("ovParents").hidden = false; });
@@ -1005,7 +1012,7 @@ td.n { text-align: right; }
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { resize(); begin(); }, begin); else begin();
 
   // für den automatischen Test (App/tools/test-manaturm.js)
-  window.__manaturm = { state: () => G, items: ITEMS, startBoss: () => startBoss(), hit: e => hitRight(e) };
+  window.__manaturm = { state: () => G, items: ITEMS, startBoss: () => startBoss(), hit: e => hitRight(e), prompt: it => makePrompt(it, 1) };
 })();
 </script>
 <script src="../app.js"></script>
