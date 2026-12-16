@@ -156,7 +156,9 @@
     if (it.type === "choice") {
       const ok = it.ok || 0;
       const idx = it.fixed ? it.opts.map((_, i) => i) : order(key, it.opts.length);
-      body = '<p class="q">' + it.q + '</p><div class="opts">' + idx.map(i =>
+      // say: Aufgabe zum Anhören, z. B. englisches Wort hören und das deutsche antippen
+      const sayBtn = it.say ? '<button type="button" class="say" data-say="' + key + '">🔊 Anhören</button> ' : "";
+      body = '<p class="q">' + sayBtn + it.q + '</p><div class="opts">' + idx.map(i =>
         '<button type="button" class="opt' + (showFb && i === ok ? " right" : "") + '" data-k="' + key + '" data-i="' + i + '" aria-pressed="' + (v === i) + '"' + (locked ? " disabled" : "") + ">" + esc(it.opts[i]) + "</button>").join("") + "</div>";
     } else if (it.type === "tap") {
       const sel = new Set(v || []);
