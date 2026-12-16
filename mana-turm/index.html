@@ -167,7 +167,7 @@ td.n { text-align: right; }
       <button class="choice" data-mode="num" aria-pressed="false"><b>Zahlen 0–20</b><span>mit Rechenaufgaben</span></button>
       <button class="choice" data-mode="col" aria-pressed="false"><b>Farben</b><span>black, blue, green …</span></button>
       <button class="choice" data-mode="body" aria-pressed="false"><b>Körper</b><span>head, teeth, knee …</span></button>
-      <button class="choice" data-mode="food" aria-pressed="false"><b>Frühstück</b><span>breakfast, cheese, jam …</span></button>
+      <button class="choice" data-mode="food" aria-pressed="false"><b>Frühstück</b><span>breakfast, knife, cucumber …</span></button>
     </div>
     <p class="grp">Deutsch</p>
     <div class="row" role="group" aria-label="Deutsch üben">
@@ -292,10 +292,11 @@ td.n { text-align: right; }
   const BODY = [
     ["Kopf", "head", ["hed", "haed", "hedd"]], ["Haare", "hair", ["haer", "hiar", "hairr"]], ["Auge", "eye", ["ei", "eyye", "ay"]],
     ["Ohr", "ear", ["ier", "eer", "ar"]], ["Nase", "nose", ["nos", "nouse", "nohse"]], ["Mund", "mouth", ["mous", "mauth", "mouht"]],
-    ["Zähne", "teeth", ["tees", "tieth", "teath"]], ["Knie", "knee", ["nee", "knie", "kne"]], ["Füße", "feet", ["fiet", "foots", "fiit"]],
+    ["Zähne", "teeth", ["tees", "tieth", "teath"]], ["Füße", "feet", ["fiet", "foots", "fiit"]], ["Zeh", "toe", ["tou", "toh", "tooe"]],
     ["Fuß", "foot", ["fut", "fot", "fuut"]], ["Hand", "hand", ["händ", "hend", "hant"]], ["Bein", "leg", ["läg", "legg", "lek"]],
     ["Schulter", "shoulder", ["sholder", "schoulder", "shoulda"]], ["Gesicht", "face", ["fase", "fäis", "facce"]],
-    ["Rücken", "back", ["bak", "bäck", "bacc"]], ["Hals", "neck", ["nek", "näck", "neckk"]], ["Finger", "finger", ["fingr", "finga", "fingger"]],
+    ["Rücken", "back", ["bak", "bäck", "bacc"]], ["Finger", "finger", ["fingr", "finga", "fingger"]], ["Arm", "arm", ["ahm", "aam", "arme"]],
+    ["Bauch", "stomach", ["stomak", "stammach", "stomac"]], ["Po", "bottom", ["botom", "bottem", "bodom"]],
   ];
   const FOOD = [
     ["Frühstück", "breakfast", ["brekfast", "breckfast", "breakfest"]], ["Käse", "cheese", ["chees", "chiese", "tschies"]],
@@ -304,6 +305,12 @@ td.n { text-align: right; }
     ["Würstchen", "sausage", ["sosage", "sausich", "sossage"]], ["Apfel", "apple", ["appel", "äpple", "aple"]], ["Banane", "banana", ["banane", "bananna", "benana"]],
     ["Tee", "tea", ["ti", "tia", "teea"]], ["Butter", "butter", ["bater", "butta", "buter"]], ["Wasser", "water", ["wotter", "warter", "wata"]],
     ["Joghurt", "yoghurt", ["jogurt", "yogurd", "joghurt"]], ["Orangensaft", "orange juice", ["orensch juice", "orange jus", "oranje juice"]],
+    ["Kuchen", "cake", ["keik", "käke", "caik"]], ["Schokolade", "chocolate", ["schokolate", "chocolat", "choclate"]], ["Eis", "ice cream", ["eis cream", "ice creme", "eiscrim"]],
+    ["Gurke", "cucumber", ["kukumber", "cucamber", "cucumba"]], ["Gemüse", "vegetables", ["vegetabels", "wegetables", "vegtables"]], ["Hähnchen", "chicken", ["chiken", "tschicken", "chickn"]],
+    ["Tomaten", "tomatoes", ["tomatos", "tomatous", "tomates"]], ["Reis", "rice", ["reis", "rais", "ryce"]], ["Speck", "bacon", ["beicon", "baken", "bacen"]],
+    ["Kaffee", "coffee", ["coffe", "kaffee", "cofee"]], ["Limonade", "lemonade", ["limonade", "lemonaid", "lemmonade"]],
+    ["Teller", "plate", ["pleit", "plaet", "plete"]], ["Messer", "knife", ["nife", "knive", "neif"]], ["Gabel", "fork", ["fok", "forck", "vork"]],
+    ["Löffel", "spoon", ["spun", "spoun", "schpoon"]], ["Tasse", "cup", ["kap", "cupp", "kup"]], ["Glas", "glass", ["glas", "glaas", "glaes"]],
   ];
   // Deutsch, Rechtschreibung: Lückensatz, das richtige Wort, Trugbilder nach typischen Fehlermustern beim Üben.
   // Trugbilder sind nie echte Wörter (also nicht fiel statt viel), damit nichts Falsches hängen bleibt.

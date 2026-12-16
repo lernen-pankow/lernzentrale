@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "cards": [
   {
    "id": "d01",
@@ -7284,7 +7284,7 @@
   },
   {
    "id": "ea10",
-   "subject": "Englisch-Arbeit",
+   "subject": "Englisch",
    "topic": "Körper",
    "front": "Was heißt **Hals** auf Englisch?",
    "back": "**neck**",
@@ -7374,7 +7374,7 @@
   },
   {
    "id": "ea16",
-   "subject": "Englisch-Arbeit",
+   "subject": "Englisch",
    "topic": "Körper",
    "front": "Was heißt **Knie** auf Englisch?",
    "back": "**knee**\nDas k spricht man nicht: **kn**ee",
@@ -7452,14 +7452,14 @@
    "subject": "Englisch-Arbeit",
    "topic": "Körper",
    "front": "Was heißt **Bauch** auf Englisch?",
-   "back": "**tummy**\nauch: stomach",
+   "back": "**stomach**\nauch: tummy",
    "mistake": false,
    "lesson": "Klassenarbeit 18.12.2026",
    "added": "2026-12-14",
    "answer": {
     "exact": [
-     "tummy",
      "stomach",
+     "tummy",
      "belly"
     ]
    }
@@ -8566,7 +8566,7 @@
   },
   {
    "id": "ea93",
-   "subject": "Englisch-Arbeit",
+   "subject": "Englisch",
    "topic": "Körper",
    "front": "Was heißt **knee** auf Deutsch?",
    "back": "**das Knie**\nNomen schreibt man im Deutschen groß.",
@@ -8748,6 +8748,646 @@
     "exact": [
      "Ei",
      "das Ei"
+    ]
+   }
+  },
+  {
+   "id": "ea104",
+   "subject": "Englisch-Arbeit",
+   "topic": "Körper",
+   "front": "Was heißt **Po** auf Englisch?",
+   "back": "**bottom**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "bottom"
+    ]
+   }
+  },
+  {
+   "id": "ea105",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Speck** auf Englisch?",
+   "back": "**bacon**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "bacon"
+    ]
+   }
+  },
+  {
+   "id": "ea106",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **gebackene Bohnen (in Tomatensoße)** auf Englisch?",
+   "back": "**baked beans**\ntypisch englisches Frühstück",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "baked beans"
+    ]
+   }
+  },
+  {
+   "id": "ea107",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Orangenmarmelade** auf Englisch?",
+   "back": "**marmalade**\njam = Marmelade aus anderen Früchten",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "marmalade"
+    ]
+   }
+  },
+  {
+   "id": "ea108",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Bohnen** auf Englisch?",
+   "back": "**beans**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "beans"
+    ]
+   }
+  },
+  {
+   "id": "ea109",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Hähnchen** auf Englisch?",
+   "back": "**chicken**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "chicken"
+    ]
+   }
+  },
+  {
+   "id": "ea110",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Gemüse** auf Englisch?",
+   "back": "**vegetables**",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "vegetables"
+    ]
+   }
+  },
+  {
+   "id": "ea111",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Reis** auf Englisch?",
+   "back": "**rice**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "rice"
+    ]
+   }
+  },
+  {
+   "id": "ea112",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Fleisch** auf Englisch?",
+   "back": "**meat**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "meat"
+    ]
+   }
+  },
+  {
+   "id": "ea113",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Kuchen** auf Englisch?",
+   "back": "**cake**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "cake"
+    ]
+   }
+  },
+  {
+   "id": "ea114",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Schokolade** auf Englisch?",
+   "back": "**chocolate**",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "chocolate"
+    ]
+   }
+  },
+  {
+   "id": "ea115",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Eis (zum Essen)** auf Englisch?",
+   "back": "**ice cream**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "ice cream"
+    ]
+   }
+  },
+  {
+   "id": "ea116",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Tomaten** auf Englisch?",
+   "back": "**tomatoes**\nMehrzahl mit **-es**: one tomato, two tomatoes",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "tomatoes"
+    ]
+   }
+  },
+  {
+   "id": "ea117",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Gurke** auf Englisch?",
+   "back": "**cucumber**",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "cucumber"
+    ]
+   }
+  },
+  {
+   "id": "ea118",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Kaffee** auf Englisch?",
+   "back": "**coffee**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "coffee"
+    ]
+   }
+  },
+  {
+   "id": "ea119",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **Limonade** auf Englisch?",
+   "back": "**lemonade**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "lemonade"
+    ]
+   }
+  },
+  {
+   "id": "ea120",
+   "subject": "Englisch-Arbeit",
+   "topic": "Essen",
+   "front": "Was heißt **heiße Schokolade / Kakao** auf Englisch?",
+   "back": "**hot chocolate**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "hot chocolate"
+    ]
+   }
+  },
+  {
+   "id": "ea121",
+   "subject": "Englisch-Arbeit",
+   "topic": "Für den Tisch",
+   "front": "Was heißt **Teller** auf Englisch?",
+   "back": "**plate**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "plate"
+    ]
+   }
+  },
+  {
+   "id": "ea122",
+   "subject": "Englisch-Arbeit",
+   "topic": "Für den Tisch",
+   "front": "Was heißt **Messer** auf Englisch?",
+   "back": "**knife**\nDas k spricht man nicht: **kn**ife",
+   "mistake": true,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "knife"
+    ]
+   }
+  },
+  {
+   "id": "ea123",
+   "subject": "Englisch-Arbeit",
+   "topic": "Für den Tisch",
+   "front": "Was heißt **Gabel** auf Englisch?",
+   "back": "**fork**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "fork"
+    ]
+   }
+  },
+  {
+   "id": "ea124",
+   "subject": "Englisch-Arbeit",
+   "topic": "Für den Tisch",
+   "front": "Was heißt **Löffel** auf Englisch?",
+   "back": "**spoon**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "spoon"
+    ]
+   }
+  },
+  {
+   "id": "ea125",
+   "subject": "Englisch-Arbeit",
+   "topic": "Für den Tisch",
+   "front": "Was heißt **Tasse** auf Englisch?",
+   "back": "**cup**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "cup"
+    ]
+   }
+  },
+  {
+   "id": "ea126",
+   "subject": "Englisch-Arbeit",
+   "topic": "Für den Tisch",
+   "front": "Was heißt **Glas** auf Englisch?",
+   "back": "**glass**\nmit **ss**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "glass"
+    ]
+   }
+  },
+  {
+   "id": "ea127",
+   "subject": "Englisch-Arbeit",
+   "topic": "Aussehen",
+   "front": "Was heißt **groß (bei Menschen)** auf Englisch?",
+   "back": "**tall**\nbig = groß bei Dingen",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "tall"
+    ]
+   }
+  },
+  {
+   "id": "ea128",
+   "subject": "Englisch-Arbeit",
+   "topic": "Aussehen",
+   "front": "Was heißt **schlank** auf Englisch?",
+   "back": "**slim**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "slim"
+    ]
+   }
+  },
+  {
+   "id": "ea129",
+   "subject": "Englisch-Arbeit",
+   "topic": "Aussehen",
+   "front": "Was heißt **sportlich** auf Englisch?",
+   "back": "**sporty**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "sporty"
+    ]
+   }
+  },
+  {
+   "id": "ea130",
+   "subject": "Englisch-Arbeit",
+   "topic": "Aussehen",
+   "front": "Was heißt **gut aussehend** auf Englisch?",
+   "back": "**good-looking**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "good-looking",
+     "good looking"
+    ]
+   }
+  },
+  {
+   "id": "ea131",
+   "subject": "Englisch-Arbeit",
+   "topic": "Aussehen",
+   "front": "Was heißt **hübsch** auf Englisch?",
+   "back": "**pretty**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "pretty"
+    ]
+   }
+  },
+  {
+   "id": "ea132",
+   "subject": "Englisch-Arbeit",
+   "topic": "Aussehen",
+   "front": "Was heißt **niedlich** auf Englisch?",
+   "back": "**cute**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "cute"
+    ]
+   }
+  },
+  {
+   "id": "ea133",
+   "subject": "Englisch-Arbeit",
+   "topic": "Aussehen",
+   "front": "Was heißt **jung** auf Englisch?",
+   "back": "**young**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "young"
+    ]
+   }
+  },
+  {
+   "id": "ea134",
+   "subject": "Englisch-Arbeit",
+   "topic": "Aussehen",
+   "front": "Was heißt **alt** auf Englisch?",
+   "back": "**old**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "old"
+    ]
+   }
+  },
+  {
+   "id": "ea135",
+   "subject": "Englisch-Arbeit",
+   "topic": "Aussehen",
+   "front": "Was heißt **klein** auf Englisch?",
+   "back": "**small**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "small"
+    ]
+   }
+  },
+  {
+   "id": "ea136",
+   "subject": "Englisch-Arbeit",
+   "topic": "Aussehen",
+   "front": "Was heißt **blond** auf Englisch?",
+   "back": "**blond**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "blond"
+    ]
+   }
+  },
+  {
+   "id": "ea137",
+   "subject": "Englisch-Arbeit",
+   "topic": "Aussehen",
+   "front": "Was heißt **dunkel (Haare, Augen)** auf Englisch?",
+   "back": "**dark**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "dark"
+    ]
+   }
+  },
+  {
+   "id": "ea138",
+   "subject": "Englisch-Arbeit",
+   "topic": "Redemittel",
+   "front": "Was heißt **den Tisch decken** auf Englisch?",
+   "back": "**lay the table**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "lay the table"
+    ]
+   }
+  },
+  {
+   "id": "ea139",
+   "subject": "Englisch-Arbeit",
+   "topic": "Redemittel",
+   "front": "Was heißt **Frühstück machen** auf Englisch?",
+   "back": "**make breakfast**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "make breakfast"
+    ]
+   }
+  },
+  {
+   "id": "ea140",
+   "subject": "Englisch-Arbeit",
+   "topic": "Redemittel",
+   "front": "Was heißt **zu Mittag essen** auf Englisch?",
+   "back": "**have lunch**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "have lunch"
+    ]
+   }
+  },
+  {
+   "id": "ea141",
+   "subject": "Englisch-Arbeit",
+   "topic": "Redemittel",
+   "front": "Was heißt **ein Picknick machen** auf Englisch?",
+   "back": "**have a picnic**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "have a picnic"
+    ]
+   }
+  },
+  {
+   "id": "ea142",
+   "subject": "Englisch-Arbeit",
+   "topic": "Redemittel",
+   "front": "Was heißt **kochen (eine Mahlzeit)** auf Englisch?",
+   "back": "**cook a meal**\nauch: do the cooking",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "exact": [
+     "cook a meal",
+     "do the cooking",
+     "cook"
+    ]
+   }
+  },
+  {
+   "id": "ea143",
+   "subject": "Englisch-Arbeit",
+   "topic": "Redemittel",
+   "front": "Was sagst du, wenn du jemandem etwas gibst?\n„Bitte schön, hier!“",
+   "back": "**Here you are.**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "raw": true,
+    "exact": [
+     "Here you are",
+     "Here you are."
+    ]
+   }
+  },
+  {
+   "id": "ea144",
+   "subject": "Englisch-Arbeit",
+   "topic": "Redemittel",
+   "front": "Wie fragst du: **„Hast du Hunger?“**",
+   "back": "**Are you hungry?**\nAntwort: Yes, I am. / No, I'm not.",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "raw": true,
+    "exact": [
+     "Are you hungry?",
+     "Are you hungry"
+    ]
+   }
+  },
+  {
+   "id": "ea145",
+   "subject": "Englisch-Arbeit",
+   "topic": "Redemittel",
+   "front": "Was heißt **Brush your teeth.**?",
+   "back": "**Putz deine Zähne.**",
+   "mistake": false,
+   "lesson": "Klassenarbeit 18.12.2026 (TB S. 216/217)",
+   "added": "2026-12-16",
+   "answer": {
+    "choice": [
+     "Putz deine Zähne.",
+     "Wasch dein Gesicht.",
+     "Mach deine Ohren sauber.",
+     "Kämm deine Haare."
     ]
    }
   }
